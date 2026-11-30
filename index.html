@@ -24,22 +24,24 @@
 <meta property="og:title" content="What to Eat Wheel — Spin &amp; Decide What to Eat Today">
 <meta property="og:description" content="Can't decide what to eat? Spin the free What to Eat Wheel — 100 dishes for breakfast, lunch, dinner and snacks. Filter by diet, time and budget.">
 <meta property="og:url" content="https://whattoeat-kohl.vercel.app/">
+<meta property="og:image" content="https://whattoeat-kohl.vercel.app/images/margherita-pizza.jpg">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="What to Eat Wheel — Spin &amp; Decide What to Eat Today">
 <meta name="twitter:description" content="Can't decide what to eat? Spin the free What to Eat Wheel — 100 dishes for breakfast, lunch, dinner and snacks. Filter by diet, time and budget.">
+<meta name="twitter:image" content="https://whattoeat-kohl.vercel.app/images/margherita-pizza.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"What should I eat today?","acceptedAnswer":{"@type":"Answer","text":"Spin the wheel above. It picks randomly from 100 real dishes matched to your meal, diet, time and budget — so instead of a generic list, you get one decision you can act on right now, with ingredients included."}},
-{"@type":"Question","name":"What to eat for dinner when I can't decide?","acceptedAnswer":{"@type":"Answer","text":"Tap the Dinner Dilemma preset and spin. It filters the wheel to dinner dishes only. Still stuck after one spin? Spin again — or cook whatever the second spin says."}},
-{"@type":"Question","name":"Is there a veg-only option?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set the Veg / Non-Veg filter to Veg and every dish on the wheel is vegetarian. There is also an American Classics preset with comfort-food favorites like meatloaf, mac & cheese and BBQ ribs."}},
-{"@type":"Question","name":"Can I add my own foods to the wheel?","acceptedAnswer":{"@type":"Answer","text":"Yes — use Add your own foods in the Inputs panel. Your items join the spin instantly for this session. Family favorites and fridge-leftover ideas work best. You can also suggest a dish for the wheel."}},
-{"@type":"Question","name":"Is the What to Eat Wheel free?","acceptedAnswer":{"@type":"Answer","text":"Completely free, no sign-up, no download. It runs entirely in your browser as a single lightweight page."}},
-{"@type":"Question","name":"What should I cook tonight?","acceptedAnswer":{"@type":"Answer","text":"Tap the Dinner Dilemma preset and spin — the wheel gives you one dinner idea with its ingredients, so you know exactly what to cook tonight. One spin, one decision, no more 'I don't know'."}}
+{"@type":"Question","name":"What to eat for dinner when I can't decide?","acceptedAnswer":{"@type":"Answer","text":"Tap the “Dinner Dilemma” preset and spin. It filters the wheel to dinner dishes only. Still stuck after one spin? Spin again — or remove the thinking completely and cook whatever the second spin says."}},
+{"@type":"Question","name":"Is there a veg-only option?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set the Veg / Non-Veg filter to Veg and every dish on the wheel is vegetarian. There's also an American Classics preset with comfort-food favorites like meatloaf, mac & cheese and BBQ ribs."}},
+{"@type":"Question","name":"Can I add my own foods to the wheel?","acceptedAnswer":{"@type":"Answer","text":"Yes — use “Add your own foods” in the Inputs panel. Your items join the spin instantly for this session. Family favorites and fridge-leftover ideas work best. You can also suggest a dish for the wheel."}},
+{"@type":"Question","name":"Is the What to Eat Wheel free?","acceptedAnswer":{"@type":"Answer","text":"Completely free, no sign-up, no download. It runs entirely in your browser as a single lightweight page — which is also why it loads fast on any phone or laptop."}},
+{"@type":"Question","name":"What should I cook tonight?","acceptedAnswer":{"@type":"Answer","text":"Tap the “Dinner Dilemma” preset and spin — the wheel gives you one dinner idea with its ingredients, so you know exactly what to cook tonight. One spin, one decision, no more “I don't know”."}}
 ]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 100 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified":"2026-11-27","author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 100 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified":"2026-11-30","author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/"}}
 </script>
 <style>
 /* Picker Wheel layout, American edition: white header, light-blue tool band, navy + cherry red, dark-navy footer */
@@ -511,7 +513,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
     <div class="options budget" role="radiogroup" aria-label="Budget range">
       <button type="button" class="option" role="radio" aria-checked="false" data-group="budget" data-val="1">
         <span class="opt-icon" aria-hidden="true">$</span>
-        <span class="opt-body"><strong>Budget-Friendly</strong><small>Big flavour, small bill — everyday staples done well</small></span>
+        <span class="opt-body"><strong>Budget-Friendly</strong><small>Big flavor, small bill — everyday staples done well</small></span>
         <span class="opt-price">Under $10</span>
       </button>
       <button type="button" class="option" role="radio" aria-checked="false" data-group="budget" data-val="2">
@@ -574,7 +576,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
 <main class="article-wrap article">
   <p class="popular" id="popular-tools"><strong>Popular Tools:</strong>
     <a href="#tool" data-preset-link="breakfast15">Breakfast Wheel</a> ·
-    <a href="#tool" data-preset-link="any">Lunch Wheel</a> ·
+    <a href="#tool" data-preset-link="lunch">Lunch Wheel</a> ·
     <a href="#tool" data-preset-link="dinner">Dinner Wheel</a> ·
     <a href="#tool" data-preset-link="american">American Classics Wheel</a> ·
     <a href="#tool" data-preset-link="healthy">Healthy Food Wheel</a> ·
@@ -643,7 +645,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
     <p>Not sure which meal you are even deciding? Start from the meal — each one loads the wheel with dishes for that time of day. Looking for breakfast ideas, lunch ideas or dinner ideas? Pick a meal below and spin for instant meal ideas matched to your diet, time and budget — or read our <a href="lunch-ideas.html">12 lunch ideas</a>, <a href="dinner-ideas.html">12 dinner ideas</a>, <a href="what-to-cook-tonight.html">10 ideas for what to cook tonight</a> and <a href="what-should-i-eat.html">quick ideas for what to eat</a> first. For a balanced plate, the USDA's <a href="https://www.myplate.gov/" target="_blank" rel="noopener">MyPlate guide</a> shows what a healthy meal looks like.</p>
     <div class="meal-cards">
       <button class="meal-card" type="button" data-preset-link="breakfast15"><strong>Breakfast Wheel</strong><span>Quick breakfasts in 15 minutes or less.</span></button>
-      <button class="meal-card" type="button" data-preset-link="any"><strong>Lunch Wheel</strong><span>Midday meals, from Cobb salad to Philly cheesesteak.</span></button>
+      <button class="meal-card" type="button" data-preset-link="lunch"><strong>Lunch Wheel</strong><span>Midday meals, from Cobb salad to Philly cheesesteak.</span></button>
       <button class="meal-card" type="button" data-preset-link="dinner"><strong>Dinner Wheel</strong><span>End the “what to eat for dinner?” debate.</span></button>
       <button class="meal-card" type="button" data-preset-link="fastfood"><strong>Snack &amp; Fast-Food Wheel</strong><span>Burgers, fries, wings and nachos for snack time.</span></button>
     </div>
@@ -667,12 +669,12 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <h4>What to Eat Wheel</h4>
         <p>Help you decide what to eat today. Free, no sign-up — spin, decide, eat.</p>
         <p>© 2026 What to Eat Wheel</p>
-        <p>Last updated: November 27, 2026</p>
+        <p>Last updated: November 30, 2026</p>
       </div>
       <div>
         <h4>Tools</h4>
         <a href="#tool" data-preset-link="breakfast15">Breakfast Wheel</a>
-        <a href="#tool" data-preset-link="any">Lunch Wheel</a>
+        <a href="#tool" data-preset-link="lunch">Lunch Wheel</a>
         <a href="#tool" data-preset-link="dinner">Dinner Wheel</a>
         <a href="#tool" data-preset-link="american">American Classics Wheel</a>
       </div>
@@ -699,6 +701,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <h4>Legal</h4>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <a href="terms-and-conditions.html#disclaimer">Disclaimer</a>
         <a href="sitemap.html">Sitemap</a>
       </div>
     </div>
@@ -1213,7 +1216,8 @@ var PRESETS={
   healthy:{meal:"Lunch",diet:"veg",time:"30",budget:"any"},
   american:{meal:"any",diet:"any",time:"any",budget:"any"},
   fastfood:{meal:"any",diet:"any",time:"30",budget:"any"},
-  budget:{meal:"any",diet:"any",time:"any",budget:"1"}
+  budget:{meal:"any",diet:"any",time:"any",budget:"1"},
+  lunch:{meal:"Lunch",diet:"any",time:"any",budget:"any"}
 };
 function applyPreset(key){
   var pr=PRESETS[key]; if(!pr)return;
@@ -1346,7 +1350,7 @@ function wizPickDish(){
 }
 function wizWhyText(d){
   var dietPart=wizAnswers.diet==="any"?"you said anything goes, and this is one of the best-loved picks in the set":wizAnswers.diet==="veg"?"it's fully vegetarian, just as you asked":"it brings the meat / seafood you asked for";
-  return "You picked "+wizAnswers.meal.toLowerCase()+", so this is a "+wizAnswers.meal.toLowerCase()+" dish — and "+dietPart+". It sits in your "+WIZ_BUDGET_LABEL[wizAnswers.budget]+" range ("+WIZ_BUDGET_RANGE[wizAnswers.budget]+"), and it's ready in about "+d.time+" minutes.";
+  return "You picked "+wizAnswers.meal.toLowerCase()+", so this is a "+wizAnswers.meal.toLowerCase()+" dish — and "+dietPart+". It sits in the "+WIZ_BUDGET_LABEL[d.budget]+" range ("+WIZ_BUDGET_RANGE[d.budget]+"), and it's ready in about "+d.time+" minutes.";
 }
 function wizRenderResult(){
   var d=wizPickDish();
@@ -1355,7 +1359,7 @@ function wizRenderResult(){
   $("dishName").textContent=d.name;
   var wp=$("dishPhoto"); var wsrc=d.custom?"images/placeholder.jpg":DISH_PHOTOS[d.name]; if(wsrc){wp.src=wsrc;wp.alt="Photo of "+d.name;wp.hidden=false;}else{wp.hidden=true;wp.removeAttribute("src");}
   $("dishDesc").textContent="You need these ingredients: "+d.ing;
-  $("dishCost").textContent=WIZ_BUDGET_RANGE[wizAnswers.budget];
+  $("dishCost").textContent=WIZ_BUDGET_RANGE[d.budget];
   $("dishTime").textContent=d.time+" min";
   $("dishCuisine").textContent=d.cuisine;
   $("dishWhy").textContent=wizWhyText(d);

@@ -1,7 +1,7 @@
 # Dish photos for the What to Eat Wheel site
 
 100 photos — one per dish in the site's RAW list — plus `placeholder.jpg` for user-added custom dishes.
-All resized to max 900px wide, JPEG quality 81. Total images/ size: ~8.57 MB (101 JPEGs).
+All resized to max 900px wide, JPEG quality 81. Total images/ size: ~7.94 MB (101 JPEGs).
 Photos are referenced by `index.html` as `images/<slug>.jpg` (see the `DISH_PHOTOS` map).
 Nothing here is AI-generated; all are real photography. Licence is recorded per photo below.
 
@@ -28,13 +28,23 @@ Nothing here is AI-generated; all are real photography. Licence is recorded per 
 
 ## Known weak spots (flagged, not blocking)
 
-- Veg Burrito Bowl — real photo from a food blog (lifewitheva.com), not a free-stock licence. No Pexels/Unsplash source found after 3 tries.
-- Biscuits & Gravy — only a Bing thumbnail found (474x316, low-res, licence unclear).
-- New England Clam Chowder — from articlesfactory.com, licence unverified.
-- Spinach & Egg Muffins, Chicken Soup & Bread, Baked Potato & Beans — real photos from recipe sites (tastyhush.com, vinovoss.com, LazyCatKitchen), no free licence stated.
 - A few matches are closest-reasonable rather than exact: Denver Omelette (generic omelette), Sausage & Egg Muffin (egg sandwich), Buffalo Chicken Wrap (plain chicken wrap), Shrimp & Grits (shrimp dish, grits not visible), Muesli & Milk (granola bowl).
 - Match unverified from URL/title alone: Grilled Fish & Rice, Chicken Burger, Chicken Manchurian & Rice.
-- Several photos are below 900px wide because the source itself was small (smallest: Quinoa Buddha Bowl 467x350, Biscuits & Gravy 474x316) — fine at result-card size.
+- Several photos are below 900px wide because the source itself was small (smallest: Quinoa Buddha Bowl 467x350) — fine at result-card size.
+
+
+## Replaced 30 Nov 2026 — licence-flagged photos now Pexels
+
+The 6 photos flagged in "Known weak spots" were replaced with Pexels License photos (all verified live on pexels.com, max 900px wide, JPEG quality 81). The old unlicensed files are gone; the per-dish entries in Batches A/B/C below now point at the new Pexels sources.
+
+| Dish | File | Pexels page | Match |
+|---|---|---|---|
+| Veg Burrito Bowl | `veg-burrito-bowl.jpg` | https://www.pexels.com/photo/10696501/ | Exact |
+| New England Clam Chowder | `new-england-clam-chowder.jpg` | https://www.pexels.com/photo/16357830/ | Closest reasonable (seafood chowder) |
+| Chicken Soup & Bread | `chicken-soup-and-bread.jpg` | https://www.pexels.com/photo/19503784/ | Exact |
+| Baked Potato & Beans | `baked-potato-and-beans.jpg` | https://www.pexels.com/photo/32083392/ | Closest reasonable (potato wedges + beans) |
+| Biscuits & Gravy | `biscuits-and-gravy.jpg` | https://www.pexels.com/photo/36903815/ | Partial (biscuits only, no gravy) |
+| Spinach & Egg Muffins | `spinach-and-egg-muffins.jpg` | https://www.pexels.com/photo/17741888/ | Partial (savory muffins, not egg muffins) |
 
 
 # Dish photo sources — Batch A (30 dishes)
@@ -69,7 +79,7 @@ All photos resized to max 900px wide, JPEG quality 81. Licence per source page; 
 - Ramen Bowl | ramen-bowl.jpg | page: https://www.posreview.us/2026/07/5-star-japanese-in-flowery-branch.html | media: https://images.pexels.com/photos/31264126/pexels-photo-31264126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x600
 - Mushroom Risotto | mushroom-risotto.jpg | page:  | media: https://images.pexels.com/photos/14623907/pexels-photo-14623907.jpeg?h=1000&w=1500&fit=crop | licence: Pexels License | 900x600
 - Grilled Chicken Steak | grilled-chicken-steak.jpg | page: https://quickmeals.help/page/7/ | media: https://images.pexels.com/photos/33332968/pexels-photo-33332968.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x470
-- Veg Burrito Bowl | veg-burrito-bowl.jpg | page: https://lifewitheva.com/blog/page/24/ | media: https://lifewitheva.com/wp-content/uploads/2025/07/Vegan_Burrito_Bowl_1.webp | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x1125
+- Veg Burrito Bowl | veg-burrito-bowl.jpg | page: https://www.pexels.com/photo/10696501/ | media: https://images.pexels.com/photos/10696501/pexels-photo-10696501.jpeg?auto=compress&cs=tinysrgb&w=1260 | licence: Pexels License | 900x600
 - Fish & Chips | fish-and-chips.jpg | page: https://dinehalal.uk/blog/category/culture-heritage | media: https://images.pexels.com/photos/30654938/pexels-photo-30654938.jpeg?auto=compress&cs=tinysrgb&h=350 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 525x350
 
 # Dish photo sources — Batch B (30 dishes)
@@ -80,7 +90,7 @@ so a real food photo from a recipe site was used instead — see licence column.
 
 | Dish | File | Source page | Media URL | Licence |
 |---|---|---|---|---|
-| Baked Potato & Beans | `baked-potato-and-beans.jpg` | https://www.lazycatkitchen.com/baked-potatoes-smoky-beans/ | https://cdn77-s3.lazycatkitchen.com/wp-content/uploads/2022/01/baked-potato-smoky-beans-filled-close.jpg | No free licence stated on source site (all rights reserved — replace if strict free-licence-only is required) |
+| Baked Potato & Beans | `baked-potato-and-beans.jpg` | https://www.pexels.com/photo/32083392/ | https://images.pexels.com/photos/32083392/pexels-photo-32083392.jpeg?auto=compress&cs=tinysrgb&w=1260 | Pexels License (closest reasonable — potato wedges with baked beans) |
 | Banana Pancakes | `banana-pancakes.jpg` | https://www.pexels.com/zh-tw/photo/7144690/ | https://images.pexels.com/photos/14263512/pexels-photo-14263512.jpeg?auto=compress&w=800 | Pexels License |
 | Cheese Omelette | `cheese-omelette.jpg` | https://procheerlife.mykajabi.com/blog/why-eggs-are-the-perfect-source-of-protein-and-ways-to-enjoy-them?_gl=1%2A10tjz04%2A_gcl_au%2AMTA1MzAyNTA2OC4xNzI2MTc4MDI4 | https://images.pexels.com/photos/12310569/pexels-photo-12310569.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Pexels License |
 | Cheese Pizza Slice | `cheese-pizza-slice.jpg` |  | https://images.pexels.com/photos/14391234/pexels-photo-14391234.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500 | Pexels License |
@@ -89,7 +99,7 @@ so a real food photo from a recipe site was used instead — see licence column.
 | Chicken Roast Dinner | `chicken-roast-dinner.jpg` | https://www.pexels.com/pl-pl/szukaj/indyk/ | https://images.pexels.com/photos/5718024/pexels-photo-5718024.jpeg?auto=compress&cs=tinysrgb&w=600 | Pexels License |
 | Chicken Sandwich | `chicken-sandwich.jpg` |  | https://images.pexels.com/photos/11354334/pexels-photo-11354334.jpeg?auto=compress&cs=tinysrgb&w=900&h=680&dpr=1 | Pexels License |
 | Chicken Shawarma | `chicken-shawarma.jpg` | https://www.pexels.com/sv-se/sok/things%20to%20do%20in%20forks%20washington/ | https://images.pexels.com/photos/29306505/pexels-photo-29306505/free-photo-of-narbild-av-delicious-chicken-shawarma-wrap.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500 | Pexels License |
-| Chicken Soup & Bread | `chicken-soup-and-bread.jpg` | https://vinovoss.com/wine/adorn-pinot-noir/ | https://vinovoss.com/_next/image/?url=https%3A%2F%2Fvinovoss.com%2Fimages%2Fdishes%2Fchicken-soup.webp&w=3840&q=85 | No free licence stated on source site (all rights reserved — replace if strict free-licence-only is required) |
+| Chicken Soup & Bread | `chicken-soup-and-bread.jpg` | https://www.pexels.com/photo/19503784/ | https://images.pexels.com/photos/19503784/pexels-photo-19503784.jpeg?auto=compress&cs=tinysrgb&w=1260 | Pexels License |
 | Egg Fried Rice | `egg-fried-rice.jpg` | https://www.pexels.com/photo/meal-on-plate-23645802/ | https://images.pexels.com/photos/28503596/pexels-photo-28503596/free-photo-of-delicious-egg-fried-rice-in-blue-bowl.jpeg?cs=tinysrgb&dpr=1&w=500 | Pexels License |
 | Fish Burger | `fish-burger.jpg` | https://www.pexels.com/da-dk/foto/mad-hand-hamburger-madfotografering-12324997/ | https://images.pexels.com/photos/12324997/pexels-photo-12324997.jpeg?w=1260&h=750&dpr=1 | Pexels License |
 | Greek Salad | `greek-salad.jpg` | https://blog.daytrip4u.com/santorini-on-a-budget-costs-money-saving-tips | https://images.pexels.com/photos/14089635/pexels-photo-14089635.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | Pexels License |
@@ -104,7 +114,7 @@ so a real food photo from a recipe site was used instead — see licence column.
 | Prawn Fried Rice | `prawn-fried-rice.jpg` | https://www.pexels.com/search/fried%20rice%20plating/ | https://images.pexels.com/photos/14072789/pexels-photo-14072789.png?auto=compress&cs=tinysrgb&dpr=1&w=500 | Pexels License |
 | Quesadillas | `quesadillas.jpg` | https://kitchendivas.com/9-no-fuss-dinners-for-cold-nights-and-empty-fridges/ | https://images.pexels.com/photos/5848713/pexels-photo-5848713.jpeg | Pexels License |
 | Shrimp Pasta | `shrimp-pasta.jpg` | https://www.pexels.com/vi-vn/tim-kiem/dao%20k%C3%A9o/ | https://images.pexels.com/photos/19249389/pexels-photo-19249389/free-photo-of-dia-b-a-an-m-ng-dao.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500 | Pexels License |
-| Spinach & Egg Muffins | `spinach-and-egg-muffins.jpg` | https://tastyhush.com/recipes/spinach-quiche-muffins | https://tastyhush.com/assets/images/1737007104263-q4q9hjk3.webp | No free licence stated on source site (all rights reserved — replace if strict free-licence-only is required) |
+| Spinach & Egg Muffins | `spinach-and-egg-muffins.jpg` | https://www.pexels.com/photo/17741888/ | https://images.pexels.com/photos/17741888/pexels-photo-17741888/free-photo-of-close-up-of-food.jpeg?auto=compress&cs=tinysrgb&w=1260 | Pexels License (partial match — savory muffins, not egg muffins) |
 | Spring Rolls | `spring-rolls.jpg` | https://pexels.com/search/appetizers/ | https://images.pexels.com/photos/34767653/pexels-photo-34767653/free-photo-of-delicious-spring-rolls-on-decorative-plate.jpeg?auto=compress&w=600 | Pexels License |
 | Stuffed Bell Peppers | `stuffed-bell-peppers.jpg` | https://petlifenow.online/page/13/ | https://images.pexels.com/photos/11505605/pexels-photo-11505605.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200 | Pexels License |
 | Tomato Soup & Grilled Cheese | `tomato-soup-and-grilled-cheese.jpg` | https://www.pexels.com/sk-sk/video/36971378/ | https://images.pexels.com/videos/37026641/homecooked-37026641.jpeg?w=600 | Pexels License |
@@ -122,7 +132,7 @@ One line per dish: dish name, slug, source page URL, media URL, licence.
 - Roasted Chickpeas | roasted-chickpeas.jpg | source: https://www.pexels.com/search/garbanzos/ | media: https://images.pexels.com/photos/37060182/pexels-photo-37060182/free-photo-of-close-up-of-roasted-chickpeas-for-texture.jpeg?auto=compress&cs=tinysrgb&w=600 | licence: Pexels License
 - Banana Bread Slice | banana-bread-slice.jpg | source: https://www.pexels.com/photo/slices-of-banana-bread-on-a-plate-6205787/ | media: https://images.pexels.com/photos/6205754/pexels-photo-6205754.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500 | licence: Pexels License
 - Popcorn Bowl | popcorn-bowl.jpg | source: https://www.pexels.com/ru-ru/photo/4105328/ | media: https://images.pexels.com/photos/7669407/pexels-photo-7669407.jpeg?auto=compress&cs=tinysrgb&w=600&loading=lazy | licence: Pexels License
-- Biscuits & Gravy | biscuits-and-gravy.jpg | source: (Bing image thumbnail, original page unknown) | media: https://tse1.mm.bing.net/th/id/OIP.BvxfGowAgRlinUSPK5lYpgHaE8?r=0&pid=Api | licence: Unknown — source-site terms (not verified as free licence) — WEAK: 474px Bing thumbnail, no Pexels/Unsplash match found after retries
+- Biscuits & Gravy | biscuits-and-gravy.jpg | source: https://www.pexels.com/photo/36903815/ | media: https://images.pexels.com/photos/36903815/pexels-photo-36903815/free-photo-of-golden-biscuits-on-wooden-plate.jpeg?auto=compress&cs=tinysrgb&w=1260 | licence: Pexels License (partial match — biscuits only, no gravy) | 900x600
 - Bagel & Cream Cheese | bagel-and-cream-cheese.jpg | source: https://www.pexels.com/ru-ru/photo/4626/ | media: https://images.pexels.com/photos/12043220/pexels-photo-12043220.jpeg?auto=compress&cs=tinysrgb&w=600&loading=lazy | licence: Pexels License
 - Denver Omelette | denver-omelette.jpg | source: https://ostrali.com/foodr/recipes-with-ostrich-eggs/ | media: https://images.pexels.com/photos/6294359/pexels-photo-6294359.jpeg?w=1000 | licence: Pexels License (generic omelette photo — closest match)
 - Sausage & Egg Muffin | sausage-and-egg-muffin.jpg | source: https://www.cratox.com/es/alimentos/sandwich-de-huevo-en-pan-blanco | media: https://images.pexels.com/photos/7541731/pexels-photo-7541731.jpeg?auto=compress&cs=tinysrgb&w=600 | licence: Pexels License (egg sandwich photo — closest match)
@@ -133,7 +143,7 @@ One line per dish: dish name, slug, source page URL, media URL, licence.
 - Reuben Sandwich | reuben-sandwich.jpg | source: https://www.pexels.com/ro-ro/cauta/ruben/ | media: https://images.pexels.com/photos/23531331/pexels-photo-23531331/free-photo-of-paine-pranz-carne-branza.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500 | licence: Pexels License
 - Buffalo Chicken Wrap | buffalo-chicken-wrap.jpg | source: https://www.pexels.com/search/subway%20rotisserie%20chicken%20wrap/ | media: https://images.pexels.com/photos/29535635/pexels-photo-29535635/free-photo-of-healthy-chicken-wrap-with-fresh-vegetables.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500 | licence: Pexels License (chicken wrap photo — closest match)
 - Cobb Salad | cobb-salad.jpg | source: https://repas-lowcarb.fr/ | media: https://images.pexels.com/photos/12261078/pexels-photo-12261078.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200 | licence: Pexels License
-- New England Clam Chowder | new-england-clam-chowder.jpg | source: https://www.articlesfactory.com/articles/food/new-englands-own-clam-chowder.html | media: https://images.articlesfactory.com/750x0/b25a8cf6-c04e-46ea-90e3-569a592df20a.webp | licence: Unknown — source-site terms (not verified as free licence) — WEAK: no Pexels/Unsplash match found after retries
+- New England Clam Chowder | new-england-clam-chowder.jpg | source: https://www.pexels.com/photo/16357830/ | media: https://images.pexels.com/photos/16357830/pexels-photo-16357830.jpeg?auto=compress&cs=tinysrgb&w=1260 | licence: Pexels License (closest reasonable — seafood chowder, not clams) | 900x675
 - Lobster Roll | lobster-roll.jpg | source: https://www.pexels.com/th-th/photo/20143890/ | media: https://images.pexels.com/photos/20143890/pexels-photo-20143890.png?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | licence: Pexels License
 - Fried Chicken & Waffles | fried-chicken-and-waffles.jpg | source: https://www.pexels.com/photo/31706939/ | media: https://images.pexels.com/photos/31706939/pexels-photo-31706939.jpeg?auto=compress&w=1260&h=750&dpr=1 | licence: Pexels License
 - Chicken Pot Pie | chicken-pot-pie.jpg | source: https://ostrali.com/foodr/dinner-recipes/ | media: https://images.pexels.com/photos/5662158/pexels-photo-5662158.jpeg?w=1000 | licence: Pexels License
