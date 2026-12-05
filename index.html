@@ -24,12 +24,16 @@
 <meta property="og:title" content="What to Eat Wheel — Spin &amp; Decide What to Eat Today">
 <meta property="og:description" content="Can't decide what to eat? Spin the free What to Eat Wheel — 100 dishes for breakfast, lunch, dinner and snacks. Filter by diet, time and budget.">
 <meta property="og:url" content="https://whattoeat-kohl.vercel.app/">
-<meta property="og:image" content="https://whattoeat-kohl.vercel.app/images/margherita-pizza.jpg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://whattoeat-kohl.vercel.app/images/og-margherita-pizza.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="What to Eat Wheel — Spin &amp; Decide What to Eat Today">
 <meta name="twitter:description" content="Can't decide what to eat? Spin the free What to Eat Wheel — 100 dishes for breakfast, lunch, dinner and snacks. Filter by diet, time and budget.">
-<meta name="twitter:image" content="https://whattoeat-kohl.vercel.app/images/margherita-pizza.jpg">
+<meta name="twitter:image" content="https://whattoeat-kohl.vercel.app/images/og-margherita-pizza.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#FAF7F0">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"What should I eat today?","acceptedAnswer":{"@type":"Answer","text":"Spin the wheel above. It picks randomly from 100 real dishes matched to your meal, diet, time and budget — so instead of a generic list, you get one decision you can act on right now, with ingredients included."}},
@@ -41,7 +45,7 @@
 ]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 100 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified":"2026-11-30","author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 100 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified": "2026-12-04","author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/"}}
 </script>
 <style>
 /* Picker Wheel layout, American edition: white header, light-blue tool band, navy + cherry red, dark-navy footer */
@@ -88,6 +92,7 @@ button{cursor:pointer}
 .preset.active{border-color:var(--green);background:var(--green);color:#fff}
 .filters-bar{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;display:flex;gap:14px;margin-bottom:0;overflow-x:auto;scrollbar-width:none}
 .filters-bar::-webkit-scrollbar{display:none}
+@media(min-width:561px){.filters-bar{flex-wrap:wrap;overflow-x:visible}.scroll-row.filters-row .scroll-arrow{display:none}}
 .filter-group{flex:0 0 auto}
 .filter-group label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
 .chips{display:flex;gap:6px;flex-wrap:nowrap}
@@ -559,7 +564,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
     </div>
     <div aria-live="polite" id="resultLive">
       <img id="dishPhoto" class="dish-photo" alt="Photo of the dish the wheel picked" hidden>
-      <h2 class="result-dish" id="dishName">—</h2>
+      <p class="result-dish" id="dishName">—</p>
       <p class="result-desc" id="dishDesc"></p>
       <div class="meta-grid">
         <div class="meta"><span>Estimated cost</span><strong id="dishCost">—</strong></div>
