@@ -38,14 +38,14 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"What should I eat today?","acceptedAnswer":{"@type":"Answer","text":"Spin the wheel above. It picks randomly from 100 real dishes matched to your meal, diet, time and budget — so instead of a generic list, you get one decision you can act on right now, with ingredients included."}},
 {"@type":"Question","name":"What to eat for dinner when I can't decide?","acceptedAnswer":{"@type":"Answer","text":"Tap the “Dinner Dilemma” preset and spin. It filters the wheel to dinner dishes only. Still stuck after one spin? Spin again — or remove the thinking completely and cook whatever the second spin says."}},
-{"@type":"Question","name":"Is there a veg-only option?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set the Veg / Non-Veg filter to Veg and every dish on the wheel is vegetarian. There's also an American Classics preset with comfort-food favorites like meatloaf, mac & cheese and BBQ ribs."}},
+{"@type":"Question","name":"Is there a veg-only option?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set the Veg / Non-Veg filter to Veg and every dish on the wheel is vegetarian."}},
 {"@type":"Question","name":"Can I add my own foods to the wheel?","acceptedAnswer":{"@type":"Answer","text":"Yes — use “Add your own foods” in the Inputs panel. Your items join the spin instantly for this session. Family favorites and fridge-leftover ideas work best. You can also suggest a dish for the wheel."}},
 {"@type":"Question","name":"Is the What to Eat Wheel free?","acceptedAnswer":{"@type":"Answer","text":"Completely free, no sign-up, no download. It runs entirely in your browser as a single lightweight page — which is also why it loads fast on any phone or laptop."}},
 {"@type":"Question","name":"What should I cook tonight?","acceptedAnswer":{"@type":"Answer","text":"Tap the “Dinner Dilemma” preset and spin — the wheel gives you one dinner idea with its ingredients, so you know exactly what to cook tonight. One spin, one decision, no more “I don't know”."}}
 ]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 100 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified": "2026-12-04","author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 100 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified": "2026-12-06","author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/"}}
 </script>
 <style>
 /* Picker Wheel layout, American edition: white header, light-blue tool band, navy + cherry red, dark-navy footer */
@@ -481,7 +481,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
       </button>
       <button type="button" class="option" role="radio" aria-checked="false" data-group="meal" data-val="Lunch">
         <span class="opt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18"/><path d="M5 11a7 7 0 0 1 14 0"/><path d="M2 19h20"/></svg></span>
-        <span><strong>Lunch</strong><small>Midday favourites — bowls, burgers, wraps &amp; salads</small></span>
+        <span><strong>Lunch</strong><small>Midday favorites — bowls, burgers, wraps &amp; salads</small></span>
       </button>
       <button type="button" class="option" role="radio" aria-checked="false" data-group="meal" data-val="Dinner">
         <span class="opt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span>
@@ -507,7 +507,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
       </button>
       <button type="button" class="option" role="radio" aria-checked="false" data-group="diet" data-val="nonveg">
         <span class="opt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 15.5a5 5 0 1 0-7-7 5 5 0 0 0 7 7z"/><path d="M8.5 8.5L3 3"/><path d="M3 7V3h4"/></svg></span>
-        <span><strong>Non-Veg — Meat &amp; Seafood</strong><small>Chicken, beef, fish, prawns &amp; all the classics</small></span>
+        <span><strong>Non-Veg — Meat &amp; Seafood</strong><small>Chicken, beef, fish, shrimp &amp; all the classics</small></span>
       </button>
       <button type="button" class="option" role="radio" aria-checked="false" data-group="diet" data-val="any">
         <span class="opt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg></span>
@@ -809,7 +809,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
 
   <section id="cook-tonight">
     <h2>What to Cook Tonight in 30 Minutes or Less</h2>
-    <p>Short on time tonight? Every dish here is ready in 30 minutes or less. Veg Hakka Noodles takes 20 minutes, Mac &amp; Cheese is done in 25, Chicken Fajitas take 30 minutes and feed a crowd, and Margherita Pizza is ready in 30.</p>
+    <p>Short on time tonight? Every dish here is ready in 30 minutes or less. Quesadillas are ready in 20 minutes, Egg Fried Rice is done in 20, Ramen Bowl takes 30 minutes and warms you up, and Pepperoni Pizza is ready in 30.</p>
     <p><a href="what-to-cook-tonight.html">See all 10 quick ideas for tonight</a></p>
   </section>
 
@@ -817,7 +817,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
     <h2>7. Frequently Asked Questions</h2>
     <details><summary>What should I eat today?</summary><p>Spin the wheel above. It picks randomly from 100 real dishes matched to your meal, diet, time and budget — so instead of a generic list, you get one decision you can act on right now, with ingredients included.</p></details>
     <details><summary>What to eat for dinner when I can't decide?</summary><p>Tap the “Dinner Dilemma” preset and spin. It filters the wheel to dinner dishes only. Still stuck after one spin? Spin again — or remove the thinking completely and cook whatever the second spin says.</p></details>
-    <details><summary>Is there a veg-only option?</summary><p>Yes. Set the Veg / Non-Veg filter to Veg and every dish on the wheel is vegetarian. There's also an American Classics preset with comfort-food favorites like meatloaf, mac & cheese and BBQ ribs.</p></details>
+    <details><summary>Is there a veg-only option?</summary><p>Yes. Set the Veg / Non-Veg filter to Veg and every dish on the wheel is vegetarian.</p></details>
     <details><summary>Can I add my own foods to the wheel?</summary><p>Yes — use “Add your own foods” in the Inputs panel. Your items join the spin instantly for this session. Family favorites and fridge-leftover ideas work best. You can also suggest a dish for the wheel.</p></details>
     <details><summary>Is the What to Eat Wheel free?</summary><p>Completely free, no sign-up, no download. It runs entirely in your browser as a single lightweight page — which is also why it loads fast on any phone or laptop.</p></details>
     <details><summary>What should I cook tonight?</summary><p>Tap the “Dinner Dilemma” preset and spin — the wheel gives you one dinner idea with its ingredients, so you know exactly what to cook tonight. One spin, one decision, no more “I don't know”.</p></details>
@@ -831,7 +831,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <h4>What to Eat Wheel</h4>
         <p>Help you decide what to eat today. Free, no sign-up — spin, decide, eat.</p>
         <p>© 2026 What to Eat Wheel</p>
-        <p>Last updated: November 30, 2026</p>
+        <p>Last updated: December 6, 2026</p>
       </div>
       <div>
         <h4>Tools</h4>
@@ -866,7 +866,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
         <a href="terms-and-conditions.html#disclaimer">Disclaimer</a>
-        <a href="sitemap.html">Sitemap</a>
       </div>
     </div>
     <div class="footer-bottom">What to Eat Wheel — spin, decide, eat. Your custom foods stay in this browser session only.</div>
