@@ -21,16 +21,15 @@
 <meta property="og:title" content="Submit a Suggestion — What to Eat Wheel">
 <meta property="og:description" content="Suggest a new dish, a feature, or report a bug on What to Eat Wheel. We read every suggestion and add the best ones to the wheel.">
 <meta property="og:url" content="https://whattoeat-kohl.vercel.app/suggest.html">
-<meta property="og:image" content="https://whattoeat-kohl.vercel.app/images/og-fruit-and-yogurt-parfait.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://whattoeat-kohl.vercel.app/images/fruit-and-yogurt-parfait.jpg">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="598">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Submit a Suggestion — What to Eat Wheel">
 <meta name="twitter:description" content="Suggest a new dish, a feature, or report a bug on What to Eat Wheel. We read every suggestion and add the best ones to the wheel.">
-<meta name="twitter:image" content="https://whattoeat-kohl.vercel.app/images/og-fruit-and-yogurt-parfait.jpg">
+<meta name="twitter:image" content="https://whattoeat-kohl.vercel.app/images/fruit-and-yogurt-parfait.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#FAF7F0">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 /* Picker Wheel layout, American edition: white header, light-blue tool band, navy + cherry red, dark-navy footer */
 :root{
@@ -188,7 +187,7 @@ summary{font-weight:800;cursor:pointer;padding:10px 0}
 details p{color:var(--muted);margin:0 0 12px}
 /* Footer — dark green, like Picker Wheel */
 footer{background:#16294A;color:#DDE8D2;margin-top:30px;padding:34px 0 40px}
-.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:24px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr 1fr;gap:24px}
 footer h4{color:#fff;margin:0 0 10px;font-size:.95rem}
 footer a{color:#DDE8D2;text-decoration:none;display:block;padding:3px 0;font-size:.92rem}
 footer a:hover{color:#fff;text-decoration:underline}
@@ -220,6 +219,12 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .form-field input,.form-field select,.form-field textarea{width:100%;border:1.5px solid var(--line2);border-radius:10px;padding:10px 12px;font:inherit;color:var(--ink);background:#fff}
 .form-field textarea{min-height:140px;resize:vertical}
 .form-field .hint{font-size:.85rem;color:var(--muted);font-weight:400}
+
+.keypoints{border:1.5px solid var(--leaf);border-radius:var(--radius);background:var(--leaf-bg);padding:16px 20px;margin-bottom:28px}
+.keypoints>strong{display:block;margin-bottom:8px}
+.keypoints ul{margin:0;padding-left:22px}
+.keypoints li{margin:4px 0}
+.sources{color:var(--muted);font-size:.92rem}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebPage", "name": "Submit a Suggestion — What to Eat Wheel", "url": "https://whattoeat-kohl.vercel.app/suggest.html", "description": "Suggest a new dish, a feature, or report a bug on What to Eat Wheel. We read every suggestion and add the best ones to the wheel.", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "What to Eat Wheel", "url": "https://whattoeat-kohl.vercel.app/"}}
@@ -279,6 +284,12 @@ footer p{margin:0 0 10px;font-size:.92rem}
     </form>
   </section>
   <section>
+    <h2>What makes a good suggestion</h2>
+    <p>A dish suggestion is most useful when it comes with the facts the wheel needs: the dish name, its main ingredients, which meal it fits (breakfast, lunch, dinner or snack), roughly how long it takes, and whether it is $ Cheap, $$ Medium or $$$ Treat. Before suggesting a dish, check the <a href="/#ideas">full dish list</a> on the homepage — if it is already there, the wheel already knows it.</p>
+    <p>Feature and preset ideas are judged the same way: does it make deciding faster, and does it fit the wheel? A new preset that answers a real question (&ldquo;what should I eat when I am alone?&rdquo;) is more useful than a new filter nobody asked for. How suggestions are judged is set out in the <a href="editorial-policy.html">Editorial Policy</a>.</p>
+    <p>Found a mistake instead of an idea — a wrong time, budget or ingredient? That goes to the <a href="corrections.html">Corrections</a> page, so it gets fixed and listed. Or send it through this form and say it is a correction.</p>
+  </section>
+  <section>
     <h2>What happens next</h2>
     <p>We read every suggestion. Dish ideas that fit the wheel get added in a future update. We only reply if you left an email address — and only about your suggestion.</p>
   </section>
@@ -305,19 +316,24 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <a href="/#tool">Fast-Food Night</a>
         <a href="/#tool">Budget Bites</a>
         <a href="/#ideas">All Food Ideas</a>
-        <a href="breakfast-ideas.html">What to Eat for Breakfast</a>
-        <a href="snack-ideas.html">What to Eat for a Snack</a>
-        <a href="lunch-ideas.html">What to Eat for Lunch</a>
+      </div>
+      <div>
+        <h4>Meal Ideas</h4>
         <a href="dinner-ideas.html">What to Eat for Dinner</a>
         <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
+        <a href="lunch-ideas.html">What to Eat for Lunch</a>
         <a href="what-should-i-eat.html">What Should I Eat?</a>
+        <a href="breakfast-ideas.html">What to Eat for Breakfast</a>
+        <a href="snack-ideas.html">What to Eat for a Snack</a>
       </div>
       <div>
         <h4>About</h4>
         <a href="about.html">About Us</a>
-        <a href="/#what-is">What is this wheel?</a>
-        <a href="/#how-to-use">How to use it</a>
-        <a href="/#faq">FAQ</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="author.html">Author</a>
+        <a href="editorial-policy.html">Editorial Policy</a>
+        <a href="corrections.html">Corrections</a>
+        <a href="contact.html">Contact</a>
         <a href="suggest.html">Submit a Suggestion</a>
       </div>
       <div>

@@ -21,16 +21,15 @@
 <meta property="og:title" content="About Us — How the What to Eat Wheel Picks Your Meal">
 <meta property="og:description" content="What to Eat Wheel is a free tool that picks what to eat for you. Learn how the wheel works, what's on it, and why it needs no sign-up.">
 <meta property="og:url" content="https://whattoeat-kohl.vercel.app/about.html">
-<meta property="og:image" content="https://whattoeat-kohl.vercel.app/images/og-avocado-toast.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://whattoeat-kohl.vercel.app/images/avocado-toast.jpg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="900">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="About Us — How the What to Eat Wheel Picks Your Meal">
 <meta name="twitter:description" content="What to Eat Wheel is a free tool that picks what to eat for you. Learn how the wheel works, what's on it, and why it needs no sign-up.">
-<meta name="twitter:image" content="https://whattoeat-kohl.vercel.app/images/og-avocado-toast.jpg">
+<meta name="twitter:image" content="https://whattoeat-kohl.vercel.app/images/avocado-toast.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#FAF7F0">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 /* Picker Wheel layout, American edition: white header, light-blue tool band, navy + cherry red, dark-navy footer */
 :root{
@@ -188,7 +187,7 @@ summary{font-weight:800;cursor:pointer;padding:10px 0}
 details p{color:var(--muted);margin:0 0 12px}
 /* Footer — dark green, like Picker Wheel */
 footer{background:#16294A;color:#DDE8D2;margin-top:30px;padding:34px 0 40px}
-.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:24px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr 1fr;gap:24px}
 footer h4{color:#fff;margin:0 0 10px;font-size:.95rem}
 footer a{color:#DDE8D2;text-decoration:none;display:block;padding:3px 0;font-size:.92rem}
 footer a:hover{color:#fff;text-decoration:underline}
@@ -220,6 +219,12 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .form-field input,.form-field select,.form-field textarea{width:100%;border:1.5px solid var(--line2);border-radius:10px;padding:10px 12px;font:inherit;color:var(--ink);background:#fff}
 .form-field textarea{min-height:140px;resize:vertical}
 .form-field .hint{font-size:.85rem;color:var(--muted);font-weight:400}
+
+.keypoints{border:1.5px solid var(--leaf);border-radius:var(--radius);background:var(--leaf-bg);padding:16px 20px;margin-bottom:28px}
+.keypoints>strong{display:block;margin-bottom:8px}
+.keypoints ul{margin:0;padding-left:22px}
+.keypoints li{margin:4px 0}
+.sources{color:var(--muted);font-size:.92rem}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebPage", "name": "About Us — How the What to Eat Wheel Picks Your Meal", "url": "https://whattoeat-kohl.vercel.app/about.html", "description": "What to Eat Wheel is a free tool that picks what to eat for you. Learn how the wheel works, what's on it, and why it needs no sign-up.", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "What to Eat Wheel", "url": "https://whattoeat-kohl.vercel.app/"}}
@@ -239,6 +244,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
 <main class="article-wrap article">
   <p><a href="/">← Back to the wheel</a></p>
   <h1>About Us</h1>
+  <p><em>By <a href="author.html">Abdul Rehman</a> — the person who built and maintains the wheel.</em></p>
   <section>
     <p>What to Eat Wheel is a free tool that answers one small question with a big daily cost: <strong>what should I eat today?</strong> Set a few filters, spin the wheel, and you get one dish — with the ingredients you need to make it.</p>
     <p>No account, no download, no sign-up. It runs entirely in your browser.</p>
@@ -267,10 +273,26 @@ footer p{margin:0 0 10px;font-size:.92rem}
   </section>
   <section>
     <h2>Who makes this</h2>
-    <p>What to Eat Wheel is built and maintained by Abdul Rehman. Questions or corrections? Write to <a href="mailto:mabdulrahman1322@gmail.com">mabdulrahman1322@gmail.com</a>.</p>
+    <p>What to Eat Wheel is built and maintained by <a href="author.html">Abdul Rehman</a>. Questions or corrections? Write to <a href="mailto:mabdulrahman1322@gmail.com">mabdulrahman1322@gmail.com</a>.</p>
     <p>How the numbers are set: every dish’s cooking time, budget level and ingredient list comes from the wheel’s own dish list. Prices are shown only as $ Cheap, $$ Medium or $$$ Treat, and no calorie figures are given anywhere on the site, because they are never invented. On this site, veg means no meat or fish. Two dishes list an optional extra that is not veg: Avocado Toast lists egg as optional, and Bagel &amp; Cream Cheese lists smoked salmon as optional. Both say so on their cards.</p>
   </section>
 
+  <section>
+    <h2>Why a wheel, not a list</h2>
+    <p>A list of 100 dishes does not answer the question — it just moves the deciding from the kitchen to the list. The wheel answers it by removing the choice: you set the limits that matter (meal, diet, time, budget) and one spin gives you one dish. That is the whole idea. If you want the list anyway, it is on the homepage under &ldquo;Browse All Food Ideas&rdquo; — all 100 dishes, searchable, with ingredients.</p>
+  </section>
+  <section>
+    <h2>What the wheel does not do</h2>
+    <p>It does not keep an account for you, track what you pick, or remember you between visits — there is nothing to sign into and nothing stored. It does not give calorie counts or nutrition advice, because those figures are never invented here: every dish carries only the facts in the dish list (meal, veg or non-veg, time, budget, cuisine, ingredients). And it does not pretend the pick is clever — it is random, by design. A random pick you cook beats a perfect pick you are still debating. For the full method and its limits, see <a href="how-it-works.html">How It Works</a>.</p>
+  </section>
+  <section>
+    <h2>How this site is funded</h2>
+    <p>The wheel is free and shows no ads right now. The plan is to fund it later with contextual display ads through Google AdSense, kept away from the wheel and the result card so ads never get in the way of deciding. There is no paid placement: no dish, preset or page on this site is sponsored, and suggestions are judged only on whether they fit the wheel. See the <a href="editorial-policy.html">Editorial Policy</a> for the full rules.</p>
+  </section>
+  <section>
+    <h2>Who writes the words</h2>
+    <p>Abdul Rehman writes and maintains every page. Some pages are drafted with the help of AI, then checked by him against the wheel&rsquo;s own dish list before publishing — no page goes live as raw AI output, and every time, budget and ingredient claim is verified against the dish data. If a claim is wrong, it gets fixed and listed on the <a href="corrections.html">Corrections</a> page. The <a href="editorial-policy.html">Editorial Policy</a> sets out the sourcing and review rules in full.</p>
+  </section>
   <section>
     <h2>Got an idea?</h2>
     <p>Missing a dish, want a new preset, or found a bug? Tell me on the <a href="suggest.html">Submit a Suggestion</a> page — I read every suggestion.</p>
@@ -299,19 +321,24 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <a href="/#tool">Fast-Food Night</a>
         <a href="/#tool">Budget Bites</a>
         <a href="/#ideas">All Food Ideas</a>
-        <a href="breakfast-ideas.html">What to Eat for Breakfast</a>
-        <a href="snack-ideas.html">What to Eat for a Snack</a>
-        <a href="lunch-ideas.html">What to Eat for Lunch</a>
+      </div>
+      <div>
+        <h4>Meal Ideas</h4>
         <a href="dinner-ideas.html">What to Eat for Dinner</a>
         <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
+        <a href="lunch-ideas.html">What to Eat for Lunch</a>
         <a href="what-should-i-eat.html">What Should I Eat?</a>
+        <a href="breakfast-ideas.html">What to Eat for Breakfast</a>
+        <a href="snack-ideas.html">What to Eat for a Snack</a>
       </div>
       <div>
         <h4>About</h4>
         <a href="about.html">About Us</a>
-        <a href="/#what-is">What is this wheel?</a>
-        <a href="/#how-to-use">How to use it</a>
-        <a href="/#faq">FAQ</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="author.html">Author</a>
+        <a href="editorial-policy.html">Editorial Policy</a>
+        <a href="corrections.html">Corrections</a>
+        <a href="contact.html">Contact</a>
         <a href="suggest.html">Submit a Suggestion</a>
       </div>
       <div>
