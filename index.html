@@ -910,7 +910,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
 var RAW=[
 ["Pancakes with Berries","Breakfast",1,20,1,"American","Flour, eggs, milk, baking powder, berries, maple syrup"],
 ["Scrambled Eggs & Toast","Breakfast",0,10,1,"American","Eggs, butter, bread, milk, black pepper"],
-["Avocado Toast","Breakfast",1,10,2,"Continental","Sourdough, avocado, lemon, chilli flakes, egg (optional)"],
+["Avocado Toast","Breakfast",1,10,2,"Continental","Sourdough, avocado, lemon, chilli flakes"],
 ["French Toast","Breakfast",1,15,1,"American","Bread, eggs, milk, cinnamon, sugar"],
 ["Oatmeal Bowl","Breakfast",1,10,1,"Healthy","Oats, milk, banana, honey, nuts"],
 ["Egg & Cheese Sandwich","Breakfast",0,10,1,"American","Bread, egg, cheese slice, butter, ketchup"],
@@ -983,7 +983,7 @@ var RAW=[
 ["Banana Bread Slice","Snack",1,10,1,"American","Banana bread, butter"],
 ["Popcorn Bowl","Snack",1,10,1,"American","Popcorn kernels, butter, salt"],
 ["Biscuits & Gravy","Breakfast",0,30,1,"American","Biscuits, sausage, milk, flour, black pepper"],
-["Bagel & Cream Cheese","Breakfast",1,5,1,"American","Bagel, cream cheese, chives, smoked salmon (optional)"],
+["Bagel & Cream Cheese","Breakfast",1,5,1,"American","Bagel, cream cheese, chives"],
 ["Denver Omelette","Breakfast",0,20,1,"American","Eggs, ham, bell pepper, onion, cheddar cheese"],
 ["Sausage & Egg Muffin","Breakfast",0,15,1,"American","English muffin, sausage patty, egg, cheese"],
 ["Breakfast Hash","Breakfast",0,25,1,"American","Potatoes, eggs, bell pepper, onion, sausage"],
@@ -1417,7 +1417,7 @@ function applyPreset(key){
   }
   if(key==="fastfood"){
     setFilter("meal","any");setFilter("diet","any");setFilter("time","30");setFilter("budget","any");
-    var ff=shuffle(dishes().filter(function(d){return /Burger|Pizza|Fries|Nuggets|Wings|Nachos|Tacos/.test(d.name)}));
+    var ff=shuffle(dishes().filter(function(d){return /Burger|Pizza|Fries|Nuggets|Wings|Nachos|Tacos/.test(d.name)&&d.time<=30}));
     buildWheelFrom(ff.slice(0,10),ff.length+" fast-food favorites · "+Math.min(10,ff.length)+" on the wheel");
     return;
   }
