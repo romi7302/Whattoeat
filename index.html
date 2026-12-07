@@ -25,19 +25,20 @@
 <meta property="og:description" content="Can't decide what to eat? Spin the free What to Eat Wheel — 100 dishes for breakfast, lunch, dinner and snacks. Filter by diet, time and budget.">
 <meta property="og:url" content="https://whattoeat-kohl.vercel.app/">
 <meta property="og:image" content="https://whattoeat-kohl.vercel.app/images/margherita-pizza.jpg">
-<meta property="og:image:width" content="900">
-<meta property="og:image:height" content="470">
+<meta property="og:image:width" content="360">
+<meta property="og:image:height" content="188">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="What to Eat Wheel — Spin &amp; Decide What to Eat Today">
 <meta name="twitter:description" content="Can't decide what to eat? Spin the free What to Eat Wheel — 100 dishes for breakfast, lunch, dinner and snacks. Filter by diet, time and budget.">
 <meta name="twitter:image" content="https://whattoeat-kohl.vercel.app/images/margherita-pizza.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#FAF7F0">
 <script type="application/ld+json">
 {"@context": "https://schema.org","@type": "FAQPage","mainEntity": [{"@type": "Question","name": "What should I eat today?","acceptedAnswer": {"@type": "Answer","text": "Spin the wheel above. It picks randomly from 100 real dishes matched to your meal, diet, time and budget — so instead of a generic list, you get one decision you can act on right now, with ingredients included."}},{"@type": "Question","name": "What to eat for dinner when I can't decide?","acceptedAnswer": {"@type": "Answer","text": "Tap the “Dinner Dilemma” preset and spin. It filters the wheel to dinner dishes only. Still stuck after one spin? Spin again — or remove the thinking completely and cook whatever the second spin says."}},{"@type": "Question","name": "Is there a veg-only option?","acceptedAnswer": {"@type": "Answer","text": "Yes. Set the Veg / Non-Veg filter to Veg and every dish on the wheel is vegetarian."}},{"@type": "Question","name": "Can I add my own foods to the wheel?","acceptedAnswer": {"@type": "Answer","text": "Yes — use “Add your own foods” in the Inputs panel. Your items join the spin instantly for this session. Family favorites and fridge-leftover ideas work best. You can also suggest a dish for the wheel."}},{"@type": "Question","name": "Is the What to Eat Wheel free?","acceptedAnswer": {"@type": "Answer","text": "Completely free, no sign-up, no download. It runs entirely in your browser as a single lightweight page — which is also why it loads fast on any phone or laptop."}},{"@type": "Question","name": "What should I cook tonight?","acceptedAnswer": {"@type": "Answer","text": "Tap the “Dinner Dilemma” preset and spin — the wheel gives you one dinner idea with its ingredients, so you know exactly what to cook tonight. One spin, one decision, no more “I don't know”."}},{"@type": "Question","name": "How many dishes are on the wheel?","acceptedAnswer": {"@type": "Answer","text": "100 dishes: 22 breakfasts, 27 lunches, 35 dinners and 16 snacks. 41 are vegetarian, 80 take 30 minutes or less, and 41 are $ Cheap."}},{"@type": "Question","name": "Does the wheel remember what I picked?","acceptedAnswer": {"@type": "Answer","text": "No. Nothing is saved — no account, no history stored anywhere. Your filters, hidden dishes and added foods live only in this browser tab, and the spin count resets when you reload the page. Close the tab and everything is gone."}}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 100 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified": "2026-12-06","author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 100 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified": "2026-12-07","author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeat-kohl.vercel.app/"}}
 </script>
 <style>
 /* Picker Wheel layout, American edition: white header, light-blue tool band, navy + cherry red, dark-navy footer */
@@ -69,7 +70,7 @@ button{cursor:pointer}
 .hbtn.primary{background:var(--green);border-color:var(--green);color:#fff}
 .hbtn.primary:hover{background:var(--green-d)}
 /* Tool band — pale sage green, wheel left, inputs panel right */
-.tool-band{background:linear-gradient(rgba(250,247,240,.15),rgba(250,247,240,.15)),url(images/food-background.jpg) center/cover no-repeat;border-bottom:1px solid var(--line);padding:20px 0 30px}
+.tool-band{background:radial-gradient(1000px 420px at 12% 0%,rgba(255,255,255,.95),rgba(255,255,255,0) 60%),radial-gradient(900px 500px at 88% 100%,rgba(60,60,60,.08),rgba(60,60,60,0) 55%),radial-gradient(700px 320px at 50% 40%,rgba(255,255,255,.8),rgba(255,255,255,0) 70%),linear-gradient(180deg,#ffffff 0%,#f4f2ec 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -18px 30px rgba(0,0,0,.05);border-bottom:1px solid var(--line);padding:20px 0 30px}
 .presets{display:flex;gap:8px;flex-wrap:nowrap;margin-bottom:0;overflow-x:auto;scrollbar-width:none;padding:4px 2px}
 .scroll-row{display:flex;align-items:center;gap:8px;margin-bottom:14px}
 .scroll-row.filters-row{margin-bottom:20px}
@@ -850,20 +851,20 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <h4>What to Eat Wheel</h4>
         <p>Help you decide what to eat today. Free, no sign-up — spin, decide, eat.</p>
         <p>© 2026 What to Eat Wheel</p>
-        <p>Last updated: December 6, 2026</p>
+        <p>Last updated: December 7, 2026</p>
       </div>
       <div>
         <h4>Tools</h4>
-        <a href="/#tool">Breakfast Wheel</a>
-        <a href="/#tool">Lunch Wheel</a>
-        <a href="/#tool">Dinner Wheel</a>
-        <a href="/#tool">American Classics Wheel</a>
+        <a href="/?preset=breakfast15#tool" data-preset-link="breakfast15">Breakfast Wheel</a>
+        <a href="/?preset=lunch#tool" data-preset-link="lunch">Lunch Wheel</a>
+        <a href="/?preset=dinner#tool" data-preset-link="dinner">Dinner Wheel</a>
+        <a href="/?preset=american#tool" data-preset-link="american">American Classics Wheel</a>
       </div>
       <div>
         <h4>Popular</h4>
-        <a href="/#tool">Healthy Lunch</a>
-        <a href="/#tool">Fast-Food Night</a>
-        <a href="/#tool">Budget Bites</a>
+        <a href="/?preset=healthy#tool" data-preset-link="healthy">Healthy Lunch</a>
+        <a href="/?preset=fastfood#tool" data-preset-link="fastfood">Fast-Food Night</a>
+        <a href="/?preset=budget#tool" data-preset-link="budget">Budget Bites</a>
         <a href="/#ideas">All Food Ideas</a>
       </div>
       <div>
@@ -1507,6 +1508,8 @@ wireScrollRow("filtersBar", "filtersPrev", "filtersNext");
 buildWheel();
 renderGrid("");
 startIdle();
+// Preset from URL (?preset=...) — footer links on every page use this
+(function(){try{var q=new URLSearchParams(window.location.search).get("preset");if(q&&PRESETS[q]){applyPreset(q);}}catch(e){}})();
 
 /* ---------- 4-step meal wizard (below the wheel) ---------- */
 var wizDishes=RAW.map(function(r){return{name:r[0],meal:r[1],veg:r[2]===1,time:r[3],budget:r[4],cuisine:r[5],ing:r[6]}});

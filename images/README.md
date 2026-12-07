@@ -1,8 +1,9 @@
 # Dish photos for the What to Eat Wheel site
 
 100 photos — one per dish in the site's RAW list — plus `placeholder.jpg` for user-added custom dishes.
-All resized to max 900px wide, JPEG quality 81. Total images/ size: ~7.94 MB (101 JPEGs).
+All resized to max 360px wide, JPEG quality 81 (resized 5 Dec 2026). Total images/ size: ~2.6 MB (102 JPEGs).
 Photos are referenced by `index.html` as `images/<slug>.jpg` (see the `DISH_PHOTOS` map).
+Dimensions listed per photo below are the original source dimensions; the stored files are all 360px wide (resized 5 Dec 2026).
 Nothing here is AI-generated; all are real photography. Licence is recorded per photo below.
 
 ## Placeholder (custom dishes)
@@ -30,12 +31,12 @@ Nothing here is AI-generated; all are real photography. Licence is recorded per 
 
 - A few matches are closest-reasonable rather than exact: Denver Omelette (generic omelette), Sausage & Egg Muffin (egg sandwich), Buffalo Chicken Wrap (plain chicken wrap), Shrimp & Grits (shrimp dish, grits not visible), Muesli & Milk (granola bowl).
 - Match unverified from URL/title alone: Grilled Fish & Rice, Chicken Burger, Chicken Manchurian & Rice.
-- Several photos are below 900px wide because the source itself was small (smallest: Quinoa Buddha Bowl 467x350) — fine at result-card size.
+- A few source photos were small (smallest: Quinoa Buddha Bowl 467x350); all files are now 360px wide — fine at result-card size.
 
 
 ## Replaced 30 Nov 2026 — licence-flagged photos now Pexels
 
-The 6 photos flagged in "Known weak spots" were replaced with Pexels License photos (all verified live on pexels.com, max 900px wide, JPEG quality 81). The old unlicensed files are gone; the per-dish entries in Batches A/B/C below now point at the new Pexels sources.
+The 6 photos flagged in "Known weak spots" were replaced with Pexels License photos (all verified live on pexels.com, JPEG quality 81; resized to 360px wide on 5 Dec 2026 like the rest). The old unlicensed files are gone; the per-dish entries in Batches A/B/C below now point at the new Pexels sources.
 
 | Dish | File | Pexels page | Match |
 |---|---|---|---|
@@ -49,38 +50,38 @@ The 6 photos flagged in "Known weak spots" were replaced with Pexels License pho
 
 # Dish photo sources — Batch A (30 dishes)
 
-All photos resized to max 900px wide, JPEG quality 81. Licence per source page; Pexels/Unsplash preferred where available.
+All photos resized to max 360px wide, JPEG quality 81. Licence per source page; Pexels/Unsplash preferred where available.
 
 - Scrambled Eggs & Toast | scrambled-eggs-and-toast.jpg | page: https://www.pexels.com/ca-es/foto/pa-menjar-plat-esmorzar-dinar-27396342/ | media: https://images.pexels.com/photos/32695308/pexels-photo-32695308/free-photo-of-delicios-esmorzar-amb-ous-remenats-i-cafe.jpeg?w=600 | licence: Pexels License | 600x800
-- French Toast | french-toast.jpg | page: https://wallpapers.techlomedia.in/wallpaper/desktop/fullsize-39069623.html | media: https://images.pexels.com/photos/39069623/pexels-photo-39069623.jpeg | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x600
+- French Toast | french-toast.jpg | media: https://images.pexels.com/photos/39069623/pexels-photo-39069623.jpeg | licence: Pexels License (photo hosted on Pexels CDN) | 900x600
 - Oatmeal Bowl | oatmeal-bowl.jpg | page: https://www.pexels.com/es-es/buscar/linaza/ | media: https://images.pexels.com/photos/5604832/pexels-photo-5604832.jpeg?cs=srgb&dl=pexels-thieaalhoz-5604832.jpg&fm=jpg | licence: Pexels License | 900x675
 - Egg & Cheese Sandwich | egg-and-cheese-sandwich.jpg | page: https://www.pexels.com/search/egg%20sandwich/?page=6 | media: https://images.pexels.com/photos/139746/pexels-photo-139746.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500 | licence: Pexels License | 500x333
-- Smoothie Bowl | smoothie-bowl.jpg | page: https://flagship.catalogs.com/library/top_10_weight_loss_smoothie_recipes | media: https://images.pexels.com/photos/4099238/pexels-photo-4099238.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x600
+- Smoothie Bowl | smoothie-bowl.jpg | media: https://images.pexels.com/photos/4099238/pexels-photo-4099238.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260 | licence: Pexels License (photo hosted on Pexels CDN) | 900x600
 - Shakshuka | shakshuka.jpg | page: https://www.pexels.com/photo/black-ceramic-bowl-with-food-6275095/ | media: https://images.pexels.com/photos/6275095/pexels-photo-6275095.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | licence: Pexels License | 900x470
 - Waffles | waffles.jpg | page: https://www.pexels.com/zh-cn/photo/7937489/ | media: https://images.pexels.com/photos/12960323/pexels-photo-12960323.jpeg?auto=compress&cs=tinysrgb&w=600&loading=lazy | licence: Pexels License | 600x896
 - Breakfast Burrito | breakfast-burrito.jpg | page: https://www.pexels.com/zh-cn/photo/5848698/ | media: https://images.pexels.com/photos/5848092/pexels-photo-5848092.jpeg?auto=compress&cs=tinysrgb&w=600&loading=lazy | licence: Pexels License | 600x400
-- Fruit & Yogurt Parfait | fruit-and-yogurt-parfait.jpg | page: https://ostrali.com/foodr/recipes-for-5-year-olds-to-make/ | media: https://images.pexels.com/photos/11182249/pexels-photo-11182249.jpeg?w=1000 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x598
+- Fruit & Yogurt Parfait | fruit-and-yogurt-parfait.jpg | media: https://images.pexels.com/photos/11182249/pexels-photo-11182249.jpeg?w=1000 | licence: Pexels License (photo hosted on Pexels CDN) | 900x598
 - Chicken Burger | chicken-burger.jpg | page: https://www.pexels.com/es-es/foto/pollo-delicioso-sabroso-nam-8553937/ | media: https://images.pexels.com/photos/18796077/pexels-photo-18796077/free-photo-of-hamburguesa.jpeg?auto=compress&cs=tinysrgb&w=600&loading=lazy | licence: Pexels License | 600x888
-- Veg Fried Rice | veg-fried-rice.jpg | page: https://dinnerplans.online/page/8/ | media: https://images.pexels.com/photos/35071826/pexels-photo-35071826.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x470
-- Caesar Salad | caesar-salad.jpg | page: https://kitchendivas.com/8-easy-upgrades-that-make-chicken-caesar-salad-taste-restaurant-level/ | media: https://images.pexels.com/photos/35532838/pexels-photo-35532838.jpeg | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x609
-- Club Sandwich | club-sandwich.jpg | page: https://ostrali.com/foodr/dinner-ideas-for-leftover-ham-recipes/ | media: https://images.pexels.com/photos/13983277/pexels-photo-13983277.jpeg?w=1000 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x1125
+- Veg Fried Rice | veg-fried-rice.jpg | media: https://images.pexels.com/photos/35071826/pexels-photo-35071826.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | licence: Pexels License (photo hosted on Pexels CDN) | 900x470
+- Caesar Salad | caesar-salad.jpg | media: https://images.pexels.com/photos/35532838/pexels-photo-35532838.jpeg | licence: Pexels License (photo hosted on Pexels CDN) | 900x609
+- Club Sandwich | club-sandwich.jpg | media: https://images.pexels.com/photos/13983277/pexels-photo-13983277.jpeg?w=1000 | licence: Pexels License (photo hosted on Pexels CDN) | 900x1125
 - Pasta Alfredo | pasta-alfredo.jpg | page: https://www.pexels.com/search/garlic%20parmesan%20chicken%20penne%20pasta%20crock%20pot/ | media: https://images.pexels.com/photos/4371848/pexels-photo-4371848.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500 | licence: Pexels License | 500x375
 - Grilled Fish & Rice | grilled-fish-and-rice.jpg | page: https://www.pexels.com/de-de/suche/mandi/ | media: https://images.pexels.com/photos/18698241/pexels-photo-18698241/free-photo-of-brot-lebensmittel-essen-salat.jpeg?auto=compress&cs=tinysrgb&w=600 | licence: Pexels License | 600x600
 - Chicken Chow Mein | chicken-chow-mein.jpg | page: https://www.pexels.com/photo/delicious-chicken-chow-mein-in-blue-bowl-40263070/ | media: https://images.pexels.com/photos/40263070/pexels-photo-40263070.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | licence: Pexels License | 900x470
-- Quinoa Buddha Bowl | quinoa-buddha-bowl.jpg | page: https://nutrola.app/fi/recipes/e6de097f-fcc9-4037-ae44-ac7fa3afc1de | media: https://images.pexels.com/photos/17597408/pexels-photo-17597408.jpeg?auto=compress&cs=tinysrgb&h=350 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 467x350
-- Tuna Salad Sandwich | tuna-salad-sandwich.jpg | page: https://ostrali.com/foodr/recipes-with-tuna/ | media: https://images.pexels.com/photos/9180209/pexels-photo-9180209.jpeg?w=1000 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x1350
+- Quinoa Buddha Bowl | quinoa-buddha-bowl.jpg | media: https://images.pexels.com/photos/17597408/pexels-photo-17597408.jpeg?auto=compress&cs=tinysrgb&h=350 | licence: Pexels License (photo hosted on Pexels CDN) | 467x350
+- Tuna Salad Sandwich | tuna-salad-sandwich.jpg | media: https://images.pexels.com/photos/9180209/pexels-photo-9180209.jpeg?w=1000 | licence: Pexels License (photo hosted on Pexels CDN) | 900x1350
 - Pepperoni Pizza | pepperoni-pizza.jpg | page: https://www.pexels.com/search/favorite/ | media: https://images.pexels.com/photos/13730505/pexels-photo-13730505.jpeg?auto=compress&cs=tinysrgb&w=600 | licence: Pexels License | 600x900
 - Veg Hakka Noodles | veg-hakka-noodles.jpg | page: https://www.pexels.com/th-th/photo/8983416/ | media: https://images.pexels.com/photos/3926121/pexels-photo-3926121.jpeg?auto=compress&w=600 | licence: Pexels License | 600x390
-- Salmon & Veggies | salmon-and-veggies.jpg | page: https://www.health-habits.com/natural-anti-inflammatory-foods-and-habits/ | media: https://images.pexels.com/photos/14515103/pexels-photo-14515103.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x470
+- Salmon & Veggies | salmon-and-veggies.jpg | media: https://images.pexels.com/photos/14515103/pexels-photo-14515103.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | licence: Pexels License (photo hosted on Pexels CDN) | 900x470
 - Tacos al Pastor | tacos-al-pastor.jpg | page: https://www.pexels.com/photo/delicious-tacos-al-pastor-with-fresh-garnish-34289264/ | media: https://images.pexels.com/photos/34289264/pexels-photo-34289264.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | licence: Pexels License | 900x470
 - Chicken Manchurian & Rice | chicken-manchurian-and-rice.jpg | page: https://www.pexels.com/photo/close-up-shot-of-a-bowl-of-dish-9148224/ | media: https://images.pexels.com/photos/9148224/pexels-photo-9148224.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1 | licence: Pexels License | 900x1350
-- Lasagna | lasagna.jpg | page: https://levant-l2k3.onrender.com/ | media: https://images.pexels.com/photos/5949903/pexels-photo-5949903.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x1350
+- Lasagna | lasagna.jpg | media: https://images.pexels.com/photos/5949903/pexels-photo-5949903.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260 | licence: Pexels License (photo hosted on Pexels CDN) | 900x1350
 - Chicken Fajitas | chicken-fajitas.jpg | page: https://www.pexels.com/search/acapulco%20mexican%20restaurant%20lawrence%20menu/ | media: https://images.pexels.com/photos/32371273/pexels-photo-32371273/free-photo-of-grilled-chicken-fajitas-with-sizzling-vegetables.jpeg?w=600 | licence: Pexels License | 600x400
-- Ramen Bowl | ramen-bowl.jpg | page: https://www.posreview.us/2026/07/5-star-japanese-in-flowery-branch.html | media: https://images.pexels.com/photos/31264126/pexels-photo-31264126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x600
+- Ramen Bowl | ramen-bowl.jpg | media: https://images.pexels.com/photos/31264126/pexels-photo-31264126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 | licence: Pexels License (photo hosted on Pexels CDN) | 900x600
 - Mushroom Risotto | mushroom-risotto.jpg | page:  | media: https://images.pexels.com/photos/14623907/pexels-photo-14623907.jpeg?h=1000&w=1500&fit=crop | licence: Pexels License | 900x600
-- Grilled Chicken Steak | grilled-chicken-steak.jpg | page: https://quickmeals.help/page/7/ | media: https://images.pexels.com/photos/33332968/pexels-photo-33332968.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 900x470
+- Grilled Chicken Steak | grilled-chicken-steak.jpg | media: https://images.pexels.com/photos/33332968/pexels-photo-33332968.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200 | licence: Pexels License (photo hosted on Pexels CDN) | 900x470
 - Veg Burrito Bowl | veg-burrito-bowl.jpg | page: https://www.pexels.com/photo/10696501/ | media: https://images.pexels.com/photos/10696501/pexels-photo-10696501.jpeg?auto=compress&cs=tinysrgb&w=1260 | licence: Pexels License | 900x600
-- Fish & Chips | fish-and-chips.jpg | page: https://dinehalal.uk/blog/category/culture-heritage | media: https://images.pexels.com/photos/30654938/pexels-photo-30654938.jpeg?auto=compress&cs=tinysrgb&h=350 | licence: Source page licence — see page URL (not Pexels/Unsplash) | 525x350
+- Fish & Chips | fish-and-chips.jpg | media: https://images.pexels.com/photos/30654938/pexels-photo-30654938.jpeg?auto=compress&cs=tinysrgb&h=350 | licence: Pexels License (photo hosted on Pexels CDN) | 525x350
 
 # Dish photo sources — Batch B (30 dishes)
 
