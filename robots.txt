@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: https://whattoeat-kohl.vercel.app/sitemap.xml
+Sitemap: https://whattoeatwheel.online/sitemap.xml
 
 # Allow Google's ad crawlers so AdSense can review the site when ads are added.
 User-agent: Mediapartners-Google
