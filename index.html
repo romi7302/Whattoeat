@@ -113,12 +113,12 @@ button{cursor:pointer}
 .country-section h2{font-size:1.18rem;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px}
 .country-section h2 svg{width:22px;height:22px;stroke:var(--tomato);flex:none}
 .country-section p{margin:4px 0 12px;color:var(--muted);font-size:.92rem;font-weight:600}
-.country-chips{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;max-width:460px;margin:0 auto}
+.country-chips{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:0 auto}
 .country-chips .chip{padding:8px 13px;font-size:.9rem}
 .country-chips .chip:hover{border-color:var(--tomato);color:var(--tomato-d)}
 .country-chips .chip.active{background:var(--tomato);border-color:var(--tomato);color:#fff}
 @media(max-width:560px){.country-section{padding:14px 12px 16px}.country-section h2{font-size:1.05rem}.country-chips{max-width:none;gap:6px}.country-chips .chip{flex:1 1 22%;padding:7px 2px;font-size:.72rem;text-align:center}}
-.tool-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;column-gap:26px;row-gap:0;align-items:start;grid-template-areas:"country ." "wheel side"}
+.tool-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;column-gap:26px;row-gap:0;align-items:start;grid-template-areas:"country country" "wheel side"}
 .country-section{grid-area:country}
 .wheel-col{grid-area:wheel;min-width:0}
 .side-col{grid-area:side}
