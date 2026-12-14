@@ -9,6 +9,5 @@ Live site: https://whattoeatwheel.online
 - `index.html` — the wheel
 - `about.html` — about this tool
 - `suggest.html` — suggest a dish
-- `sitemap.html` — site map
 - `privacy-policy.html` — privacy policy
 - `terms-and-conditions.html` — terms and conditions
