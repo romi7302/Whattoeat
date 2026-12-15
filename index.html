@@ -39,7 +39,7 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I eat today?", "acceptedAnswer": {"@type": "Answer", "text": "Spin the wheel. It picks from 132 dishes matched to your meal, diet, time and budget, so you get one decision you can act on right now."}}, {"@type": "Question", "name": "What to eat for dinner when I cannot decide?", "acceptedAnswer": {"@type": "Answer", "text": "Tap the Dinner Dilemma preset and spin. It loads dinner dishes only. If you still cannot decide, spin once more and cook what the second spin says."}}, {"@type": "Question", "name": "Is there a veg-only option?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Set the diet filter to Veg and every dish on the wheel is vegetarian. There are 49 veg dishes to spin from."}}, {"@type": "Question", "name": "What are some Korean dinner ideas?", "acceptedAnswer": {"@type": "Answer", "text": "The wheel holds 5 Korean dinners: Bulgogi, Korean BBQ, Japchae, Korean Fried Chicken and Sundubu Jjigae. Choose Korean in the country section and spin."}}, {"@type": "Question", "name": "How many dishes are on the wheel?", "acceptedAnswer": {"@type": "Answer", "text": "132 dishes in total: 24 breakfasts, 35 lunches, 51 dinners and 22 snacks."}}, {"@type": "Question", "name": "Does the wheel remember my picks?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nothing is saved. Your filters and added foods live only in this browser tab and reset when you reload the page."}},{"@type": "Question", "name": "What are some cheap dinner ideas?", "acceptedAnswer": {"@type": "Answer", "text": "Set the budget filter to $ Cheap and the Dinner preset, then spin. Cheap dinners on the wheel include Penne Arrabbiata, Baked Potato & Beans, Vegetable Soup and Chicken Tacos."}},{"@type": "Question", "name": "What are some Korean lunch ideas?", "acceptedAnswer": {"@type": "Answer", "text": "The wheel holds 2 Korean lunches: Kimchi Fried Rice and Bibimbap. Choose Korean in the country section, set the meal to Lunch, and spin."}}]}</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 132 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified": "2026-12-14","author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 132 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified":"2026-12-15","mainEntityOfPage":{"@type":"WebPage","@id":"https://whattoeatwheel.online/"},"author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/"},"publisher":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/","logo":{"@type":"ImageObject","url":"https://whattoeatwheel.online/images/og-margherita-pizza.jpg"}}}
 </script>
 <style>
 /* Picker Wheel layout, American edition: white header, light-blue tool band, navy + cherry red, dark-navy footer */
@@ -426,6 +426,38 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .result-title-sm{font-weight:800;margin:6px 0 8px}
 .step-title{font-size:clamp(1.75rem,4vw,2.3rem);font-weight:600;margin-bottom:8px}
 .step-title em{font-style:italic;color:var(--tomato)}
+
+/* PREVIEW picker layout 2026-12-15: wheel first, inputs right, options below */
+.header-inner{padding:8px 0}
+.brand strong{font-size:1.1rem}
+.brand span{font-size:.78rem}
+.hbtn{padding:7px 11px;font-size:.86rem}
+.nav-links a{padding:8px 7px;font-size:.84rem}
+.tool-band{padding:14px 0 24px}
+.page-title{font-size:clamp(1.25rem,2.2vw,1.55rem);text-align:left;margin:0 0 2px}
+.page-intro{text-align:left;margin:0 0 12px;font-size:.95rem;max-width:none}
+.tool-grid{grid-template-columns:minmax(0,1fr) 400px;column-gap:28px;grid-template-areas:"wheel inputs";align-items:start}
+.inputs-col{grid-area:inputs;min-width:0}
+.inputs-col .inputs-list{max-height:430px;overflow-y:auto}
+.inputs-col .inputs-add input{min-width:0}
+.options-below{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);grid-template-areas:"presets country result" "filters country result";gap:14px;margin-top:20px;align-items:start}
+.options-below>*:nth-child(1){grid-area:presets}
+.options-below>*:nth-child(2){grid-area:filters}
+.options-below>*:nth-child(3){grid-area:country}
+.options-below>*:nth-child(4){grid-area:result}
+.options-below .scroll-row{margin-bottom:0}
+.options-below .scroll-arrow{display:none}
+.options-below .presets{flex-wrap:wrap;overflow-x:visible}
+.options-below .preset{padding:7px 11px;font-size:.84rem}
+.options-below .filters-bar{flex-wrap:wrap;overflow-x:visible;gap:12px;padding:10px 12px}
+.options-below .chips{flex-wrap:wrap}
+.options-below .country-section{margin:0;padding:12px 14px}
+.options-below .side-col{gap:12px}
+@media(max-width:960px){
+ .tool-grid{grid-template-columns:1fr;grid-template-areas:"wheel" "inputs";row-gap:18px}
+ .options-below{grid-template-columns:1fr;grid-template-areas:"presets" "filters" "country" "result"}
+ .inputs-col .inputs-list{max-height:340px}
+}
 </style>
 </head>
 <body>
@@ -497,7 +529,39 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <p class="count-line" id="countLine"></p>
       </div>
 
-      <aside class="sidebar-col">
+      <aside class="inputs-col">
+        <div class="inputs-card">
+          <div class="inputs-head">
+            <span class="title">INPUTS</span><span class="count" id="inputsCount"></span>
+            <span class="inputs-tabs">
+              <button class="tab active" id="mainModeTab" type="button">Main Mode</button>
+              <button class="tab" id="textModeTab" type="button">Text Mode</button>
+            </span>
+          </div>
+          <div class="inputs-tools">
+            <button class="mini-btn" id="shuffleInputsBtn" type="button">Shuffle</button>
+            <button class="mini-btn" id="sortAZBtn" type="button">A to Z</button>
+            <button class="mini-btn danger" id="removeAllBtn" type="button">Remove All</button>
+          </div>
+          <div id="mainModeBox">
+            <div class="inputs-table-head"><span></span><span>Dish</span><span>Meal</span><span>Hide</span><span>Remove</span></div>
+            <ul class="inputs-list" id="inputsList"></ul>
+          </div>
+          <div class="text-mode" id="textModeBox" hidden>
+            <textarea id="textInput" aria-label="Your dishes, one per line" placeholder="One dish per line, e.g.&#10;BBQ Ribs&#10;Philly Cheesesteak&#10;Margherita Pizza"></textarea>
+            <p>Type or paste your dishes, one per line, then load them onto the wheel.</p>
+            <button class="btn btn-spin btn-sm" id="applyTextBtn" type="button">Load These Onto the Wheel</button>
+          </div>
+          <div class="inputs-add">
+            <input id="customInput" placeholder="Add your own food… e.g. Leftover Meatloaf" aria-label="Add your own food">
+            <button class="btn btn-spin btn-sm" id="addCustomBtn" type="button">+ Add</button>
+          </div>
+          <p class="inputs-note">Your foods join the wheel instantly, this session only.</p>
+          <div class="custom-list" id="customList"></div>
+        </div>
+      </aside>
+    </div>
+    <div class="options-below">
     <div class="scroll-row">
       <button class="scroll-arrow" id="presetsPrev" type="button" aria-label="Scroll presets left">‹</button>
       <div class="presets" id="presets">
@@ -550,38 +614,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
           <ul class="results-list" id="resultsList"></ul>
         </div>
       </div>
-      </aside>
-    </div>
-    <div class="inputs-below">
-        <div class="inputs-card">
-          <div class="inputs-head">
-            <span class="title">INPUTS</span><span class="count" id="inputsCount"></span>
-            <span class="inputs-tabs">
-              <button class="tab active" id="mainModeTab" type="button">Main Mode</button>
-              <button class="tab" id="textModeTab" type="button">Text Mode</button>
-            </span>
-          </div>
-          <div class="inputs-tools">
-            <button class="mini-btn" id="shuffleInputsBtn" type="button">Shuffle</button>
-            <button class="mini-btn" id="sortAZBtn" type="button">A to Z</button>
-            <button class="mini-btn danger" id="removeAllBtn" type="button">Remove All</button>
-          </div>
-          <div id="mainModeBox">
-            <div class="inputs-table-head"><span></span><span>Dish</span><span>Meal</span><span>Hide</span><span>Remove</span></div>
-            <ul class="inputs-list" id="inputsList"></ul>
-          </div>
-          <div class="text-mode" id="textModeBox" hidden>
-            <textarea id="textInput" aria-label="Your dishes, one per line" placeholder="One dish per line, e.g.&#10;BBQ Ribs&#10;Philly Cheesesteak&#10;Margherita Pizza"></textarea>
-            <p>Type or paste your dishes, one per line, then load them onto the wheel.</p>
-            <button class="btn btn-spin btn-sm" id="applyTextBtn" type="button">Load These Onto the Wheel</button>
-          </div>
-          <div class="inputs-add">
-            <input id="customInput" placeholder="Add your own food… e.g. Leftover Meatloaf" aria-label="Add your own food">
-            <button class="btn btn-spin btn-sm" id="addCustomBtn" type="button">+ Add</button>
-          </div>
-          <p class="inputs-note">Your foods join the wheel instantly, this session only.</p>
-          <div class="custom-list" id="customList"></div>
-        </div>
     </div>
   </div>
 </section>
@@ -695,7 +727,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
       <span class="result-for" id="resultFor"></span>
     </div>
     <div aria-live="polite" id="resultLive">
-      <img id="dishPhoto" class="dish-photo" alt="Photo of the dish the What to Eat Wheel picked for what to eat today" hidden>
+      <img id="dishPhoto" class="dish-photo" width="360" height="360" alt="Photo of the dish the What to Eat Wheel picked for what to eat today" hidden>
       <p class="result-dish" id="dishName">—</p>
       <p class="result-desc" id="dishDesc"></p>
       <div class="meta-grid">
@@ -1452,7 +1484,7 @@ function showResult(d){
   var dietTag=d.veg===true?'<span class="tag veg"><span class="dot dot-veg"></span>Veg</span>':(d.veg===false?'<span class="tag nonveg"><span class="dot dot-nonveg"></span>Non-Veg</span>':'<span class="tag">Your Own</span>');
   var meta=d.custom?'<span class="tag">Your added food</span>':'<span class="tag">'+d.time+' min</span><span class="tag">'+"$".repeat(d.budget)+' budget</span><span class="tag">'+d.meal+'</span>';
   var photoSrc=d.custom?"images/placeholder.jpg":DISH_PHOTOS[d.name];
-  var photo=photoSrc?'<img class="dish-photo" src="'+photoSrc+'" alt="Photo of '+d.name+', the what to eat pick from the wheel" loading="eager">':'';
+  var photo=photoSrc?'<img class="dish-photo" width="360" height="360" src="'+photoSrc+'" alt="Photo of '+d.name+', the what to eat pick from the wheel" loading="eager">':'';
   var body='<div class="kicker">The wheel has decided</div>'+photo+'<div class="result-title">'+d.name+'</div>'
     +'<div class="tags">'+dietTag+'<span class="tag">'+d.cuisine+'</span>'+meta+'</div>'
     +'<div class="ingredients"><div class="result-title-sm">You need these ingredients:</div><p>'+d.ing+'</p></div>';
