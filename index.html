@@ -396,6 +396,26 @@ footer p{margin:0 0 10px;font-size:.92rem}
  .tool-grid{grid-template-columns:1fr;grid-template-areas:"wheel" "sidebar";row-gap:20px}
  .wheel-wrap{width:min(520px,94vw)}
 }
+
+/* Preview: INPUTS horizontal below wheel+sidebar */
+.inputs-below{margin-top:22px}
+.inputs-below .inputs-card{width:100%}
+.inputs-below .inputs-head{padding:14px 18px}
+.inputs-below .inputs-tools{padding:12px 18px}
+.inputs-below .inputs-table-head{display:none}
+.inputs-below .inputs-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:14px 18px;max-height:none;overflow:visible}
+.inputs-below .inputs-row{display:grid;grid-template-columns:14px minmax(0,1fr) auto;grid-template-areas:"dot name remove" "dot meal hide";column-gap:8px;row-gap:6px;align-items:center;border:1px solid #EDF1E4;border-radius:12px;padding:10px 12px;background:#fff}
+.inputs-below .inputs-row .dot{grid-area:dot}
+.inputs-below .inputs-row .name{grid-area:name;white-space:normal;line-height:1.25;overflow:visible;text-overflow:clip;word-break:break-word}
+.inputs-below .inputs-row .meal{grid-area:meal}
+.inputs-below .inputs-row .icon-btn:not(.remove-btn){grid-area:hide;justify-self:end}
+.inputs-below .inputs-row .remove-btn{grid-area:remove;justify-self:end}
+.inputs-below .inputs-add{padding:14px 18px}
+.inputs-below .inputs-add input{max-width:520px}
+.inputs-below .inputs-note{padding:0 18px 14px}
+.inputs-below .custom-list{padding:0 18px 14px}
+@media(max-width:1100px){.inputs-below .inputs-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.inputs-below .inputs-list{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px;gap:8px}.inputs-below .inputs-head,.inputs-below .inputs-tools{padding:12px}.inputs-below .inputs-add{padding:12px;flex-wrap:wrap}.inputs-below .inputs-add input{max-width:none}}
 </style>
 </head>
 <body>
@@ -508,6 +528,19 @@ footer p{margin:0 0 10px;font-size:.92rem}
         </div>
       </div>
       <div class="side-col">
+        <div class="result" id="resultBox">
+          <div class="kicker">The wheel has decided</div>
+          <h3>What will it be?</h3>
+          <p style="color:var(--muted);margin:0">Set your filters, spin the wheel, and your answer appears here — with the ingredients you need to make it.</p>
+        </div>
+        <div class="results-card" id="resultsCard" hidden>
+          <div class="results-head"><span class="title">Picked so far</span><button class="mini-btn" id="clearResultsBtn" type="button">Clear</button></div>
+          <ul class="results-list" id="resultsList"></ul>
+        </div>
+      </div>
+      </aside>
+    </div>
+    <div class="inputs-below">
         <div class="inputs-card">
           <div class="inputs-head">
             <span class="title">INPUTS</span><span class="count" id="inputsCount"></span>
@@ -537,18 +570,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
           <p class="inputs-note">Your foods join the wheel instantly, this session only.</p>
           <div class="custom-list" id="customList"></div>
         </div>
-
-        <div class="result" id="resultBox">
-          <div class="kicker">The wheel has decided</div>
-          <h3>What will it be?</h3>
-          <p style="color:var(--muted);margin:0">Set your filters, spin the wheel, and your answer appears here — with the ingredients you need to make it.</p>
-        </div>
-        <div class="results-card" id="resultsCard" hidden>
-          <div class="results-head"><span class="title">Picked so far</span><button class="mini-btn" id="clearResultsBtn" type="button">Clear</button></div>
-          <ul class="results-list" id="resultsList"></ul>
-        </div>
-      </div>
-      </aside>
     </div>
   </div>
 </section>
