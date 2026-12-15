@@ -379,6 +379,23 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .keypoints ul{margin:0;padding-left:22px}
 .keypoints li{margin:4px 0}
 .sources{color:var(--muted);font-size:.92rem}
+
+/* PREVIEW sidebar layout 2026-12-15 */
+.tool-grid{grid-template-columns:minmax(0,1fr) 400px;column-gap:28px;grid-template-areas:"wheel sidebar"}
+.wheel-col{grid-area:wheel}
+.sidebar-col{grid-area:sidebar;display:flex;flex-direction:column;gap:14px;min-width:0}
+.sidebar-col .scroll-row{margin-bottom:0}
+.sidebar-col .scroll-arrow{display:none}
+.sidebar-col .presets{flex-wrap:wrap;overflow-x:visible}
+.sidebar-col .preset{padding:8px 12px;font-size:.85rem}
+.sidebar-col .filters-bar{flex-direction:column;flex-wrap:nowrap;overflow-x:visible;gap:14px}
+.sidebar-col .chips{flex-wrap:wrap}
+.sidebar-col .country-section{margin:0}
+.wheel-wrap{width:min(620px,100%)}
+@media(max-width:960px){
+ .tool-grid{grid-template-columns:1fr;grid-template-areas:"wheel" "sidebar";row-gap:20px}
+ .wheel-wrap{width:min(520px,94vw)}
+}
 </style>
 </head>
 <body>
@@ -428,6 +445,27 @@ footer p{margin:0 0 10px;font-size:.92rem}
 
 <section class="tool-band" id="tool">
   <div class="wrap">
+    <div class="tool-grid">
+      <div class="wheel-col">
+        <div class="wheel-wrap" id="wheelWrap">
+          <svg id="wheel" viewBox="0 0 520 520" role="img" aria-label="Food wheel"></svg>
+          <div class="wheel-center" id="wheelCenter" role="button" tabindex="0" aria-label="Spin the wheel"><span class="hub-text" id="centerLabel">SPIN</span></div>
+        </div>
+        <div class="spin-row">
+          <button class="btn btn-spin" id="spinBtn" type="button">SPIN THE WHEEL</button>
+          <button class="btn btn-ghost" id="shuffleBtn" type="button">New 10 Options</button>
+        </div>
+        <div class="wheel-options">
+          <label class="opt">Volume <input type="range" id="volumeRange" min="0" max="100" value="70" aria-label="Volume"></label>
+          <label class="opt">Speed <select id="speedSelect" aria-label="Spin speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option></select></label>
+          <span class="opt" id="spinCountLabel">Spins: 0</span>
+          <label class="opt"><input type="checkbox" id="hideWinnerChk"> Hide winner after spin</label>
+          <button class="btn btn-ghost btn-sm" id="fullscreenBtn" type="button">Fullscreen</button>
+        </div>
+        <p class="count-line" id="countLine"></p>
+      </div>
+
+      <aside class="sidebar-col">
     <div class="scroll-row">
       <button class="scroll-arrow" id="presetsPrev" type="button" aria-label="Scroll presets left">‹</button>
       <div class="presets" id="presets">
@@ -462,7 +500,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
       <button class="scroll-arrow" id="filtersNext" type="button" aria-label="Scroll filters right">›</button>
     </div>
 
-    <div class="tool-grid">
       <div class="country-section" id="countrySection">
         <h2><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>Choose dishes by country</h2>
         <p>Pick a country and the wheel loads only its dishes — then spin.</p>
@@ -470,25 +507,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
       <button class="chip active" type="button" data-val="any">All countries</button><button class="chip" type="button" data-val="Korean">Korean</button><button class="chip" type="button" data-val="American">American</button><button class="chip" type="button" data-val="Italian">Italian</button><button class="chip" type="button" data-val="Mexican">Mexican</button><button class="chip" type="button" data-val="Chinese">Chinese</button><button class="chip" type="button" data-val="Japanese">Japanese</button><button class="chip" type="button" data-val="British">British</button>
         </div>
       </div>
-      <div class="wheel-col">
-        <div class="wheel-wrap" id="wheelWrap">
-          <svg id="wheel" viewBox="0 0 520 520" role="img" aria-label="Food wheel"></svg>
-          <div class="wheel-center" id="wheelCenter" role="button" tabindex="0" aria-label="Spin the wheel"><span class="hub-text" id="centerLabel">SPIN</span></div>
-        </div>
-        <div class="spin-row">
-          <button class="btn btn-spin" id="spinBtn" type="button">SPIN THE WHEEL</button>
-          <button class="btn btn-ghost" id="shuffleBtn" type="button">New 10 Options</button>
-        </div>
-        <div class="wheel-options">
-          <label class="opt">Volume <input type="range" id="volumeRange" min="0" max="100" value="70" aria-label="Volume"></label>
-          <label class="opt">Speed <select id="speedSelect" aria-label="Spin speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option></select></label>
-          <span class="opt" id="spinCountLabel">Spins: 0</span>
-          <label class="opt"><input type="checkbox" id="hideWinnerChk"> Hide winner after spin</label>
-          <button class="btn btn-ghost btn-sm" id="fullscreenBtn" type="button">Fullscreen</button>
-        </div>
-        <p class="count-line" id="countLine"></p>
-      </div>
-
       <div class="side-col">
         <div class="inputs-card">
           <div class="inputs-head">
@@ -530,6 +548,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
           <ul class="results-list" id="resultsList"></ul>
         </div>
       </div>
+      </aside>
     </div>
   </div>
 </section>
