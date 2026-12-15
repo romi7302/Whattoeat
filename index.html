@@ -416,6 +416,16 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .inputs-below .custom-list{padding:0 18px 14px}
 @media(max-width:1100px){.inputs-below .inputs-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.inputs-below .inputs-list{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px;gap:8px}.inputs-below .inputs-head,.inputs-below .inputs-tools{padding:12px}.inputs-below .inputs-add{padding:12px;flex-wrap:wrap}.inputs-below .inputs-add input{max-width:none}}
+
+.page-title{font-size:clamp(1.35rem,2.6vw,1.8rem);font-weight:800;text-align:center;margin:0 0 6px}
+.page-intro{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 16px}
+.country-title{font-size:1.18rem;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px}
+.country-title svg{width:22px;height:22px;stroke:var(--tomato);flex:none}
+@media(max-width:560px){.country-title{font-size:1.05rem}}
+.result-title{font-size:1.7rem;font-weight:800;margin:6px 0 8px}
+.result-title-sm{font-weight:800;margin:6px 0 8px}
+.step-title{font-size:clamp(1.75rem,4vw,2.3rem);font-weight:600;margin-bottom:8px}
+.step-title em{font-style:italic;color:var(--tomato)}
 </style>
 </head>
 <body>
@@ -465,6 +475,8 @@ footer p{margin:0 0 10px;font-size:.92rem}
 
 <section class="tool-band" id="tool">
   <div class="wrap">
+    <h1 class="page-title">What to Eat Wheel – Spin the Wheel to Decide What to Eat Today</h1>
+    <p class="page-intro">Can't decide what to eat? This free food wheel picks one dish for you from 132 real meals. Set your meal, diet, time and budget, then spin.</p>
     <div class="tool-grid">
       <div class="wheel-col">
         <div class="wheel-wrap" id="wheelWrap">
@@ -521,7 +533,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
     </div>
 
       <div class="country-section" id="countrySection">
-        <h2><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>Choose dishes by country</h2>
+        <div class="country-title"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>Choose dishes by country</div>
         <p>Pick a country and the wheel loads only its dishes — then spin.</p>
         <div class="chips country-chips" data-filter="cuisine">
       <button class="chip active" type="button" data-val="any">All countries</button><button class="chip" type="button" data-val="Korean">Korean</button><button class="chip" type="button" data-val="American">American</button><button class="chip" type="button" data-val="Italian">Italian</button><button class="chip" type="button" data-val="Mexican">Mexican</button><button class="chip" type="button" data-val="Chinese">Chinese</button><button class="chip" type="button" data-val="Japanese">Japanese</button><button class="chip" type="button" data-val="British">British</button>
@@ -530,7 +542,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
       <div class="side-col">
         <div class="result" id="resultBox">
           <div class="kicker">The wheel has decided</div>
-          <h3>What will it be?</h3>
+          <div class="result-title">What will it be?</div>
           <p style="color:var(--muted);margin:0">Set your filters, spin the wheel, and your answer appears here — with the ingredients you need to make it.</p>
         </div>
         <div class="results-card" id="resultsCard" hidden>
@@ -592,7 +604,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
   <!-- STEP 1 -->
   <div class="step active" id="step1">
     <div class="step-eyebrow">Question 1 of 3</div>
-    <h2>What meal are you <em>planning?</em></h2>
+    <div class="step-title">What meal are you <em>planning?</em></div>
     <p class="step-sub">Pick the meal you're deciding on — we'll only suggest dishes that fit it.</p>
     <div class="options" role="radiogroup" aria-label="Meal time">
       <button type="button" class="option" role="radio" aria-checked="false" data-group="meal" data-val="Breakfast">
@@ -618,12 +630,12 @@ footer p{margin:0 0 10px;font-size:.92rem}
   <!-- STEP 2 -->
   <div class="step" id="step2">
     <div class="step-eyebrow">Question 2 of 3</div>
-    <h2>What's your <em>dietary vibe?</em></h2>
+    <div class="step-title">What's your <em>dietary vibe?</em></div>
     <p class="step-sub">Only dishes that match this will ever be suggested to you.</p>
     <div class="options" role="radiogroup" aria-label="Dietary preference">
       <button type="button" class="option" role="radio" aria-checked="false" data-group="diet" data-val="veg">
         <span class="opt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-4 3-8 8-9 4-.8 8 1 8 1s-.5 5-2 8c-1.6 3.2-4 7-7 7z"/><path d="M12 22v-8"/></svg></span>
-        <span><strong>Veg — Vegetarian</strong><small>No meat or fish. Eggs, cheese &amp; dairy are in</small></span>
+        <span><strong>Veg — Vegetarian</strong><small>No meat, fish or eggs. Cheese and dairy are in</small></span>
       </button>
       <button type="button" class="option" role="radio" aria-checked="false" data-group="diet" data-val="nonveg">
         <span class="opt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 15.5a5 5 0 1 0-7-7 5 5 0 0 0 7 7z"/><path d="M8.5 8.5L3 3"/><path d="M3 7V3h4"/></svg></span>
@@ -643,7 +655,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
   <!-- STEP 3 -->
   <div class="step" id="step3">
     <div class="step-eyebrow">Question 3 of 3</div>
-    <h2>What's your <em>budget?</em></h2>
+    <div class="step-title">What's your <em>budget?</em></div>
     <p class="step-sub">Per person, for this one meal — cooking at home or ordering in.</p>
     <div class="options budget" role="radiogroup" aria-label="Budget range">
       <button type="button" class="option" role="radio" aria-checked="false" data-group="budget" data-val="1">
@@ -692,7 +704,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <div class="meta"><span>Cuisine</span><strong id="dishCuisine">—</strong></div>
       </div>
       <div class="why">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Why this fits your choice</h3>
+        <div class="result-title-sm"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Why this fits your choice</div>
         <p id="dishWhy"></p>
       </div>
     </div>
@@ -719,7 +731,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
     <a href="#tool" data-preset-link="budget">Budget Food Wheel</a>
   </p>
 
-  <h1>What to Eat Wheel – Spin the Wheel to Decide What to Eat Today</h1>
 
   <nav class="toc" aria-label="On this page">
     <strong>On this page</strong>
@@ -736,7 +747,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
 
   <section id="what-is">
     <h2>What is What to Eat Wheel?</h2>
-    <p>What to Eat Wheel is a free tool that decides what you eat. It holds 132 real dishes for breakfast, lunch, dinner and snacks. You spin the wheel and it picks one dish for you. The whole decision takes about 10 seconds.</p>
+    <p>What to Eat Wheel is a free random meal generator that decides what you eat. It holds 132 real dishes for breakfast, lunch, dinner and snacks. You spin the wheel and it picks one dish for you. The whole decision takes about 10 seconds.</p>
     <p>Most people open the fridge, stare at it, and still cannot choose. This wheel removes that step. Instead of a long list of ideas, you get one clear answer with the ingredients you need.</p>
   </section>
 
@@ -912,7 +923,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
   <section id="fast">
     <h2>How fast can I get a meal idea?</h2>
     <p>105 of the 132 dishes take 30 minutes or less to cook. 30 dishes take 15 minutes or less. If you are in a hurry, set the time filter to 15 minutes and spin. Every result will be a quick meal.</p>
-    <p>For dinner tonight, the Dinner Dilemma preset loads dinner dishes only. One spin gives you tonight's plan. More quick picks are on the <a href="what-to-cook-tonight.html">what to cook tonight</a> page.</p>
+    <p>Asking yourself what should I eat tonight? Use the dinner picker preset. The Dinner Dilemma preset loads dinner dishes only. One spin gives you tonight's plan. More quick picks are on the <a href="what-to-cook-tonight.html">what to cook tonight</a> page.</p>
   </section>
 
   <section id="add-foods">
@@ -958,7 +969,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <h3>What to Eat Wheel</h3>
         <p>Help you decide what to eat today. Free, no sign-up — spin, decide, eat.</p>
         <p>© 2026 What to Eat Wheel</p>
-        <p>Last updated: December 15, 2026</p>
       </div>
       <div>
         <h3>Tools</h3>
@@ -1443,9 +1453,9 @@ function showResult(d){
   var meta=d.custom?'<span class="tag">Your added food</span>':'<span class="tag">'+d.time+' min</span><span class="tag">'+"$".repeat(d.budget)+' budget</span><span class="tag">'+d.meal+'</span>';
   var photoSrc=d.custom?"images/placeholder.jpg":DISH_PHOTOS[d.name];
   var photo=photoSrc?'<img class="dish-photo" src="'+photoSrc+'" alt="Photo of '+d.name+', the what to eat pick from the wheel" loading="eager">':'';
-  var body='<div class="kicker">The wheel has decided</div>'+photo+'<h3>'+d.name+'</h3>'
+  var body='<div class="kicker">The wheel has decided</div>'+photo+'<div class="result-title">'+d.name+'</div>'
     +'<div class="tags">'+dietTag+'<span class="tag">'+d.cuisine+'</span>'+meta+'</div>'
-    +'<div class="ingredients"><h3>You need these ingredients:</h3><p>'+d.ing+'</p></div>';
+    +'<div class="ingredients"><div class="result-title-sm">You need these ingredients:</div><p>'+d.ing+'</p></div>';
   box.innerHTML = body
     +'<div class="result-actions"><button class="btn btn-spin" onclick="spin()">Spin Again</button>'
     +'<button class="btn btn-ghost" id="copyBtn">Copy Result</button></div>';
