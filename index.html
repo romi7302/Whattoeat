@@ -144,7 +144,16 @@
         </div>
       </aside>
     </div>
-    <div class="options-below">
+    <div class="options-below controls-redesign">
+    <div class="controls-head">
+      <div class="controls-eyebrow">Step 1 · Set your filters</div>
+      <h2 class="controls-title">Choose what to eat, then spin the food wheel</h2>
+      <p class="controls-intro">Pick a ready-made mood, narrow by meal, diet, cooking time and budget, or load dishes from one country. Spin the wheel and get a random meal idea with the ingredients you need.</p>
+    </div>
+    <div class="controls-cards">
+    <section class="control-card" aria-label="Quick picks">
+      <h3 class="control-card-title">1. Quick picks</h3>
+      <p class="control-card-sub">One tap loads a ready-made set of filters.</p>
     <div class="scroll-row">
       <button class="scroll-arrow" id="presetsPrev" type="button" aria-label="Scroll presets left">‹</button>
       <div class="presets" id="presets">
@@ -160,6 +169,9 @@
       <button class="scroll-arrow" id="presetsNext" type="button" aria-label="Scroll presets right">›</button>
     </div>
 
+    </section>
+    <section class="control-card" aria-label="Fine-tune your meal">
+      <h3 class="control-card-title">2. Fine-tune your meal</h3>
     <div class="scroll-row filters-row">
       <button class="scroll-arrow" id="filtersPrev" type="button" aria-label="Scroll filters left">‹</button>
       <div class="filters-bar" id="filtersBar">
@@ -179,24 +191,29 @@
       <button class="scroll-arrow" id="filtersNext" type="button" aria-label="Scroll filters right">›</button>
     </div>
 
-      <div class="country-section" id="countrySection">
-        <div class="country-title"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>Choose dishes by country</div>
+    </section>
+      <section class="country-section control-card" id="countrySection" aria-label="Dishes by country">
+        <h3 class="control-card-title">3. Dishes by country</h3>
         <p>Pick a country and the wheel loads only its dishes — then spin.</p>
         <div class="chips country-chips" data-filter="cuisine">
       <button class="chip active" type="button" data-val="any">All countries</button><button class="chip" type="button" data-val="Korean">Korean</button><button class="chip" type="button" data-val="American">American</button><button class="chip" type="button" data-val="Italian">Italian</button><button class="chip" type="button" data-val="Mexican">Mexican</button><button class="chip" type="button" data-val="Chinese">Chinese</button><button class="chip" type="button" data-val="Japanese">Japanese</button><button class="chip" type="button" data-val="British">British</button>
         </div>
-      </div>
-      <div class="side-col">
+      </section>
+    </div>
+      <div class="result-band">
         <div class="result" id="resultBox">
           <div class="kicker">The wheel has decided</div>
           <div class="result-title">What will it be?</div>
-          <p style="color:var(--muted);margin:0">Set your filters, spin the wheel, and your answer appears here — with the ingredients you need to make it.</p>
+          <p style="color:var(--muted);margin:0">Set your filters, spin the wheel, and your answer appears here.</p>
         </div>
+        <div class="result-info"><strong>Your dish</strong><span>Name and short description of the winning meal.</span></div>
+        <div class="result-info"><strong>Ingredients you need</strong><span>A shopping list to cook it at home.</span></div>
+        <div class="result-info"><strong>Time and budget</strong><span>How long it takes and what it costs.</span></div>
+      </div>
         <div class="results-card" id="resultsCard" hidden>
           <div class="results-head"><span class="title">Picked so far</span><button class="mini-btn" id="clearResultsBtn" type="button">Clear</button></div>
           <ul class="results-list" id="resultsList"></ul>
         </div>
-      </div>
     </div>
   </div>
 </section>
