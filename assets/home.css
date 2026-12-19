@@ -417,7 +417,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
 }
 
 /* Controls redesign 2026-12-19 (preview 1): three cards + full-width result band */
-.options-below.controls-redesign{display:block;margin-top:28px}
+.controls-redesign{display:block;margin-top:28px}
 .controls-head{margin:0 0 22px}
 .controls-eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--tomato-d);margin-bottom:10px}
 .controls-title{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:800;letter-spacing:-.02em;line-height:1.12;max-width:22ch;margin:0 0 14px}
@@ -467,5 +467,5 @@ footer p{margin:0 0 10px;font-size:.92rem}
 }
 
 /* Controls redesign fix: old nth-child grid-area rules must not place new children */
-.options-below.controls-redesign>*{grid-area:auto}
+.controls-redesign>*{grid-area:auto}
 .controls-cards>*{min-width:0}
