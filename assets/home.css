@@ -469,3 +469,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
 /* Controls redesign fix: old nth-child grid-area rules must not place new children */
 .controls-redesign>*{grid-area:auto}
 .controls-cards>*{min-width:0}
+
+/* Controls redesign fix 2: country card must not claim old grid-area inside cards grid */
+.controls-cards .country-section{grid-area:auto;width:auto;margin:0}
