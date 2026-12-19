@@ -465,3 +465,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
  .result-band{padding:22px 18px}
  .result-band .result-title{font-size:1.7rem}
 }
+
+/* Controls redesign fix: old nth-child grid-area rules must not place new children */
+.options-below.controls-redesign>*{grid-area:auto}
+.controls-cards>*{min-width:0}
