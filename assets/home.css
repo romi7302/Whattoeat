@@ -472,3 +472,4 @@ footer p{margin:0 0 10px;font-size:.92rem}
 
 /* Controls redesign fix 2: country card must not claim old grid-area inside cards grid */
 .controls-cards .country-section{grid-area:auto;width:auto;margin:0}
+.controls-band{padding:10px 0 34px;background:#FAF7F0}
