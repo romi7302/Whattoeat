@@ -638,19 +638,21 @@ $("addCustomBtn").addEventListener("click",addCustom);
 $("customInput").addEventListener("keydown",function(e){if(e.key==="Enter")addCustom()});
 
 // Dish grid
+var gridShown=24;
 function renderGrid(q){
   q=(q||"").toLowerCase();
   var all=RAW.filter(function(r){return r[0].toLowerCase().indexOf(q)>-1||r[5].toLowerCase().indexOf(q)>-1});
   var grid=$("dishGrid"); grid.innerHTML="";
-  all.slice(0,200).forEach(function(r){
+  all.slice(0,gridShown).forEach(function(r){
     var b=document.createElement("button");b.className="dish";
     b.innerHTML="<strong>"+r[0]+"</strong><span>"+(r[2]===1?"<span class='dot dot-veg'></span>Vegetarian":"<span class='dot dot-nonveg'></span>Non-vegetarian")+" · "+r[1]+" · "+r[3]+" min · "+r[5]+"</span>";
     b.addEventListener("click",function(){showResult({name:r[0],meal:r[1],veg:r[2]===1,time:r[3],budget:r[4],cuisine:r[5],ing:r[6],custom:false});window.scrollTo({top:$("tool").offsetTop-10,behavior:"smooth"})});
     grid.appendChild(b);
   });
-  $("dishCount").textContent="Showing "+Math.min(200,all.length)+" of "+all.length+" matching dishes · "+RAW.length+" total on the wheel";
+  $("dishCount").textContent="Showing "+Math.min(gridShown,all.length)+" of "+all.length+" matching dishes · "+RAW.length+" total on the wheel";
 }
-$("dishSearch").addEventListener("input",function(e){renderGrid(e.target.value)});
+$("dishSearch").addEventListener("input",function(e){gridShown=24;renderGrid(e.target.value)});
+$("dishShowMore").addEventListener("click",function(){gridShown+=24;renderGrid($("dishSearch").value)});
 
 // side arrows for the one-line scroll rows (presets + filters)
 function wireScrollRow(scrollerId, prevId, nextId){
