@@ -1,0 +1,53 @@
+# What to Eat Wheel
+
+> What to Eat Wheel is a free random meal generator at https://whattoeatwheel.online/ that decides what you eat. It holds 132 real dishes for breakfast, lunch, dinner and snacks. You set your meal, diet, time and budget, spin the wheel, and it picks one dish with its photo and ingredients. No sign-up, nothing to install, and custom foods stay in your browser only.
+
+## Key facts
+
+- 132 dishes: 24 breakfasts, 35 lunches, 51 dinners and 22 snacks.
+- 49 dishes are vegetarian. On this wheel vegetarian means no meat, fish or eggs; cheese and dairy count as vegetarian.
+- 54 dishes are cheap (budget level $). 105 dishes take 30 minutes or less, and 30 take 15 minutes or less.
+- Filters: meal, vegetarian or non-vegetarian, cooking time, budget, and country (Korean, American, Italian, Mexican, Chinese, Japanese, British).
+- The wheel loads 10 matching dishes and picks one at random; every dish on the wheel has the same chance.
+- Built and maintained by Abdul Rehman. The site gives food ideas, not medical or dietary advice.
+
+## Main pages
+
+- [What to Eat Wheel](https://whattoeatwheel.online/): Spin the free food wheel to decide what to eat today; 132 dishes filtered by diet, time and budget.
+- [What Should I Eat?](https://whattoeatwheel.online/what-should-i-eat.html): 12 light meals for when you only want something light, then spin for one final answer.
+- [What to Cook Tonight](https://whattoeatwheel.online/what-to-cook-tonight.html): 10 easy dinners that take 30 minutes or less, with ingredients.
+- [Dinner Ideas](https://whattoeatwheel.online/dinner-ideas.html): 12 dinner ideas picked from 51 dinner dishes, including vegetarian, quick and budget picks.
+- [Lunch Ideas](https://whattoeatwheel.online/lunch-ideas.html): 12 lunch ideas from 35 lunch dishes; 33 of the 35 take 30 minutes or less.
+- [Breakfast Ideas](https://whattoeatwheel.online/breakfast-ideas.html): 12 easy breakfast ideas from 24 breakfast dishes, every one ready within 30 minutes.
+- [Snack Ideas](https://whattoeatwheel.online/snack-ideas.html): 12 snack ideas from 22 snack dishes, all ready in 30 minutes or less.
+
+## Guides
+
+- [Meal Guides](https://whattoeatwheel.online/guides.html): Index of the 8 meal guides below.
+- [What to Eat When You Can't Decide](https://whattoeatwheel.online/guide-cant-decide.html): Set your limits and spin once instead of comparing all 132 dishes.
+- [15-Minute Meals](https://whattoeatwheel.online/guide-15-minute-meals.html): The 30 dishes ready in 15 minutes or less.
+- [30 Minutes or Less](https://whattoeatwheel.online/guide-30-minutes-or-less.html): All 105 dishes that fit the half-hour rule.
+- [Vegetarian Meals](https://whattoeatwheel.online/guide-vegetarian-meals.html): All 49 vegetarian dishes (no meat, fish or eggs).
+- [Eating on $10](https://whattoeatwheel.online/guide-eating-on-10-dollars.html): The 54 cheap dishes for a tight budget.
+- [Healthy Eating](https://whattoeatwheel.online/guide-healthy-eating.html): The 8 dishes tagged healthy on the wheel.
+- [What to Order In Tonight](https://whattoeatwheel.online/guide-what-to-order-in.html): 26 takeout dishes; spin once, then order what it lands on.
+- [Cooking for One vs a Crowd](https://whattoeatwheel.online/guide-cooking-for-one-vs-crowd.html): Quick cheap dishes for one, slower big dishes for a crowd.
+
+## Recipes
+
+- [Margherita Pizza Recipe](https://whattoeatwheel.online/margherita-pizza-recipe.html): Easy homemade vegetarian margherita pizza, serves 2, about 35 minutes in total (25 minutes prep, 7 to 10 minutes baking).
+
+## About
+
+- [How It Works](https://whattoeatwheel.online/how-it-works.html): How the wheel picks your meal, the 132-dish list, and the method's limits.
+- [About Us](https://whattoeatwheel.online/about.html): What the site is and why it needs no sign-up.
+- [About the Author](https://whattoeatwheel.online/author.html): Abdul Rehman built and maintains the site; not a dietitian.
+- [Editorial Policy](https://whattoeatwheel.online/editorial-policy.html): How content is chosen, sourced and checked; independent, no paid placement.
+- [Contact](https://whattoeatwheel.online/contact.html): Corrections, bug reports and suggestions.
+- [Submit a Suggestion](https://whattoeatwheel.online/suggest.html): Suggest a new dish or feature.
+
+## Optional
+
+- [Privacy Policy](https://whattoeatwheel.online/privacy-policy.html)
+- [Terms & Conditions](https://whattoeatwheel.online/terms-and-conditions.html)
+- [Sitemap](https://whattoeatwheel.online/sitemap.xml)

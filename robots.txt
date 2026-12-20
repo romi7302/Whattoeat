@@ -1,6 +1,37 @@
 User-agent: *
 Allow: /
-Sitemap: https://whattoeatwheel.online/sitemap.xml
+
+# AI search and assistant crawlers are welcome to read and cite this site.
+# (They were already allowed by the rule above; listing them makes it explicit.)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
 
 # Allow Google's ad crawlers so AdSense can review the site when ads are added.
 User-agent: Mediapartners-Google
@@ -8,3 +39,5 @@ Allow: /
 
 User-agent: Google-AdSense-Reviewer
 Allow: /
+
+Sitemap: https://whattoeatwheel.online/sitemap.xml
