@@ -422,6 +422,7 @@ var DISH_PHOTOS={
 "Sticky Toffee Pudding":"images/sticky-toffee-pudding.jpg",
 "Sunday Roast":"images/sunday-roast.jpg"
 };
+var RECIPE_PAGES={"Margherita Pizza":"margherita-pizza-recipe.html"};
 function showResult(d){
   var box=$("resultBox"); box.classList.add("filled");
   var dietTag=d.veg===true?'<span class="tag veg"><span class="dot dot-veg"></span>Vegetarian</span>':(d.veg===false?'<span class="tag nonveg"><span class="dot dot-nonveg"></span>Non-vegetarian</span>':'<span class="tag">Your Own</span>');
@@ -431,13 +432,14 @@ function showResult(d){
   var body='<div class="kicker">The wheel has decided</div>'+photo+'<div class="result-title">'+d.name+'</div>'
     +'<div class="tags">'+dietTag+'<span class="tag">'+d.cuisine+'</span>'+meta+'</div>'
     +'<div class="ingredients"><div class="result-title-sm">You need these ingredients:</div><p>'+d.ing+'</p></div>';
+  var recipeLink=RECIPE_PAGES[d.name]?'<a class="btn btn-ghost" href="'+RECIPE_PAGES[d.name]+'">See the recipe</a>':'';
   box.innerHTML = body
-    +'<div class="result-actions"><button class="btn btn-spin" onclick="spin()">Spin Again</button>'
+    +'<div class="result-actions"><button class="btn btn-spin" onclick="spin()">Spin Again</button>'+recipeLink
     +'<button class="btn btn-ghost" id="copyBtn">Copy Result</button></div>';
   wireCopy($("copyBtn"), d);
   // same result in a popup
   $("modalBody").innerHTML = body
-    +'<div class="result-actions"><button class="btn btn-spin" id="spinAgainModal">Spin Again</button>'
+    +'<div class="result-actions"><button class="btn btn-spin" id="spinAgainModal">Spin Again</button>'+recipeLink
     +'<button class="btn btn-ghost" id="copyBtnModal">Copy Result</button>'
     +'<button class="btn btn-ghost" id="modalCloseBtn">Close</button></div>';
   wireCopy($("copyBtnModal"), d);
