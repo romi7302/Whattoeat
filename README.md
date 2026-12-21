@@ -6,8 +6,6 @@ Live site: https://whattoeatwheel.online
 
 ## Files
 
-- `index.html` — the wheel
-- `about.html` — about this tool
-- `suggest.html` — suggest a dish
-- `privacy-policy.html` — privacy policy
-- `terms-and-conditions.html` — terms and conditions
+- `index.html` — the wheel (with `assets/home.css` + `assets/wheel.js`, 132 dishes)
+- 24 more pages: meal ideas (breakfast/lunch/dinner/snack), 8 guides, margherita pizza recipe, how-it-works, about/author/contact/editorial-policy, suggest, privacy policy, terms & conditions
+- `sitemap.xml`, `robots.txt`, `llms.txt` — crawler/AI files

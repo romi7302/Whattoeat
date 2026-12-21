@@ -1,8 +1,8 @@
 # Dish photos for the What to Eat Wheel site
 
-100 photos — one per dish in the site's RAW list — plus `placeholder.jpg` for user-added custom dishes.
-All resized to max 360px wide, JPEG quality 81 (resized 5 Dec 2026). Total images/ size: ~2.6 MB (102 JPEGs).
-Photos are referenced by `index.html` as `images/<slug>.jpg` (see the `DISH_PHOTOS` map).
+132 dish photos — one per dish in the site's RAW list — plus `placeholder.jpg` for user-added custom dishes, 12 `og-*.jpg` share images (1200×630) and `food-background.jpg` (unused on pages). 146 JPEGs, ~4.6 MB total.
+Dish photos are 360px wide, JPEG quality 81. Photos are referenced by `assets/wheel.js` as `images/<slug>.jpg` (see the `DISH_PHOTOS` map).
+NOTE: licence entries below still cover the original 100 dishes only; the 33 dishes added later (Korean/Mexican/Chinese/Japanese/British expansions) and the og/food-background images have no licence entry recorded here yet.
 Dimensions listed per photo below are the original source dimensions; the stored files are all 360px wide (resized 5 Dec 2026).
 Nothing here is AI-generated; all are real photography. Licence is recorded per photo below.
 
