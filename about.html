@@ -174,7 +174,7 @@ button{cursor:pointer}
 .modal h3{font-size:1.9rem;margin:6px 0 8px}
 .modal .result-actions{margin-top:18px}
 /* Article — narrow, Picker Wheel style */
-.article{padding:30px 0 10px}
+.article{padding-top:30px;padding-bottom:10px}
 .popular{font-size:.95rem;color:var(--muted);margin:0 0 14px}
 .popular a{font-weight:700}
 .article h1{font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:18px}
@@ -256,9 +256,48 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .keypoints ul{margin:0;padding-left:22px}
 .keypoints li{margin:4px 0}
 .sources{color:var(--muted);font-size:.92rem}
+
+.by{font-size:.9rem;color:var(--muted);margin:6px 0 14px}
+.guide-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,230px));justify-content:center;align-items:stretch;gap:14px;margin:18px 0 26px}
+.guide-photos figure{margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.guide-photos img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--card2)}
+.guide-photos figcaption{font-size:.88rem;color:var(--muted);padding:9px 12px}
+.guide-thumb{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--card2);max-width:300px;border-radius:8px;margin:0 auto 12px}
+.wheel-shot{margin:18px auto 26px;max-width:480px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.wheel-shot img{display:block;width:100%;height:auto}
+.wheel-shot figcaption{font-size:.88rem;color:var(--muted);padding:9px 12px}
+.example-box{border:1.5px solid var(--line2);border-radius:var(--radius);background:var(--card2);padding:16px 20px;margin:24px 0}
+.example-box h2{margin-top:0}
+
+/* Compact header + dropdown nav (21 Dec 2026): one clean line, related pages grouped */
+.header-inner{padding:8px 18px;gap:10px}
+.brand strong{font-size:1.12rem}
+.brand span{font-size:.78rem}
+.nav-links{flex-wrap:nowrap;align-items:center}
+.nav-links>a{padding:10px 10px}
+.nav-dropbtn{padding:10px 10px}
+.nav-dropbtn.current{color:#fff;background:rgba(255,255,255,.16)}
+.nav-drop-menu{top:calc(100% + 4px);min-width:240px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 36px rgba(10,25,47,.28);padding:6px}
+.nav-drop-menu a{color:var(--ink);font-weight:600;padding:9px 12px;border-radius:8px}
+.nav-drop-menu a:hover{color:var(--ink);background:#EEF3E6}
+.nav-drop-menu a[aria-current="page"]{color:var(--ink);background:#E3EDD6}
+@media(max-width:860px){
+  .site-nav .wrap{flex-direction:column;align-items:stretch;gap:0}
+  .nav-toggle{display:block;width:100%;text-align:left;background:#16294A;color:#fff;border:0;padding:12px 0;font-weight:800;font-size:.95rem;cursor:pointer}
+  .nav-links{display:none;flex-direction:column;align-items:stretch;padding:0 0 10px}
+  .site-nav.open .nav-links{display:flex}
+  .nav-links>a{padding:10px 4px}
+  .nav-dropbtn{display:flex;width:100%;justify-content:space-between;text-align:left;padding:10px 4px}
+  .nav-drop-menu{position:static;display:none;min-width:0;background:rgba(255,255,255,.06);border:0;box-shadow:none;border-radius:10px;padding:4px;margin:0 0 6px}
+  .nav-dropdown:hover .nav-drop-menu,.nav-dropdown:focus-within .nav-drop-menu{display:none}
+  .nav-dropdown.open .nav-drop-menu{display:block}
+  .nav-drop-menu a{color:#DDE8D2;padding:9px 12px}
+  .nav-drop-menu a:hover{color:#fff;background:rgba(255,255,255,.12)}
+  .nav-drop-menu a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.16)}
+}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebPage", "name": "About Us — How the What to Eat Wheel Picks Your Meal", "url": "https://whattoeatwheel.online/about.html", "description": "What to Eat Wheel is a free tool that picks what to eat for you. Learn how the wheel works, what's on it, and why it needs no sign-up.", "dateModified":"2026-12-18", "author": {"@type": "Organization", "name": "What to Eat Wheel", "url": "https://whattoeatwheel.online/"}}
+{"@context": "https://schema.org", "@type": "WebPage", "name": "About Us — How the What to Eat Wheel Picks Your Meal", "url": "https://whattoeatwheel.online/about.html", "description": "What to Eat Wheel is a free tool that picks what to eat for you. Learn how the wheel works, what's on it, and why it needs no sign-up.", "dateModified":"2026-12-21", "author": {"@type": "Person", "name": "Abdul Rehman", "url": "https://whattoeatwheel.online/author.html"}}
 </script>
 </head>
 <body>
@@ -275,17 +314,32 @@ footer p{margin:0 0 10px;font-size:.92rem}
       <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNavLinks">☰ Menu</button>
       <div class="nav-links" id="mainNavLinks">
         <a href="/">Home</a>
-        <a href="dinner-ideas.html">Dinner Ideas</a>
-        <a href="lunch-ideas.html">Lunch Ideas</a>
-        <a href="breakfast-ideas.html">Breakfast Ideas</a>
-        <a href="snack-ideas.html">Snack Ideas</a>
-        <a href="guides.html">Guides</a>
-        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
-        <a href="what-should-i-eat.html">What Should I Eat</a>
-        <a href="how-it-works.html">How It Works</a>
+        <div class="nav-dropdown" id="mealIdeasDrop">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mealIdeasDropMenu">Meal Ideas <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="mealIdeasDropMenu" role="menu">
+            <a href="dinner-ideas.html" role="menuitem">Dinner Ideas</a>
+            <a href="lunch-ideas.html" role="menuitem">Lunch Ideas</a>
+            <a href="breakfast-ideas.html" role="menuitem">Breakfast Ideas</a>
+            <a href="snack-ideas.html" role="menuitem">Snack Ideas</a>
+          </div>
+        </div>
+        <div class="nav-dropdown" id="guidesDrop">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="guidesDropMenu">Guides <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="guidesDropMenu" role="menu">
+            <a href="guides.html" role="menuitem">All Meal Guides</a>
+            <a href="guide-15-minute-meals.html" role="menuitem">15-Minute Meals</a>
+            <a href="guide-30-minutes-or-less.html" role="menuitem">30 Minutes or Less</a>
+            <a href="guide-cant-decide.html" role="menuitem">Can't Decide?</a>
+            <a href="guide-cooking-for-one-vs-crowd.html" role="menuitem">Cooking for One vs a Crowd</a>
+            <a href="guide-eating-on-10-dollars.html" role="menuitem">Eating on $10</a>
+            <a href="guide-healthy-eating.html" role="menuitem">Healthy Eating</a>
+            <a href="guide-vegetarian-meals.html" role="menuitem">Vegetarian Meals</a>
+            <a href="guide-what-to-order-in.html" role="menuitem">What to Order In</a>
+          </div>
+        </div>
         <div class="nav-dropdown" id="popularWheelsDrop">
-          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
-          <div class="nav-drop-menu" id="popularWheelsMenu" role="menu">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsDropMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="popularWheelsDropMenu" role="menu">
             <a href="/?preset=any#tool" role="menuitem">Surprise Me</a>
             <a href="/?preset=dinner#tool" role="menuitem">Dinner Dilemma</a>
             <a href="/?preset=breakfast15#tool" role="menuitem">Breakfast in 15 Min</a>
@@ -295,18 +349,22 @@ footer p{margin:0 0 10px;font-size:.92rem}
             <a href="/?preset=budget#tool" role="menuitem">Budget Bites</a>
           </div>
         </div>
+        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
+        <a href="what-should-i-eat.html">What Should I Eat</a>
+        <a href="how-it-works.html">How It Works</a>
       </div>
     </div>
   </nav>
 </header>
 <script>
 (function(){var b=document.getElementById('navToggle');var n=b&&b.closest('.site-nav');if(!b||!n)return;b.addEventListener('click',function(){var open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');});})();
-(function(){var d=document.getElementById('popularWheelsDrop');if(!d)return;var btn=d.querySelector('.nav-dropbtn');if(!btn)return;function close(){d.classList.remove('open');btn.setAttribute('aria-expanded','false');}btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});document.addEventListener('click',function(e){if(!d.contains(e.target))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+(function(){var drops=[].slice.call(document.querySelectorAll('.nav-dropdown'));function closeAll(except){drops.forEach(function(d){if(d!==except){d.classList.remove('open');var btn=d.querySelector('.nav-dropbtn');if(btn)btn.setAttribute('aria-expanded','false');}});}drops.forEach(function(d){var btn=d.querySelector('.nav-dropbtn');if(!btn)return;btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(d);});});document.addEventListener('click',function(e){if(!e.target.closest('.nav-dropdown'))closeAll(null);});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});})();
 </script>
 <div class="flag-strip" aria-hidden="true"></div>
 <main class="article-wrap article">
   <p><a href="/">← Back to the wheel</a></p>
   <h1>About Us</h1>
+  <p class="by">By <a href="author.html">Abdul Rehman</a> &middot; Updated 21 December 2026</p>
   <p><em>By <a href="author.html">Abdul Rehman</a> — the person who built and maintains the What to Eat Wheel.</em></p>
   <section>
     <p>Deciding what to eat sounds like a tiny problem, until it is the end of a long day and nobody in the house wants to make the call. That is the moment this site is built for. Set a few filters, spin once, and the wheel gives you one dish, with the ingredients you need to make it — <strong>what should I eat today?</strong>, answered in seconds instead of argued about for half an hour.</p>
@@ -375,7 +433,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <h3>What to Eat Wheel</h3>
         <p>Help you decide what to eat today. Free, no sign-up — spin, decide, eat.</p>
         <p>© 2026 What to Eat Wheel</p>
-        <p>Last updated: December 18, 2026</p>
+        <p>Last updated: December 21, 2026</p>
       </div>
       <div>
         <h3>Tools</h3>

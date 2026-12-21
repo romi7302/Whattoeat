@@ -82,7 +82,7 @@ button{cursor:pointer}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font-weight:800;font-size:1rem;text-decoration:none}
 .btn-spin{background:var(--tomato);color:#fff;box-shadow:0 8px 18px rgba(212,61,42,.35)}
 .btn-spin:hover{background:var(--tomato-d)}
-.article{padding:30px 0 10px}
+.article{padding-top:30px;padding-bottom:10px}
 .article h1{font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:18px}
 .article section{margin-bottom:30px}
 .article h2{font-size:1.45rem;margin-bottom:10px}
@@ -158,10 +158,49 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .guide-card{border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:18px}
 .guide-card strong{display:block;font-size:1.05rem;margin-bottom:4px}
 .guide-card p{color:var(--muted);font-size:.92rem;margin:0 0 10px}
-@media(max-width:560px){.guide-grid{grid-template-columns:1fr}.data-table{font-size:.84rem}.data-table th,.data-table td{padding:6px 7px}}
+@media(max-width:560px){.guide-grid{grid-template-columns:1fr}.data-table{font-size:.84rem}.data-table th,.data-table td{padding:6px 7px;overflow-wrap:anywhere}}
+
+.by{font-size:.9rem;color:var(--muted);margin:6px 0 14px}
+.guide-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,230px));justify-content:center;align-items:stretch;gap:14px;margin:18px 0 26px}
+.guide-photos figure{margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.guide-photos img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--card2)}
+.guide-photos figcaption{font-size:.88rem;color:var(--muted);padding:9px 12px}
+.guide-thumb{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--card2);max-width:300px;border-radius:8px;margin:0 auto 12px}
+.wheel-shot{margin:18px auto 26px;max-width:480px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.wheel-shot img{display:block;width:100%;height:auto}
+.wheel-shot figcaption{font-size:.88rem;color:var(--muted);padding:9px 12px}
+.example-box{border:1.5px solid var(--line2);border-radius:var(--radius);background:var(--card2);padding:16px 20px;margin:24px 0}
+.example-box h2{margin-top:0}
+
+/* Compact header + dropdown nav (21 Dec 2026): one clean line, related pages grouped */
+.header-inner{padding:8px 18px;gap:10px}
+.brand strong{font-size:1.12rem}
+.brand span{font-size:.78rem}
+.nav-links{flex-wrap:nowrap;align-items:center}
+.nav-links>a{padding:10px 10px}
+.nav-dropbtn{padding:10px 10px}
+.nav-dropbtn.current{color:#fff;background:rgba(255,255,255,.16)}
+.nav-drop-menu{top:calc(100% + 4px);min-width:240px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 36px rgba(10,25,47,.28);padding:6px}
+.nav-drop-menu a{color:var(--ink);font-weight:600;padding:9px 12px;border-radius:8px}
+.nav-drop-menu a:hover{color:var(--ink);background:#EEF3E6}
+.nav-drop-menu a[aria-current="page"]{color:var(--ink);background:#E3EDD6}
+@media(max-width:860px){
+  .site-nav .wrap{flex-direction:column;align-items:stretch;gap:0}
+  .nav-toggle{display:block;width:100%;text-align:left;background:#16294A;color:#fff;border:0;padding:12px 0;font-weight:800;font-size:.95rem;cursor:pointer}
+  .nav-links{display:none;flex-direction:column;align-items:stretch;padding:0 0 10px}
+  .site-nav.open .nav-links{display:flex}
+  .nav-links>a{padding:10px 4px}
+  .nav-dropbtn{display:flex;width:100%;justify-content:space-between;text-align:left;padding:10px 4px}
+  .nav-drop-menu{position:static;display:none;min-width:0;background:rgba(255,255,255,.06);border:0;box-shadow:none;border-radius:10px;padding:4px;margin:0 0 6px}
+  .nav-dropdown:hover .nav-drop-menu,.nav-dropdown:focus-within .nav-drop-menu{display:none}
+  .nav-dropdown.open .nav-drop-menu{display:block}
+  .nav-drop-menu a{color:#DDE8D2;padding:9px 12px}
+  .nav-drop-menu a:hover{color:#fff;background:rgba(255,255,255,.12)}
+  .nav-drop-menu a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.16)}
+}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebPage", "name": "Healthy Eating from the Wheel — 8 Healthy Dishes", "url": "https://whattoeatwheel.online/guide-healthy-eating.html", "description": "The 8 Healthy-tagged dishes on the What to Eat Wheel — what healthy means here, and how to build a balanced plate around them.", "dateModified":"2026-12-19", "author": {"@type": "Organization", "name": "What to Eat Wheel", "url": "https://whattoeatwheel.online/"}}
+{"@context": "https://schema.org", "@type": "WebPage", "name": "Healthy Eating from the Wheel — 8 Healthy Dishes", "url": "https://whattoeatwheel.online/guide-healthy-eating.html", "description": "The 8 Healthy-tagged dishes on the What to Eat Wheel — what healthy means here, and how to build a balanced plate around them.", "dateModified":"2026-12-21", "author": {"@type": "Person", "name": "Abdul Rehman", "url": "https://whattoeatwheel.online/author.html"}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many healthy dishes are on the wheel?", "acceptedAnswer": {"@type": "Answer", "text": "8 of the 132 dishes carry the Healthy tag: 5 breakfasts, 1 lunch, 1 dinner and 1 snack. 7 of the 8 are vegetarian."}}, {"@type": "Question", "name": "What does the Healthy tag mean?", "acceptedAnswer": {"@type": "Answer", "text": "It is the wheel's own tag for dishes built on whole foods — oats, fruit, vegetables, chickpeas, quinoa, yogurt and nuts. It is not a medical claim, and the wheel stores no calorie figures."}}, {"@type": "Question", "name": "Why is Spinach & Egg Muffins not vegetarian?", "acceptedAnswer": {"@type": "Answer", "text": "On this wheel, dishes with egg are tagged non-vegetarian. Spinach & Egg Muffins are eggs, spinach, cheese and peppers, so the wheel marks them non-vegetarian even though the dish carries the Healthy tag."}}, {"@type": "Question", "name": "Are the healthy dishes expensive?", "acceptedAnswer": {"@type": "Answer", "text": "No. 5 of the 8 are $ Cheap and 3 are $$ Medium — none is a $$$ Treat dish. All 8 are ready in 30 minutes or less."}}, {"@type": "Question", "name": "Can I eat only the healthy dishes?", "acceptedAnswer": {"@type": "Answer", "text": "Eight dishes cannot fill a week on their own. Use them as anchors — one healthy breakfast repeated through the week, Roasted Chickpeas as a snack, Vegetable Soup as a dinner — and the wheel's other guides for the rest."}}, {"@type": "Question", "name": "How do I get the wheel to show only healthy dishes?", "acceptedAnswer": {"@type": "Answer", "text": "The wheel has no Healthy filter, so it cannot spin only these 8 dishes. Type healthy in the dish search below the wheel to see all 8, then tap one to see its ingredients. The Healthy Lunch preset is the closest spin — lunch, vegetarian and 30 minutes or less."}},{"@type": "Question", "name": "Which healthy dishes are vegetarian?", "acceptedAnswer": {"@type": "Answer", "text": "7 of the 8 Healthy dishes are vegetarian. The only one that is not is Spinach & Egg Muffins, because it contains egg."}},{"@type": "Question", "name": "Which healthy dish is the fastest?", "acceptedAnswer": {"@type": "Answer", "text": "Fruit & Yogurt Parfait and Muesli & Milk both take 5 minutes. They are the fastest healthy dishes on the wheel, and both are $ Cheap."}},{"@type": "Question", "name": "Can I build a healthy dinner from the wheel?", "acceptedAnswer": {"@type": "Answer", "text": "There is only one Healthy dinner on the wheel: Vegetable Soup, ready in 30 minutes and $ Cheap. For more healthy dinners, pair it with a healthy lunch like Quinoa Buddha Bowl earlier in the day."}},{"@type": "Question", "name": "What healthy snacks are on the wheel?", "acceptedAnswer": {"@type": "Answer", "text": "One: Roasted Chickpeas, ready in 25 minutes and $ Cheap. It is the only snack on the wheel with the Healthy tag."}}]}</script>
@@ -180,17 +219,32 @@ footer p{margin:0 0 10px;font-size:.92rem}
       <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNavLinks">☰ Menu</button>
       <div class="nav-links" id="mainNavLinks">
         <a href="/">Home</a>
-        <a href="dinner-ideas.html">Dinner Ideas</a>
-        <a href="lunch-ideas.html">Lunch Ideas</a>
-        <a href="breakfast-ideas.html">Breakfast Ideas</a>
-        <a href="snack-ideas.html">Snack Ideas</a>
-        <a href="guides.html">Guides</a>
-        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
-        <a href="what-should-i-eat.html">What Should I Eat</a>
-        <a href="how-it-works.html">How It Works</a>
+        <div class="nav-dropdown" id="mealIdeasDrop">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mealIdeasDropMenu">Meal Ideas <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="mealIdeasDropMenu" role="menu">
+            <a href="dinner-ideas.html" role="menuitem">Dinner Ideas</a>
+            <a href="lunch-ideas.html" role="menuitem">Lunch Ideas</a>
+            <a href="breakfast-ideas.html" role="menuitem">Breakfast Ideas</a>
+            <a href="snack-ideas.html" role="menuitem">Snack Ideas</a>
+          </div>
+        </div>
+        <div class="nav-dropdown" id="guidesDrop">
+          <button class="nav-dropbtn current" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="guidesDropMenu">Guides <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="guidesDropMenu" role="menu">
+            <a href="guides.html" role="menuitem">All Meal Guides</a>
+            <a href="guide-15-minute-meals.html" role="menuitem">15-Minute Meals</a>
+            <a href="guide-30-minutes-or-less.html" role="menuitem">30 Minutes or Less</a>
+            <a href="guide-cant-decide.html" role="menuitem">Can't Decide?</a>
+            <a href="guide-cooking-for-one-vs-crowd.html" role="menuitem">Cooking for One vs a Crowd</a>
+            <a href="guide-eating-on-10-dollars.html" role="menuitem">Eating on $10</a>
+            <a href="guide-healthy-eating.html" aria-current="page" role="menuitem">Healthy Eating</a>
+            <a href="guide-vegetarian-meals.html" role="menuitem">Vegetarian Meals</a>
+            <a href="guide-what-to-order-in.html" role="menuitem">What to Order In</a>
+          </div>
+        </div>
         <div class="nav-dropdown" id="popularWheelsDrop">
-          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
-          <div class="nav-drop-menu" id="popularWheelsMenu" role="menu">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsDropMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="popularWheelsDropMenu" role="menu">
             <a href="/?preset=any#tool" role="menuitem">Surprise Me</a>
             <a href="/?preset=dinner#tool" role="menuitem">Dinner Dilemma</a>
             <a href="/?preset=breakfast15#tool" role="menuitem">Breakfast in 15 Min</a>
@@ -200,18 +254,27 @@ footer p{margin:0 0 10px;font-size:.92rem}
             <a href="/?preset=budget#tool" role="menuitem">Budget Bites</a>
           </div>
         </div>
+        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
+        <a href="what-should-i-eat.html">What Should I Eat</a>
+        <a href="how-it-works.html">How It Works</a>
       </div>
     </div>
   </nav>
 </header>
 <script>
 (function(){var b=document.getElementById('navToggle');var n=b&&b.closest('.site-nav');if(!b||!n)return;b.addEventListener('click',function(){var open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');});})();
-(function(){var d=document.getElementById('popularWheelsDrop');if(!d)return;var btn=d.querySelector('.nav-dropbtn');if(!btn)return;function close(){d.classList.remove('open');btn.setAttribute('aria-expanded','false');}btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});document.addEventListener('click',function(e){if(!d.contains(e.target))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+(function(){var drops=[].slice.call(document.querySelectorAll('.nav-dropdown'));function closeAll(except){drops.forEach(function(d){if(d!==except){d.classList.remove('open');var btn=d.querySelector('.nav-dropbtn');if(btn)btn.setAttribute('aria-expanded','false');}});}drops.forEach(function(d){var btn=d.querySelector('.nav-dropbtn');if(!btn)return;btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(d);});});document.addEventListener('click',function(e){if(!e.target.closest('.nav-dropdown'))closeAll(null);});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});})();
 </script>
 <main class="article-wrap article">
   <p><a href="guides.html">&larr; Back to Meal Guides</a></p>
   <h1>Healthy Eating from the Wheel: 8 Healthy Dishes</h1>
+  <p class="by">By <a href="author.html">Abdul Rehman</a> &middot; Updated 21 December 2026</p>
   <p class="direct-answer"><strong>Short answer:</strong> The wheel tags eight of its 132 dishes as healthy: five breakfasts, one lunch, one dinner and one snack. Seven are vegetarian, all eight take 30 minutes or less, and five are cheap. Healthy is the wheel's own tag, not a medical claim about any dish.</p>
+  <div class="guide-photos">
+    <figure><img src="images/oatmeal-bowl.jpg" alt="Oatmeal bowl with banana and nuts, a healthy breakfast from the wheel" width="360" height="270" loading="lazy" decoding="async"><figcaption>Oatmeal Bowl — one of the 8 Healthy-tagged dishes.</figcaption></figure>
+    <figure><img src="images/quinoa-buddha-bowl.jpg" alt="Quinoa buddha bowl, the healthy lunch on the wheel" width="360" height="269" loading="lazy" decoding="async"><figcaption>Quinoa Buddha Bowl — the healthy lunch of the eight.</figcaption></figure>
+    <figure><img src="images/smoothie-bowl.jpg" alt="Smoothie bowl with berries and granola, a healthy breakfast idea" width="360" height="240" loading="lazy" decoding="async"><figcaption>Smoothie Bowl — fruit, yogurt and granola.</figcaption></figure>
+  </div>
   <section>
     <p>Healthy eating usually falls apart at the point where every meal starts to feel like a punishment. This page keeps it smaller and more honest. 8 of the 132 dishes on the What to Eat Wheel carry the Healthy tag: 5 breakfasts, 1 lunch, 1 dinner and 1 snack. One honest note first: Healthy here is the wheel&rsquo;s own tag for these 8 dishes, a starting point for lighter eating, not a medical claim and not a diet plan. If you have a health condition or a specific diet, this guide is not a substitute for professional advice. What it does show is the 8 dishes the wheel marks as healthy, what is in them, and how to build a balanced plate around them without making food miserable.</p>
   </section>
@@ -268,9 +331,12 @@ footer p{margin:0 0 10px;font-size:.92rem}
     <p>Eight dishes cannot fill a week on their own, and this guide does not pretend they can. What they can do is anchor the week so you are not starting from zero every day. Pick one healthy breakfast and repeat it &mdash; Oatmeal Bowl or Muesli &amp; Milk, both $ Cheap and both 10 minutes or less &mdash; then use the wheel&rsquo;s other filters for the rest of the day. Lunch from the <a href="guide-30-minutes-or-less.html">30 minutes or less guide</a>, dinner from the <a href="guide-vegetarian-meals.html">vegetarian guide</a> (46 of the 49 vegetarian dishes are 30 minutes or less), and Roasted Chickpeas as the afternoon snack when you want something crunchy that is not a packet of crisps.</p>
     <p>The point is not to eat only these 8 dishes, and it is certainly not to feel guilty about everything else. A healthier week is usually built from a few repeatable habits, not from a different special meal every night. One healthy breakfast, one healthy snack and one healthy dinner a week is a real change, and all three are already on this list, with their times and budgets shown above. Start with the meal you find easiest, repeat it until it feels normal, then add the next one.</p>
   </section>
+  <section class="example-box">
+    <h2 id="real-example">A real lighter day, without the misery</h2><p>A lighter day from this short list could start with oatmeal, move to a quinoa buddha bowl at lunch, and still end with a proper dinner rather than a lecture. Eight dishes is a small list on purpose: it is easier to repeat three meals you enjoy than to follow a perfect plan for one day.</p><p><strong>Tip for this list:</strong> add, do not only subtract — put fruit on the oatmeal and something crunchy on the bowl, so the plate feels generous instead of restricted.</p>
+  </section>
   <section class="sources">
     <h2 id="sources">Sources</h2>
-    <p>Nothing on this page was copied from a recipe site. The times, budget levels, ingredients and counts come from the wheel&rsquo;s own dish list, the same 132 dishes the wheel spins through. The Healthy tag is the wheel&rsquo;s own tag for these 8 dishes, not a medical claim, and the wheel stores no calorie figures. For a simple picture of a balanced plate, see the USDA&rsquo;s <a href="https://www.myplate.gov/" target="_blank" rel="noopener">MyPlate guide</a>. For the official U.S. eating guidance behind that picture, see the <a href="https://www.dietaryguidelines.gov/" target="_blank" rel="noopener">Dietary Guidelines for Americans</a>. Treat it as general nutrition guidance, not medical advice.</p>
+    <p>The Healthy tag belongs to the wheel itself; it marks these eight dishes, makes no medical claim about any of them, and the wheel stores no calorie figures. For a simple picture of a balanced plate, see the USDA&rsquo;s <a href="https://www.myplate.gov/" target="_blank" rel="noopener">MyPlate guide</a>. For the official U.S. eating guidance behind that picture, see the <a href="https://www.dietaryguidelines.gov/" target="_blank" rel="noopener">Dietary Guidelines for Americans</a>. Treat it as general nutrition guidance, not medical advice.</p>
   </section>
   <section class="cta-box">
     <h2>Still can't pick one?</h2>
@@ -314,7 +380,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <h3>What to Eat Wheel</h3>
         <p>Help you decide what to eat today. Free, no sign-up — spin, decide, eat.</p>
         <p>© 2026 What to Eat Wheel</p>
-        <p>Last updated: December 19, 2026</p>
+        <p>Last updated: December 21, 2026</p>
       </div>
       <div>
         <h3>Tools</h3>

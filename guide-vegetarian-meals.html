@@ -82,7 +82,7 @@ button{cursor:pointer}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font-weight:800;font-size:1rem;text-decoration:none}
 .btn-spin{background:var(--tomato);color:#fff;box-shadow:0 8px 18px rgba(212,61,42,.35)}
 .btn-spin:hover{background:var(--tomato-d)}
-.article{padding:30px 0 10px}
+.article{padding-top:30px;padding-bottom:10px}
 .article h1{font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:18px}
 .article section{margin-bottom:30px}
 .article h2{font-size:1.45rem;margin-bottom:10px}
@@ -158,10 +158,49 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .guide-card{border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:18px}
 .guide-card strong{display:block;font-size:1.05rem;margin-bottom:4px}
 .guide-card p{color:var(--muted);font-size:.92rem;margin:0 0 10px}
-@media(max-width:560px){.guide-grid{grid-template-columns:1fr}.data-table{font-size:.84rem}.data-table th,.data-table td{padding:6px 7px}}
+@media(max-width:560px){.guide-grid{grid-template-columns:1fr}.data-table{font-size:.84rem}.data-table th,.data-table td{padding:6px 7px;overflow-wrap:anywhere}}
+
+.by{font-size:.9rem;color:var(--muted);margin:6px 0 14px}
+.guide-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,230px));justify-content:center;align-items:stretch;gap:14px;margin:18px 0 26px}
+.guide-photos figure{margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.guide-photos img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--card2)}
+.guide-photos figcaption{font-size:.88rem;color:var(--muted);padding:9px 12px}
+.guide-thumb{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--card2);max-width:300px;border-radius:8px;margin:0 auto 12px}
+.wheel-shot{margin:18px auto 26px;max-width:480px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.wheel-shot img{display:block;width:100%;height:auto}
+.wheel-shot figcaption{font-size:.88rem;color:var(--muted);padding:9px 12px}
+.example-box{border:1.5px solid var(--line2);border-radius:var(--radius);background:var(--card2);padding:16px 20px;margin:24px 0}
+.example-box h2{margin-top:0}
+
+/* Compact header + dropdown nav (21 Dec 2026): one clean line, related pages grouped */
+.header-inner{padding:8px 18px;gap:10px}
+.brand strong{font-size:1.12rem}
+.brand span{font-size:.78rem}
+.nav-links{flex-wrap:nowrap;align-items:center}
+.nav-links>a{padding:10px 10px}
+.nav-dropbtn{padding:10px 10px}
+.nav-dropbtn.current{color:#fff;background:rgba(255,255,255,.16)}
+.nav-drop-menu{top:calc(100% + 4px);min-width:240px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 36px rgba(10,25,47,.28);padding:6px}
+.nav-drop-menu a{color:var(--ink);font-weight:600;padding:9px 12px;border-radius:8px}
+.nav-drop-menu a:hover{color:var(--ink);background:#EEF3E6}
+.nav-drop-menu a[aria-current="page"]{color:var(--ink);background:#E3EDD6}
+@media(max-width:860px){
+  .site-nav .wrap{flex-direction:column;align-items:stretch;gap:0}
+  .nav-toggle{display:block;width:100%;text-align:left;background:#16294A;color:#fff;border:0;padding:12px 0;font-weight:800;font-size:.95rem;cursor:pointer}
+  .nav-links{display:none;flex-direction:column;align-items:stretch;padding:0 0 10px}
+  .site-nav.open .nav-links{display:flex}
+  .nav-links>a{padding:10px 4px}
+  .nav-dropbtn{display:flex;width:100%;justify-content:space-between;text-align:left;padding:10px 4px}
+  .nav-drop-menu{position:static;display:none;min-width:0;background:rgba(255,255,255,.06);border:0;box-shadow:none;border-radius:10px;padding:4px;margin:0 0 6px}
+  .nav-dropdown:hover .nav-drop-menu,.nav-dropdown:focus-within .nav-drop-menu{display:none}
+  .nav-dropdown.open .nav-drop-menu{display:block}
+  .nav-drop-menu a{color:#DDE8D2;padding:9px 12px}
+  .nav-drop-menu a:hover{color:#fff;background:rgba(255,255,255,.12)}
+  .nav-drop-menu a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.16)}
+}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebPage", "name": "Vegetarian Meals from the Wheel — 49 Vegetarian Dishes", "url": "https://whattoeatwheel.online/guide-vegetarian-meals.html", "description": "49 vegetarian dishes from the What to Eat Wheel — breakfast, lunch, dinner and snacks, all marked with the green dot. Spin the wheel to pick one.", "dateModified":"2026-12-20", "author": {"@type": "Organization", "name": "What to Eat Wheel", "url": "https://whattoeatwheel.online/"}}
+{"@context": "https://schema.org", "@type": "WebPage", "name": "Vegetarian Meals from the Wheel — 49 Vegetarian Dishes", "url": "https://whattoeatwheel.online/guide-vegetarian-meals.html", "description": "49 vegetarian dishes from the What to Eat Wheel — breakfast, lunch, dinner and snacks, all marked with the green dot. Spin the wheel to pick one.", "dateModified":"2026-12-21", "author": {"@type": "Person", "name": "Abdul Rehman", "url": "https://whattoeatwheel.online/author.html"}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many vegetarian dishes are on the wheel?", "acceptedAnswer": {"@type": "Answer", "text": "49 of the 132 dishes are vegetarian: 13 breakfasts, 8 lunches, 12 dinners and 16 snacks. 31 of the 49 are $ Cheap."}}, {"@type": "Question", "name": "What is the only expensive vegetarian dish?", "acceptedAnswer": {"@type": "Answer", "text": "Mushroom Risotto — a 45-minute dinner and the only vegetarian dish tagged $$$ Treat. The other 48 vegetarian dishes are $ Cheap (31) or $$ Medium (17)."}}, {"@type": "Question", "name": "Are egg dishes vegetarian on the wheel?", "acceptedAnswer": {"@type": "Answer", "text": "No. On this wheel, dishes with egg are tagged non-vegetarian — Spinach & Egg Muffins, for example, is non-vegetarian. The vegetarian list above is the wheel's own tag, not a general rule about eggs."}}, {"@type": "Question", "name": "What are the fastest vegetarian dinners?", "acceptedAnswer": {"@type": "Answer", "text": "Veg Hakka Noodles, Veg Stir-Fry & Noodles and Quesadillas, all at 20 minutes. The slowest vegetarian dinner is Mushroom Risotto at 45 minutes."}}, {"@type": "Question", "name": "How do I get the wheel to show only vegetarian dishes?", "acceptedAnswer": {"@type": "Answer", "text": "Set the diet filter to vegetarian — or use the wizard and pick vegetarian at the diet step — then spin. The wheel will only load from the 49 vegetarian dishes."}}, {"@type": "Question", "name": "What if the table has vegetarians and non-vegetarians?", "acceptedAnswer": {"@type": "Answer", "text": "Start with a vegetarian dish everyone can eat, like Margherita Pizza or Veg Burrito Bowl, and add one non-vegetarian dish on the side. Build-your-own dishes like Chicken Fajitas and Veg Burrito Bowl let everyone take what they like."}},{"@type": "Question", "name": "What is the fastest vegetarian meal?", "acceptedAnswer": {"@type": "Answer", "text": "Four vegetarian dishes take only 5 minutes: Fruit & Yogurt Parfait, Muesli & Milk, Peanut Butter Toast and Bagel & Cream Cheese. All four are breakfasts and all four are $ Cheap."}},{"@type": "Question", "name": "What vegetarian dishes are cheap?", "acceptedAnswer": {"@type": "Answer", "text": "31 of the 49 vegetarian dishes are $ Cheap, including Veg Hakka Noodles, Penne Arrabbiata and Hummus & Pita. Vegetarian food on this wheel is usually the cheap food too."}},{"@type": "Question", "name": "Are there vegetarian dinners that are also healthy?", "acceptedAnswer": {"@type": "Answer", "text": "One: Vegetable Soup is the only dinner that is both vegetarian and Healthy-tagged. It takes 30 minutes and is $ Cheap."}},{"@type": "Question", "name": "What vegetarian meals can I make in 15 minutes?", "acceptedAnswer": {"@type": "Answer", "text": "21 vegetarian dishes take 15 minutes or less, including Avocado Toast, Greek Salad and Hummus & Pita. Use the 15-minute meals guide to see the full list."}}]}</script>
@@ -180,17 +219,32 @@ footer p{margin:0 0 10px;font-size:.92rem}
       <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNavLinks">☰ Menu</button>
       <div class="nav-links" id="mainNavLinks">
         <a href="/">Home</a>
-        <a href="dinner-ideas.html">Dinner Ideas</a>
-        <a href="lunch-ideas.html">Lunch Ideas</a>
-        <a href="breakfast-ideas.html">Breakfast Ideas</a>
-        <a href="snack-ideas.html">Snack Ideas</a>
-        <a href="guides.html">Guides</a>
-        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
-        <a href="what-should-i-eat.html">What Should I Eat</a>
-        <a href="how-it-works.html">How It Works</a>
+        <div class="nav-dropdown" id="mealIdeasDrop">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mealIdeasDropMenu">Meal Ideas <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="mealIdeasDropMenu" role="menu">
+            <a href="dinner-ideas.html" role="menuitem">Dinner Ideas</a>
+            <a href="lunch-ideas.html" role="menuitem">Lunch Ideas</a>
+            <a href="breakfast-ideas.html" role="menuitem">Breakfast Ideas</a>
+            <a href="snack-ideas.html" role="menuitem">Snack Ideas</a>
+          </div>
+        </div>
+        <div class="nav-dropdown" id="guidesDrop">
+          <button class="nav-dropbtn current" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="guidesDropMenu">Guides <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="guidesDropMenu" role="menu">
+            <a href="guides.html" role="menuitem">All Meal Guides</a>
+            <a href="guide-15-minute-meals.html" role="menuitem">15-Minute Meals</a>
+            <a href="guide-30-minutes-or-less.html" role="menuitem">30 Minutes or Less</a>
+            <a href="guide-cant-decide.html" role="menuitem">Can't Decide?</a>
+            <a href="guide-cooking-for-one-vs-crowd.html" role="menuitem">Cooking for One vs a Crowd</a>
+            <a href="guide-eating-on-10-dollars.html" role="menuitem">Eating on $10</a>
+            <a href="guide-healthy-eating.html" role="menuitem">Healthy Eating</a>
+            <a href="guide-vegetarian-meals.html" aria-current="page" role="menuitem">Vegetarian Meals</a>
+            <a href="guide-what-to-order-in.html" role="menuitem">What to Order In</a>
+          </div>
+        </div>
         <div class="nav-dropdown" id="popularWheelsDrop">
-          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
-          <div class="nav-drop-menu" id="popularWheelsMenu" role="menu">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsDropMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="popularWheelsDropMenu" role="menu">
             <a href="/?preset=any#tool" role="menuitem">Surprise Me</a>
             <a href="/?preset=dinner#tool" role="menuitem">Dinner Dilemma</a>
             <a href="/?preset=breakfast15#tool" role="menuitem">Breakfast in 15 Min</a>
@@ -200,18 +254,27 @@ footer p{margin:0 0 10px;font-size:.92rem}
             <a href="/?preset=budget#tool" role="menuitem">Budget Bites</a>
           </div>
         </div>
+        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
+        <a href="what-should-i-eat.html">What Should I Eat</a>
+        <a href="how-it-works.html">How It Works</a>
       </div>
     </div>
   </nav>
 </header>
 <script>
 (function(){var b=document.getElementById('navToggle');var n=b&&b.closest('.site-nav');if(!b||!n)return;b.addEventListener('click',function(){var open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');});})();
-(function(){var d=document.getElementById('popularWheelsDrop');if(!d)return;var btn=d.querySelector('.nav-dropbtn');if(!btn)return;function close(){d.classList.remove('open');btn.setAttribute('aria-expanded','false');}btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});document.addEventListener('click',function(e){if(!d.contains(e.target))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+(function(){var drops=[].slice.call(document.querySelectorAll('.nav-dropdown'));function closeAll(except){drops.forEach(function(d){if(d!==except){d.classList.remove('open');var btn=d.querySelector('.nav-dropbtn');if(btn)btn.setAttribute('aria-expanded','false');}});}drops.forEach(function(d){var btn=d.querySelector('.nav-dropbtn');if(!btn)return;btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(d);});});document.addEventListener('click',function(e){if(!e.target.closest('.nav-dropdown'))closeAll(null);});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});})();
 </script>
 <main class="article-wrap article">
   <p><a href="guides.html">&larr; Back to Meal Guides</a></p>
   <h1>Vegetarian Meals from the Wheel: 49 Vegetarian Dishes</h1>
+  <p class="by">By <a href="author.html">Abdul Rehman</a> &middot; Updated 21 December 2026</p>
   <p class="direct-answer"><strong>Short answer:</strong> The wheel holds 49 vegetarian dishes: 13 breakfasts, eight lunches, 12 dinners and 16 snacks. Thirty-one are cheap, 21 take 15 minutes or less, and 46 are ready within 30 minutes. On this wheel, dishes with eggs are tagged non-vegetarian, so they are not on this list.</p>
+  <div class="guide-photos">
+    <figure><img src="images/margherita-pizza.jpg" alt="Margherita pizza, a vegetarian dinner with mozzarella and basil" width="360" height="188" loading="lazy" decoding="async"><figcaption>Margherita Pizza — vegetarian, dairy allowed.</figcaption></figure>
+    <figure><img src="images/veg-burrito-bowl.jpg" alt="Veg burrito bowl, a vegetarian dinner idea from the wheel" width="360" height="240" loading="lazy" decoding="async"><figcaption>Veg Burrito Bowl — beans, rice and vegetables.</figcaption></figure>
+    <figure><img src="images/penne-arrabbiata.jpg" alt="Penne arrabbiata, a cheap vegetarian pasta dinner" width="360" height="188" loading="lazy" decoding="async"><figcaption>Penne Arrabbiata — vegetarian and cheap.</figcaption></figure>
+  </div>
   <section>
     <p>A vegetarian meal should still feel like a proper meal, not the side dishes left behind when the meat comes off the plate. These are the 49 of the 132 dishes on the What to Eat Wheel that are vegetarian &mdash; 13 breakfasts, 8 lunches, 12 dinners and 16 snacks &mdash; all marked with the green dot. Cheese, milk and yogurt can still show up, because dairy is fine here. One label to know before you start: on this wheel, dishes with egg are tagged non-vegetarian, so egg dishes like Spinach &amp; Egg Muffins do not appear in this list even though some vegetarians eat eggs. The list below follows the wheel&rsquo;s own tag exactly as the wheel shows it, so a green dot means no meat, fish or egg hiding in the ingredients.</p>
   </section>
@@ -328,9 +391,12 @@ footer p{margin:0 0 10px;font-size:.92rem}
     <p>A mixed table does not need two separate dinners and twice the washing up. Start with a vegetarian dish everyone can eat &mdash; a Margherita Pizza, a Veg Burrito Bowl, a Penne Arrabbiata &mdash; and add one non-vegetarian dish on the side for those who want it. Build-your-own food makes this much easier: Chicken Fajitas and Veg Burrito Bowl let everyone take what they like from the same table, so nobody feels like they got the backup meal. Put the fillings in the middle, let people build their own plate, and the argument disappears.</p>
     <p>On the wheel, set the diet to vegetarian first and spin &mdash; the 49 dishes above are what it can land on. If the table agrees to one vegetarian night a week, the 12 vegetarian dinners above are enough for nearly three months of different dinners without repeating one. And if someone at the table eats eggs but not meat, remember the wheel&rsquo;s tag: egg dishes are marked non-vegetarian here, so set the diet filter with that in mind rather than assuming the green dot means the same thing everywhere.</p>
   </section>
+  <section class="example-box">
+    <h2 id="real-example">A real mixed-table dinner</h2><p>When one person at the table eats vegetarian and the rest do not, the safest answer is a dish nobody experiences as a compromise. A margherita pizza or a burrito bowl works for everyone at once, which is why this list leans on proper meals rather than side dishes with the meat removed.</p><p><strong>Tip for this list:</strong> remember the wheel&rsquo;s rule before you spin — egg dishes count as non-vegetarian here, while cheese and yogurt are fine.</p>
+  </section>
   <section class="sources">
     <h2 id="sources">Sources</h2>
-    <p>Nothing on this page was copied from a recipe site. The times, budget levels, ingredients and counts come from the wheel&rsquo;s own dish list, the same 132 dishes the wheel spins through. The vegetarian tag is the wheel&rsquo;s own tag too: dishes with egg are tagged non-vegetarian on this wheel, while dairy such as cheese and yogurt is allowed. For a simple picture of a balanced plate, see the USDA&rsquo;s <a href="https://www.myplate.gov/" target="_blank" rel="noopener">MyPlate guide</a>. Treat it as general guidance for building a meal, not medical advice.</p>
+    <p>Green dot means the wheel&rsquo;s own vegetarian tag: no meat, no fish and no egg, with dairy allowed. For a simple picture of a balanced plate, see the USDA&rsquo;s <a href="https://www.myplate.gov/" target="_blank" rel="noopener">MyPlate guide</a>. Treat it as general guidance for building a meal, not medical advice.</p>
   </section>
   <section class="cta-box">
     <h2>Still can't pick one?</h2>
@@ -375,7 +441,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <h3>What to Eat Wheel</h3>
         <p>Help you decide what to eat today. Free, no sign-up — spin, decide, eat.</p>
         <p>© 2026 What to Eat Wheel</p>
-        <p>Last updated: December 20, 2026</p>
+        <p>Last updated: December 21, 2026</p>
       </div>
       <div>
         <h3>Tools</h3>

@@ -82,7 +82,7 @@ button{cursor:pointer}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font-weight:800;font-size:1rem;text-decoration:none}
 .btn-spin{background:var(--tomato);color:#fff;box-shadow:0 8px 18px rgba(212,61,42,.35)}
 .btn-spin:hover{background:var(--tomato-d)}
-.article{padding:30px 0 10px}
+.article{padding-top:30px;padding-bottom:10px}
 .article h1{font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:18px}
 .article section{margin-bottom:30px}
 .article h2{font-size:1.45rem;margin-bottom:10px}
@@ -158,10 +158,49 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .guide-card{border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:18px}
 .guide-card strong{display:block;font-size:1.05rem;margin-bottom:4px}
 .guide-card p{color:var(--muted);font-size:.92rem;margin:0 0 10px}
-@media(max-width:560px){.guide-grid{grid-template-columns:1fr}.data-table{font-size:.84rem}.data-table th,.data-table td{padding:6px 7px}}
+@media(max-width:560px){.guide-grid{grid-template-columns:1fr}.data-table{font-size:.84rem}.data-table th,.data-table td{padding:6px 7px;overflow-wrap:anywhere}}
+
+.by{font-size:.9rem;color:var(--muted);margin:6px 0 14px}
+.guide-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,230px));justify-content:center;align-items:stretch;gap:14px;margin:18px 0 26px}
+.guide-photos figure{margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.guide-photos img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--card2)}
+.guide-photos figcaption{font-size:.88rem;color:var(--muted);padding:9px 12px}
+.guide-thumb{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--card2);max-width:300px;border-radius:8px;margin:0 auto 12px}
+.wheel-shot{margin:18px auto 26px;max-width:480px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.wheel-shot img{display:block;width:100%;height:auto}
+.wheel-shot figcaption{font-size:.88rem;color:var(--muted);padding:9px 12px}
+.example-box{border:1.5px solid var(--line2);border-radius:var(--radius);background:var(--card2);padding:16px 20px;margin:24px 0}
+.example-box h2{margin-top:0}
+
+/* Compact header + dropdown nav (21 Dec 2026): one clean line, related pages grouped */
+.header-inner{padding:8px 18px;gap:10px}
+.brand strong{font-size:1.12rem}
+.brand span{font-size:.78rem}
+.nav-links{flex-wrap:nowrap;align-items:center}
+.nav-links>a{padding:10px 10px}
+.nav-dropbtn{padding:10px 10px}
+.nav-dropbtn.current{color:#fff;background:rgba(255,255,255,.16)}
+.nav-drop-menu{top:calc(100% + 4px);min-width:240px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 36px rgba(10,25,47,.28);padding:6px}
+.nav-drop-menu a{color:var(--ink);font-weight:600;padding:9px 12px;border-radius:8px}
+.nav-drop-menu a:hover{color:var(--ink);background:#EEF3E6}
+.nav-drop-menu a[aria-current="page"]{color:var(--ink);background:#E3EDD6}
+@media(max-width:860px){
+  .site-nav .wrap{flex-direction:column;align-items:stretch;gap:0}
+  .nav-toggle{display:block;width:100%;text-align:left;background:#16294A;color:#fff;border:0;padding:12px 0;font-weight:800;font-size:.95rem;cursor:pointer}
+  .nav-links{display:none;flex-direction:column;align-items:stretch;padding:0 0 10px}
+  .site-nav.open .nav-links{display:flex}
+  .nav-links>a{padding:10px 4px}
+  .nav-dropbtn{display:flex;width:100%;justify-content:space-between;text-align:left;padding:10px 4px}
+  .nav-drop-menu{position:static;display:none;min-width:0;background:rgba(255,255,255,.06);border:0;box-shadow:none;border-radius:10px;padding:4px;margin:0 0 6px}
+  .nav-dropdown:hover .nav-drop-menu,.nav-dropdown:focus-within .nav-drop-menu{display:none}
+  .nav-dropdown.open .nav-drop-menu{display:block}
+  .nav-drop-menu a{color:#DDE8D2;padding:9px 12px}
+  .nav-drop-menu a:hover{color:#fff;background:rgba(255,255,255,.12)}
+  .nav-drop-menu a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.16)}
+}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebPage", "name": "Cooking for One vs Cooking for a Crowd — What to Eat Wheel", "url": "https://whattoeatwheel.online/guide-cooking-for-one-vs-crowd.html", "description": "Cooking for one? Pick quick and cheap. Cooking for a crowd? Pick the slow, big dishes. How to use the wheel for both — free, no sign-up.", "dateModified":"2026-12-19", "author": {"@type": "Organization", "name": "What to Eat Wheel", "url": "https://whattoeatwheel.online/"}}
+{"@context": "https://schema.org", "@type": "WebPage", "name": "Cooking for One vs Cooking for a Crowd — What to Eat Wheel", "url": "https://whattoeatwheel.online/guide-cooking-for-one-vs-crowd.html", "description": "Cooking for one? Pick quick and cheap. Cooking for a crowd? Pick the slow, big dishes. How to use the wheel for both — free, no sign-up.", "dateModified":"2026-12-21", "author": {"@type": "Person", "name": "Abdul Rehman", "url": "https://whattoeatwheel.online/author.html"}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many dishes are quick and cheap at the same time?", "acceptedAnswer": {"@type": "Answer", "text": "21 dishes take 15 minutes or less and cost $ Cheap: 11 breakfasts, 7 snacks and 3 lunches. No dinner is both — the fastest dinner takes 20 minutes."}}, {"@type": "Question", "name": "What is the best dinner for one person?", "acceptedAnswer": {"@type": "Answer", "text": "Penne Arrabbiata or Veg Hakka Noodles — 20 to 25 minutes, $ Cheap, and no leftovers to store. A Margherita Pizza or Chicken Fajitas for one also works."}}, {"@type": "Question", "name": "What is the best dinner for a crowd?", "acceptedAnswer": {"@type": "Answer", "text": "Spaghetti Bolognese, Jambalaya and Meatloaf & Mashed Potatoes are the big-pot picks. Build-your-own dishes like Chicken Fajitas and Veg Burrito Bowl let everyone take what they like. Meatloaf is the value pick: 60 minutes but $ Cheap."}}, {"@type": "Question", "name": "How long is the longest dinner on the wheel?", "acceptedAnswer": {"@type": "Answer", "text": "BBQ Ribs & Coleslaw and Sunday Roast at 90 minutes. Next are Lasagna, Chicken Roast Dinner, Meatloaf & Mashed Potatoes and Shepherd's Pie at 60 minutes each."}}, {"@type": "Question", "name": "Does the wheel know serving sizes?", "acceptedAnswer": {"@type": "Answer", "text": "No. The wheel stores no serving sizes, so this guide uses time and budget as the stand-in: quick and cheap for one person, slow and hearty for a crowd."}}, {"@type": "Question", "name": "How do I use the wheel for a solo night?", "acceptedAnswer": {"@type": "Answer", "text": "Set the time to 15 minutes or less and the budget to $ Cheap, then spin. For a crowd night, set the meal to Dinner with no time limit and spin — the slow dinners are the crowd list."}},{"@type": "Question", "name": "What is the cheapest meal for one person?", "acceptedAnswer": {"@type": "Answer", "text": "The four 5-minute dishes are the cheapest solo meals: Fruit & Yogurt Parfait, Muesli & Milk, Peanut Butter Toast and Bagel & Cream Cheese are all $ Cheap and ready in 5 minutes."}},{"@type": "Question", "name": "What is the best crowd dinner that is also cheap?", "acceptedAnswer": {"@type": "Answer", "text": "Three slow dinners are $ Cheap: Baked Potato & Beans at 35 minutes, Chili con Carne at 50 minutes and Meatloaf & Mashed Potatoes at 60 minutes. All three suit a crowd because they take time and feed a table."}},{"@type": "Question", "name": "What is the longest dinner for a crowd?", "acceptedAnswer": {"@type": "Answer", "text": "BBQ Ribs & Coleslaw at 90 minutes — tied with Sunday Roast as the longest dinner on the wheel and a weekend crowd dish, not a weeknight one."}},{"@type": "Question", "name": "Can I use the wheel to plan a whole week of solo meals?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The wheel holds 21 quick and cheap solo dishes, plus 132 dishes in total, so one different solo meal a day lasts more than two weeks. Spin once a day and cook what it lands on."}}]}</script>
@@ -180,17 +219,32 @@ footer p{margin:0 0 10px;font-size:.92rem}
       <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNavLinks">☰ Menu</button>
       <div class="nav-links" id="mainNavLinks">
         <a href="/">Home</a>
-        <a href="dinner-ideas.html">Dinner Ideas</a>
-        <a href="lunch-ideas.html">Lunch Ideas</a>
-        <a href="breakfast-ideas.html">Breakfast Ideas</a>
-        <a href="snack-ideas.html">Snack Ideas</a>
-        <a href="guides.html">Guides</a>
-        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
-        <a href="what-should-i-eat.html">What Should I Eat</a>
-        <a href="how-it-works.html">How It Works</a>
+        <div class="nav-dropdown" id="mealIdeasDrop">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mealIdeasDropMenu">Meal Ideas <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="mealIdeasDropMenu" role="menu">
+            <a href="dinner-ideas.html" role="menuitem">Dinner Ideas</a>
+            <a href="lunch-ideas.html" role="menuitem">Lunch Ideas</a>
+            <a href="breakfast-ideas.html" role="menuitem">Breakfast Ideas</a>
+            <a href="snack-ideas.html" role="menuitem">Snack Ideas</a>
+          </div>
+        </div>
+        <div class="nav-dropdown" id="guidesDrop">
+          <button class="nav-dropbtn current" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="guidesDropMenu">Guides <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="guidesDropMenu" role="menu">
+            <a href="guides.html" role="menuitem">All Meal Guides</a>
+            <a href="guide-15-minute-meals.html" role="menuitem">15-Minute Meals</a>
+            <a href="guide-30-minutes-or-less.html" role="menuitem">30 Minutes or Less</a>
+            <a href="guide-cant-decide.html" role="menuitem">Can't Decide?</a>
+            <a href="guide-cooking-for-one-vs-crowd.html" aria-current="page" role="menuitem">Cooking for One vs a Crowd</a>
+            <a href="guide-eating-on-10-dollars.html" role="menuitem">Eating on $10</a>
+            <a href="guide-healthy-eating.html" role="menuitem">Healthy Eating</a>
+            <a href="guide-vegetarian-meals.html" role="menuitem">Vegetarian Meals</a>
+            <a href="guide-what-to-order-in.html" role="menuitem">What to Order In</a>
+          </div>
+        </div>
         <div class="nav-dropdown" id="popularWheelsDrop">
-          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
-          <div class="nav-drop-menu" id="popularWheelsMenu" role="menu">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsDropMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="popularWheelsDropMenu" role="menu">
             <a href="/?preset=any#tool" role="menuitem">Surprise Me</a>
             <a href="/?preset=dinner#tool" role="menuitem">Dinner Dilemma</a>
             <a href="/?preset=breakfast15#tool" role="menuitem">Breakfast in 15 Min</a>
@@ -200,18 +254,27 @@ footer p{margin:0 0 10px;font-size:.92rem}
             <a href="/?preset=budget#tool" role="menuitem">Budget Bites</a>
           </div>
         </div>
+        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
+        <a href="what-should-i-eat.html">What Should I Eat</a>
+        <a href="how-it-works.html">How It Works</a>
       </div>
     </div>
   </nav>
 </header>
 <script>
 (function(){var b=document.getElementById('navToggle');var n=b&&b.closest('.site-nav');if(!b||!n)return;b.addEventListener('click',function(){var open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');});})();
-(function(){var d=document.getElementById('popularWheelsDrop');if(!d)return;var btn=d.querySelector('.nav-dropbtn');if(!btn)return;function close(){d.classList.remove('open');btn.setAttribute('aria-expanded','false');}btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});document.addEventListener('click',function(e){if(!d.contains(e.target))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+(function(){var drops=[].slice.call(document.querySelectorAll('.nav-dropdown'));function closeAll(except){drops.forEach(function(d){if(d!==except){d.classList.remove('open');var btn=d.querySelector('.nav-dropbtn');if(btn)btn.setAttribute('aria-expanded','false');}});}drops.forEach(function(d){var btn=d.querySelector('.nav-dropbtn');if(!btn)return;btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(d);});});document.addEventListener('click',function(e){if(!e.target.closest('.nav-dropdown'))closeAll(null);});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});})();
 </script>
 <main class="article-wrap article">
   <p><a href="guides.html">&larr; Back to Meal Guides</a></p>
   <h1>Cooking for One vs Cooking for a Crowd</h1>
+  <p class="by">By <a href="author.html">Abdul Rehman</a> &middot; Updated 21 December 2026</p>
   <p class="direct-answer"><strong>Short answer:</strong> Cooking for one and cooking for a crowd need different dishes, so this guide splits the wheel by time and budget. For one person, 21 dishes are both cheap and ready in 15 minutes or less. For a crowd, 25 slower dinners give a fuller table more to share.</p>
+  <div class="guide-photos">
+    <figure><img src="images/peanut-butter-toast.jpg" alt="Peanut butter toast, a quick cheap meal when cooking for one" width="360" height="240" loading="lazy" decoding="async"><figcaption>Cooking for one: Peanut Butter Toast, 5 minutes.</figcaption></figure>
+    <figure><img src="images/chili-con-carne.jpg" alt="Chili con carne, a slow cheap dinner that feeds a crowd" width="360" height="188" loading="lazy" decoding="async"><figcaption>Cooking for a crowd: Chili con Carne, one big pot.</figcaption></figure>
+    <figure><img src="images/sunday-roast.jpg" alt="Sunday roast, a slow dinner for a full table" width="360" height="240" loading="lazy" decoding="async"><figcaption>Sunday Roast — 90 minutes, made for a full table.</figcaption></figure>
+  </div>
   <section>
     <p>Cooking for yourself and cooking for a full table are almost opposite jobs, and the wheel does not know which one you are doing tonight. It stores no serving sizes, so no dish on the wheel says &quot;serves 4&quot;. This guide uses the two things the wheel does store, time and budget, as the guide. Cooking for one means quick and cheap: 21 dishes take 15 minutes or less and cost $ Cheap. Cooking for a crowd means slow and big: 25 dinners take longer than 30 minutes, and the longest takes 90. Pick the side you are on tonight, and the list follows.</p>
   </section>
@@ -311,9 +374,12 @@ footer p{margin:0 0 10px;font-size:.92rem}
     <p>Most nights, the answer is one person, and most nights the answer is the 21-dish table above. Some nights the table is full, and those nights the answer is the 25 slow dinners. The wheel can serve both, but it cannot know which night it is, so tell it. Set the time to 15 minutes or less and the budget to $ Cheap for a solo night, and set the meal to Dinner with no time limit for a crowd night. One spin each way, and the decision is made before hunger turns it into an argument.</p>
     <p>And remember the limit of this guide: the wheel stores no serving sizes, so time and budget are a stand-in, not a guarantee. A 60-minute dish is usually a big dish, and a 15-minute dish is usually a small one, but usually is not always. If a dish feeds more people than you expected, cool the leftovers, box them up, and call it tomorrow&rsquo;s lunch. That is the oldest trick in the book and still the best one.</p>
   </section>
+  <section class="example-box">
+    <h2 id="real-example">One plate tonight, six plates on Sunday</h2><p>Alone on a Wednesday, a 5-minute toast eaten properly beats a big recipe scaled down into sadness. On Sunday with family around the table, the logic flips: a chili or a roast takes longer, but one pot feeds everyone and the cooking becomes part of the gathering. Same wheel, opposite ends of the time filter.</p><p><strong>Tip for this guide:</strong> for one person, cook the small meal on a real plate and sit down. For a crowd, pick the dish a day early so shopping never becomes the bottleneck.</p>
+  </section>
   <section class="sources">
     <h2 id="sources">Sources</h2>
-    <p>Nothing on this page was copied from a recipe site. The times, budget levels, ingredients and counts come from the wheel&rsquo;s own dish list, the same 132 dishes the wheel spins through. The wheel stores no serving sizes, so time and budget are used here as the guide to cooking for one person or a crowd, and that limit is stated in the text rather than hidden. For portion and balanced-plate guidance when cooking for one or a crowd, see the USDA&rsquo;s <a href="https://www.myplate.gov/" target="_blank" rel="noopener">MyPlate guide</a>. For how long leftovers keep in the fridge or freezer, see FoodSafety.gov&rsquo;s <a href="https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts" target="_blank" rel="noopener">Cold Food Storage Chart</a>. Treat it as general nutrition guidance, not medical advice.</p>
+    <p>Because the wheel stores no serving sizes, this guide sorts by the two facts it does store — time and budget — and says so openly. For portion and balanced-plate guidance when cooking for one or a crowd, see the USDA&rsquo;s <a href="https://www.myplate.gov/" target="_blank" rel="noopener">MyPlate guide</a>. For how long leftovers keep in the fridge or freezer, see FoodSafety.gov&rsquo;s <a href="https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts" target="_blank" rel="noopener">Cold Food Storage Chart</a>. Treat it as general nutrition guidance, not medical advice.</p>
   </section>
   <section class="cta-box">
     <h2>Still can't pick one?</h2>
@@ -357,7 +423,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
         <h3>What to Eat Wheel</h3>
         <p>Help you decide what to eat today. Free, no sign-up — spin, decide, eat.</p>
         <p>© 2026 What to Eat Wheel</p>
-        <p>Last updated: December 19, 2026</p>
+        <p>Last updated: December 21, 2026</p>
       </div>
       <div>
         <h3>Tools</h3>

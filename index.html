@@ -39,9 +39,9 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I eat today?", "acceptedAnswer": {"@type": "Answer", "text": "Spin the wheel. It picks from 132 dishes matched to your meal, diet, time and budget, so you get one decision you can act on right now."}}, {"@type": "Question", "name": "What to eat for dinner when I cannot decide?", "acceptedAnswer": {"@type": "Answer", "text": "Tap the Dinner Dilemma preset and spin. It loads dinner dishes only. If you still cannot decide, spin once more and cook what the second spin says."}}, {"@type": "Question", "name": "Is there a vegetarian-only option?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Set the diet filter to Vegetarian and every dish on the wheel is vegetarian. There are 49 vegetarian dishes to spin from."}}, {"@type": "Question", "name": "What are some Korean dinner ideas?", "acceptedAnswer": {"@type": "Answer", "text": "The wheel holds 5 Korean dinners: Bulgogi, Korean BBQ, Japchae, Korean Fried Chicken and Sundubu Jjigae. Choose Korean in the country section and spin."}}, {"@type": "Question", "name": "How many dishes are on the wheel?", "acceptedAnswer": {"@type": "Answer", "text": "132 dishes in total: 24 breakfasts, 35 lunches, 51 dinners and 22 snacks."}}, {"@type": "Question", "name": "Does the wheel remember my picks?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nothing is saved. Your filters and added foods live only in this browser tab and reset when you reload the page."}},{"@type": "Question", "name": "What are some cheap dinner ideas?", "acceptedAnswer": {"@type": "Answer", "text": "Set the budget filter to $ Cheap and the Dinner preset, then spin. Cheap dinners on the wheel include Penne Arrabbiata, Baked Potato & Beans, Vegetable Soup and Chicken Tacos."}},{"@type": "Question", "name": "What are some Korean lunch ideas?", "acceptedAnswer": {"@type": "Answer", "text": "The wheel holds 2 Korean lunches: Kimchi Fried Rice and Bibimbap. Choose Korean in the country section, set the meal to Lunch, and spin."}}]}</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 132 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified":"2026-12-20","mainEntityOfPage":{"@type":"WebPage","@id":"https://whattoeatwheel.online/"},"author":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/"},"publisher":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/","logo":{"@type":"ImageObject","url":"https://whattoeatwheel.online/images/og-margherita-pizza.jpg"}}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free wheel spinner that picks what to eat from 132 dishes for breakfast, lunch, dinner and snacks, filtered by diet, time and budget.","dateModified":"2026-12-21","mainEntityOfPage":{"@type":"WebPage","@id":"https://whattoeatwheel.online/"},"author":{"@type":"Person","name":"Abdul Rehman","url":"https://whattoeatwheel.online/author.html"},"publisher":{"@type":"Organization","name":"What to Eat Wheel","url":"https://whattoeatwheel.online/","logo":{"@type":"ImageObject","url":"https://whattoeatwheel.online/images/og-margherita-pizza.jpg"}}}
 </script>
-<link rel="stylesheet" href="assets/home.css?v=20261219g">
+<link rel="stylesheet" href="assets/home.css?v=20261221a">
 </head>
 <body>
 <header class="site-header">
@@ -59,17 +59,32 @@
       <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNavLinks">☰ Menu</button>
       <div class="nav-links" id="mainNavLinks">
         <a href="/" aria-current="page">Home</a>
-        <a href="dinner-ideas.html">Dinner Ideas</a>
-        <a href="lunch-ideas.html">Lunch Ideas</a>
-        <a href="breakfast-ideas.html">Breakfast Ideas</a>
-        <a href="snack-ideas.html">Snack Ideas</a>
-        <a href="guides.html">Guides</a>
-        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
-        <a href="what-should-i-eat.html">What Should I Eat</a>
-        <a href="how-it-works.html">How It Works</a>
+        <div class="nav-dropdown" id="mealIdeasDrop">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mealIdeasDropMenu">Meal Ideas <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="mealIdeasDropMenu" role="menu">
+            <a href="dinner-ideas.html" role="menuitem">Dinner Ideas</a>
+            <a href="lunch-ideas.html" role="menuitem">Lunch Ideas</a>
+            <a href="breakfast-ideas.html" role="menuitem">Breakfast Ideas</a>
+            <a href="snack-ideas.html" role="menuitem">Snack Ideas</a>
+          </div>
+        </div>
+        <div class="nav-dropdown" id="guidesDrop">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="guidesDropMenu">Guides <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="guidesDropMenu" role="menu">
+            <a href="guides.html" role="menuitem">All Meal Guides</a>
+            <a href="guide-15-minute-meals.html" role="menuitem">15-Minute Meals</a>
+            <a href="guide-30-minutes-or-less.html" role="menuitem">30 Minutes or Less</a>
+            <a href="guide-cant-decide.html" role="menuitem">Can't Decide?</a>
+            <a href="guide-cooking-for-one-vs-crowd.html" role="menuitem">Cooking for One vs a Crowd</a>
+            <a href="guide-eating-on-10-dollars.html" role="menuitem">Eating on $10</a>
+            <a href="guide-healthy-eating.html" role="menuitem">Healthy Eating</a>
+            <a href="guide-vegetarian-meals.html" role="menuitem">Vegetarian Meals</a>
+            <a href="guide-what-to-order-in.html" role="menuitem">What to Order In</a>
+          </div>
+        </div>
         <div class="nav-dropdown" id="popularWheelsDrop">
-          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
-          <div class="nav-drop-menu" id="popularWheelsMenu" role="menu">
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsDropMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="nav-drop-menu" id="popularWheelsDropMenu" role="menu">
             <a href="#tool" data-preset-link="any" role="menuitem">Surprise Me</a>
             <a href="#tool" data-preset-link="dinner" role="menuitem">Dinner Dilemma</a>
             <a href="#tool" data-preset-link="breakfast15" role="menuitem">Breakfast in 15 Min</a>
@@ -79,19 +94,23 @@
             <a href="#tool" data-preset-link="budget" role="menuitem">Budget Bites</a>
           </div>
         </div>
+        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
+        <a href="what-should-i-eat.html">What Should I Eat</a>
+        <a href="how-it-works.html">How It Works</a>
       </div>
     </div>
   </nav>
 </header>
 <script>
 (function(){var b=document.getElementById('navToggle');var n=b&&b.closest('.site-nav');if(!b||!n)return;b.addEventListener('click',function(){var open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');});})();
-(function(){var d=document.getElementById('popularWheelsDrop');if(!d)return;var btn=d.querySelector('.nav-dropbtn');if(!btn)return;function close(){d.classList.remove('open');btn.setAttribute('aria-expanded','false');}btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});document.addEventListener('click',function(e){if(!d.contains(e.target))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+(function(){var drops=[].slice.call(document.querySelectorAll('.nav-dropdown'));function closeAll(except){drops.forEach(function(d){if(d!==except){d.classList.remove('open');var btn=d.querySelector('.nav-dropbtn');if(btn)btn.setAttribute('aria-expanded','false');}});}drops.forEach(function(d){var btn=d.querySelector('.nav-dropbtn');if(!btn)return;btn.addEventListener('click',function(e){e.stopPropagation();var open=d.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(d);});});document.addEventListener('click',function(e){if(!e.target.closest('.nav-dropdown'))closeAll(null);});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});})();
 </script>
 
 <section class="tool-band" id="tool">
   <div class="wrap">
     <h1 class="page-title">What to Eat Wheel – Spin the Wheel to Decide What to Eat Today</h1>
     <p class="page-intro">Can't decide what to eat? This free food wheel picks one dish for you from 132 real meals. Set your meal, diet, time and budget, then spin.</p>
+    <p class="by" style="text-align:center">By <a href="author.html">Abdul Rehman</a> &middot; Updated 21 December 2026</p>
     <div class="tool-grid">
       <div class="wheel-col">
         <div class="wheel-wrap" id="wheelWrap">
@@ -596,7 +615,7 @@
     <details><summary>Does the wheel remember my picks?</summary><p>No. Nothing is saved. Your filters and added foods live only in this browser tab and reset when you reload the page.</p></details>
     <details><summary>What are some cheap dinner ideas?</summary><p>Set the budget filter to $ Cheap and the Dinner preset, then spin. Cheap dinners on the wheel include Penne Arrabbiata, Baked Potato & Beans, Vegetable Soup and Chicken Tacos.</p></details>
     <details><summary>What are some Korean lunch ideas?</summary><p>The wheel holds 2 Korean lunches: Kimchi Fried Rice and Bibimbap. Choose Korean in the country section, set the meal to Lunch, and spin.</p></details>
-    <p>Last updated: December 20, 2026</p>
+    <p>Last updated: December 21, 2026</p>
   </section>
 </main>
 
