@@ -80,7 +80,7 @@ button{cursor:pointer}
 .nav-dropdown{position:relative}
 .nav-dropbtn{color:#DDE8D2;background:none;border:0;font:inherit;font-weight:700;font-size:.88rem;padding:11px 8px;white-space:nowrap;border-radius:8px;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
 .nav-dropbtn:hover,.nav-dropdown.open .nav-dropbtn{color:#fff;background:rgba(255,255,255,.12)}
-.nav-dropbtn .arrow{font-size:.75rem}
+.nav-dropbtn .arrow{display:inline-flex;align-items:center}.nav-dropbtn .arrow svg{width:15px;height:15px;display:block;transition:transform .18s ease}.nav-dropdown:hover .arrow svg,.nav-dropdown:focus-within .arrow svg,.nav-dropdown.open .arrow svg{transform:rotate(180deg)}
 .nav-drop-menu{display:none;position:absolute;top:100%;left:0;min-width:220px;background:#16294A;border:1px solid rgba(255,255,255,.18);border-radius:0 0 10px 10px;box-shadow:0 14px 30px rgba(0,0,0,.35);padding:6px 0;z-index:60}
 .nav-dropdown:hover .nav-drop-menu,.nav-dropdown:focus-within .nav-drop-menu,.nav-dropdown.open .nav-drop-menu{display:block}
 .nav-drop-menu a{display:block;padding:10px 16px}
@@ -198,7 +198,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
       <div class="nav-links" id="mainNavLinks">
         <a href="/">Home</a>
         <div class="nav-dropdown" id="mealIdeasDrop">
-          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mealIdeasDropMenu">Meal Ideas <span class="arrow" aria-hidden="true">▾</span></button>
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mealIdeasDropMenu">Meal Ideas <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></span></button>
           <div class="nav-drop-menu" id="mealIdeasDropMenu" role="menu">
             <a href="dinner-ideas.html" role="menuitem">Dinner Ideas</a>
             <a href="lunch-ideas.html" role="menuitem">Lunch Ideas</a>
@@ -207,7 +207,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
           </div>
         </div>
         <div class="nav-dropdown" id="guidesDrop">
-          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="guidesDropMenu">Guides <span class="arrow" aria-hidden="true">▾</span></button>
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="guidesDropMenu">Guides <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></span></button>
           <div class="nav-drop-menu" id="guidesDropMenu" role="menu">
             <a href="guides.html" role="menuitem">All Meal Guides</a>
             <a href="guide-15-minute-meals.html" role="menuitem">15-Minute Meals</a>
@@ -221,7 +221,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
           </div>
         </div>
         <div class="nav-dropdown" id="popularWheelsDrop">
-          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsDropMenu">Popular Wheels <span class="arrow" aria-hidden="true">▾</span></button>
+          <button class="nav-dropbtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="popularWheelsDropMenu">Popular Wheels <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></span></button>
           <div class="nav-drop-menu" id="popularWheelsDropMenu" role="menu">
             <a href="/?preset=any#tool" role="menuitem">Surprise Me</a>
             <a href="/?preset=dinner#tool" role="menuitem">Dinner Dilemma</a>
