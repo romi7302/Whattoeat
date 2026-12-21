@@ -44,7 +44,7 @@
 - [About the Author](https://whattoeatwheel.online/author.html): Abdul Rehman built and maintains the site; not a dietitian.
 - [Editorial Policy](https://whattoeatwheel.online/editorial-policy.html): How content is chosen, sourced and checked; independent, no paid placement.
 - [Contact](https://whattoeatwheel.online/contact.html): Corrections, bug reports and suggestions.
-- [Submit a Suggestion](https://whattoeatwheel.online/suggest.html): Suggest a new dish or feature.
+- [Suggest a Dish](https://whattoeatwheel.online/suggest-a-dish.html): Suggest a new dish or feature.
 
 ## Optional
 
