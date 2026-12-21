@@ -1,7 +1,7 @@
 
 // [name, meal, veg(1/0), minutes, budget 1-3, cuisine, ingredients]
 var RAW=[
-["Pancakes with Berries","Breakfast",1,20,1,"American","Flour, milk, banana, baking powder, berries, maple syrup"],
+["Margherita Pizza","Dinner",1,30,2,"Italian","Pizza base, tomato sauce, mozzarella, basil"],
 ["Scrambled Eggs & Toast","Breakfast",0,10,1,"American","Eggs, butter, bread, milk, black pepper"],
 ["Avocado Toast","Breakfast",1,10,2,"Comfort Food","Sourdough, avocado, lemon, chili flakes"],
 ["French Toast","Breakfast",1,15,1,"Comfort Food","Bread, milk, cinnamon, sugar, vanilla"],
@@ -23,7 +23,7 @@ var RAW=[
 ["Quinoa Buddha Bowl","Lunch",1,25,2,"Healthy","Quinoa, chickpeas, avocado, vegetables, tahini"],
 ["Beef Burger","Lunch",0,25,2,"American","Beef patty, bun, cheese, onion, burger sauce"],
 ["Tuna Salad Sandwich","Lunch",0,10,2,"American","Tuna, bread, mayo, celery, lettuce"],
-["Margherita Pizza","Dinner",1,30,2,"Italian","Pizza base, tomato sauce, mozzarella, basil"],
+["Pancakes with Berries","Breakfast",1,20,1,"American","Flour, milk, banana, baking powder, berries, maple syrup"],
 ["Pepperoni Pizza","Dinner",0,30,2,"American","Pizza base, pepperoni, mozzarella, tomato sauce"],
 ["Spaghetti Bolognese","Dinner",0,40,2,"Italian","Spaghetti, ground beef, tomato, onion, garlic"],
 ["Veg Hakka Noodles","Dinner",1,20,1,"Comfort Food","Noodles, vegetables, soy sauce, vinegar, garlic"],
