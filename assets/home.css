@@ -275,9 +275,9 @@ button{cursor:pointer}
 .dish span{color:var(--muted);font-size:.83rem;font-weight:700}
 .dish:hover{border-color:var(--green)}
 a.dish{display:block;text-decoration:none}
-.dish-has-recipe{border-color:var(--leaf)}
-.dish-has-recipe:hover{background:var(--leaf-bg);border-color:var(--leaf)}
-.dish .recipe-badge{display:inline-block;vertical-align:2px;margin-left:6px;background:var(--leaf);color:#fff;font-size:.68rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:999px}
+.dish-has-recipe{border-color:var(--green)}
+.dish-has-recipe:hover{background:var(--card2);border-color:var(--green)}
+.dish .recipe-badge{display:inline-block;vertical-align:2px;margin-left:6px;background:var(--yellow);color:var(--green-d);font-size:.68rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:999px}
 .dish-count{color:var(--muted);font-weight:700;font-size:.9rem;margin-top:12px}
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 16px;margin-bottom:10px}
 summary{font-weight:800;cursor:pointer;padding:10px 0}
