@@ -118,7 +118,7 @@ footer h3{color:#fff;margin:0 0 10px;font-size:.95rem}
 footer a{color:#DDE8D2;text-decoration:none;display:block;padding:3px 0;font-size:.92rem}
 footer a:hover{color:#fff;text-decoration:underline}
 footer p{margin:0 0 10px;font-size:.92rem}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:26px;padding-top:16px;font-size:.85rem;color:#AEBED6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:26px;padding-top:16px;font-size:.85rem;color:#AEBED6}.footer-drop{min-width:0}.footer-drop summary{list-style:none;cursor:pointer;color:#fff;font-weight:800;font-size:.95rem;display:flex;align-items:center;gap:7px;padding:7px 0;user-select:none}.footer-drop summary::-webkit-details-marker{display:none}.footer-drop summary:hover{text-decoration:underline}.footer-drop summary:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:4px}.footer-drop summary .arrow{display:inline-flex;flex:none}.footer-drop summary .arrow svg{width:16px;height:16px;display:block;transition:transform .2s ease}.footer-drop[open] summary .arrow svg{transform:rotate(180deg)}.footer-links{padding:2px 0 8px}@media(max-width:640px){.footer-grid{grid-template-columns:1fr;gap:4px}.footer-drop{border-top:1px solid rgba(255,255,255,.14)}.footer-drop summary{padding:12px 0}.footer-links{padding:0 0 12px 2px}}
 @media(max-width:960px){.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.dish-list{grid-template-columns:1fr}  .header-inner{padding:10px 0;gap:8px}
   .brand span{display:none}
@@ -198,7 +198,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
   .nav-drop-menu a:hover{color:#fff;background:rgba(255,255,255,.12)}
   .nav-drop-menu a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.16)}
 }
-</style>
+.footer-col{min-width:0}.footer-more{margin-top:2px}.footer-more summary{list-style:none;cursor:pointer;color:#F5C518;font-weight:700;font-size:.9rem;display:flex;align-items:center;gap:6px;padding:4px 0;user-select:none}.footer-more summary::-webkit-details-marker{display:none}.footer-more summary:hover{text-decoration:underline}.footer-more summary:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:4px}.footer-more summary .arrow{display:inline-flex;flex:none}.footer-more summary .arrow svg{width:15px;height:15px;display:block;transition:transform .2s ease}.footer-more[open] summary .arrow svg{transform:rotate(180deg)}@media(max-width:640px){.footer-col{border-top:1px solid rgba(255,255,255,.14);padding:10px 0}}</style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebPage", "name": "Cooking for One vs Cooking for a Crowd — What to Eat Wheel", "url": "https://whattoeatwheel.online/guide-cooking-for-one-vs-crowd.html", "description": "Cooking for one? Pick quick and cheap. Cooking for a crowd? Pick the slow, big dishes. How to use the wheel for both — free, no sign-up.", "dateModified":"2026-12-21", "author": {"@type": "Person", "name": "Abdul Rehman", "url": "https://whattoeatwheel.online/author.html"}}
 </script>
@@ -416,57 +416,80 @@ footer p{margin:0 0 10px;font-size:.92rem}
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <h3>What to Eat Wheel</h3>
-        <p>Help you decide what to eat today. Free, no sign-up — spin, decide, eat.</p>
-        <p>© 2026 What to Eat Wheel</p>
-        <p>Last updated: December 21, 2026</p>
+<footer class="wtw-f">
+  <div class="wtw-wrap">
+    <div class="wtw-grid">
+      <div class="wtw-brand">
+        <p class="wtw-name">What to Eat Wheel</p>
+        <p>Help you decide what to eat today. Free, no sign-up. Spin, decide, eat.</p>
+        <p class="wtw-meta">Your custom foods stay in this browser session only.</p>
       </div>
-      <div>
-        <h3>Tools</h3>
-        <a href="/?preset=breakfast15#tool">Breakfast Wheel</a>
-        <a href="/?preset=lunch#tool">Lunch Wheel</a>
-        <a href="/?preset=dinner#tool">Dinner Wheel</a>
-        <a href="/?preset=american#tool">American Classics Wheel</a>
-      </div>
-      <div>
-        <h3>Popular</h3>
-        <a href="/?preset=healthy#tool">Healthy Lunch</a>
-        <a href="/?preset=fastfood#tool">Fast-Food Night</a>
-        <a href="/?preset=budget#tool">Budget Bites</a>
-        <a href="/#ideas">All Food Ideas</a>
-      </div>
-      <div>
-        <h3>Meal Ideas</h3>
-        <a href="guides.html">Meal Guides</a>
-        <a href="dinner-ideas.html">What to Eat for Dinner</a>
-        <a href="what-to-cook-tonight.html">What to Cook Tonight</a>
-        <a href="lunch-ideas.html">What to Eat for Lunch</a>
-        <a href="what-should-i-eat.html">What Should I Eat?</a>
-        <a href="breakfast-ideas.html">What to Eat for Breakfast</a>
-        <a href="snack-ideas.html">What to Eat for a Snack</a>
-      </div>
-      <div>
-        <h3>About</h3>
-        <a href="about.html">About Us</a>
-        <a href="how-it-works.html">How It Works</a>
-        <a href="author.html">Author</a>
-        <a href="editorial-policy.html">Editorial Policy</a>
-        <a href="contact.html">Contact</a>
-        <a href="suggest-a-dish.html">Submit a Suggestion</a>
-      </div>
-      <div>
-        <h3>Legal</h3>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
-        <a href="terms-and-conditions.html#disclaimer">Disclaimer</a>
-      </div>
+      <nav aria-label="Tools"><h2>Tools</h2><ul>
+        <li><a href="/?preset=breakfast15#tool">Breakfast Wheel</a></li>
+        <li><a href="/?preset=lunch#tool">Lunch Wheel</a></li>
+        <li><a href="/?preset=dinner#tool">Dinner Wheel</a></li>
+        <li><a href="/?preset=american#tool">American Classics Wheel</a></li>
+      </ul></nav>
+      <nav aria-label="Popular"><h2>Popular</h2><ul>
+        <li><a href="/?preset=healthy#tool">Healthy Lunch</a></li>
+        <li><a href="/?preset=fastfood#tool">Fast-Food Night</a></li>
+        <li><a href="/?preset=budget#tool">Budget Bites</a></li>
+        <li><a href="/#ideas">All Food Ideas</a></li>
+      </ul></nav>
+      <nav aria-label="Meal Ideas"><h2>Meal Ideas</h2><ul>
+        <li><a href="guides.html">Meal Guides</a></li>
+        <li><a href="dinner-ideas.html">What to Eat for Dinner</a></li>
+        <li><a href="what-to-cook-tonight.html">What to Cook Tonight</a></li>
+        <li><a href="lunch-ideas.html">What to Eat for Lunch</a></li>
+        <li><details class="wtw-more"><summary>More <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></span></summary><ul>
+          <li><a href="what-should-i-eat.html">What Should I Eat?</a></li>
+          <li><a href="breakfast-ideas.html">What to Eat for Breakfast</a></li>
+          <li><a href="snack-ideas.html">What to Eat for a Snack</a></li>
+        </ul></details></li>
+      </ul></nav>
+      <nav aria-label="About"><h2>About</h2><ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="author.html">Author</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><details class="wtw-more"><summary>More <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 7 7-7"/></svg></span></summary><ul>
+          <li><a href="editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="suggest-a-dish.html">Submit a Suggestion</a></li>
+        </ul></details></li>
+      </ul></nav>
+      <nav aria-label="Legal"><h2>Legal</h2><ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+        <li><a href="terms-and-conditions.html#disclaimer">Disclaimer</a></li>
+      </ul></nav>
     </div>
-    <div class="footer-bottom">What to Eat Wheel — spin, decide, eat. Your custom foods stay in this browser session only.</div>
+    <div class="wtw-bottom"><span>© 2026 What to Eat Wheel. All rights reserved.</span><span>Last updated: <time datetime="2026-12-21">December 21, 2026</time></span></div>
   </div>
 </footer>
+<style id="wtw-footer">
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap');
+.wtw-f{background:#162747;color:#b9c4da;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;line-height:1.55;margin-top:30px;padding:0}
+.wtw-f *{box-sizing:border-box;margin:0;padding:0;font-family:inherit}
+.wtw-f .wtw-wrap{max-width:1200px;margin:0 auto;padding:48px 24px 22px}
+.wtw-f .wtw-grid{display:grid;grid-template-columns:1.5fr 1.15fr 1fr 1.3fr 1.1fr 1fr;gap:20px}
+.wtw-f .wtw-name{color:#fff;font-size:16px;font-weight:700;margin-bottom:12px}
+.wtw-f .wtw-meta{margin-top:12px;font-size:12px;color:#93a1bd}
+.wtw-f h2{color:#fff;font-size:13.5px;font-weight:700;margin-bottom:16px;padding-bottom:8px;background:linear-gradient(#ffffff80,#ffffff80) left bottom/24px 2px no-repeat}
+.wtw-f ul{list-style:none}
+.wtw-f li{margin-bottom:9px}
+.wtw-f a{color:#d5ddec;text-decoration:none;display:inline-block;transition:transform .15s;font-size:13px}
+.wtw-f a:hover{color:#fff;transform:translateX(3px);text-decoration:none}
+.wtw-f a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.wtw-f .wtw-more summary{list-style:none;cursor:pointer;color:#fff;font-weight:700;font-size:13px;display:inline-flex;align-items:center;gap:5px;user-select:none}
+.wtw-f .wtw-more summary::-webkit-details-marker{display:none}
+.wtw-f .wtw-more summary .arrow{display:inline-flex}
+.wtw-f .wtw-more summary .arrow svg{width:14px;height:14px;display:block;transition:transform .2s ease}
+.wtw-f .wtw-more[open] summary .arrow svg{transform:rotate(180deg)}
+.wtw-f .wtw-more ul{margin-top:9px}
+.wtw-f .wtw-bottom{border-top:1px solid #ffffff26;margin-top:30px;padding-top:20px;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:699px){.wtw-f .wtw-grid{grid-template-columns:repeat(3,1fr)}.wtw-f .wtw-brand{grid-column:1/-1}}
+@media (max-width:460px){.wtw-f .wtw-grid{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){.wtw-f a{transition:none}}
+</style>
 </body>
 </html>

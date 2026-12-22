@@ -422,7 +422,7 @@ var DISH_PHOTOS={
 "Sticky Toffee Pudding":"images/sticky-toffee-pudding.jpg",
 "Sunday Roast":"images/sunday-roast.jpg"
 };
-var RECIPE_PAGES={"Margherita Pizza":"margherita-pizza-recipe.html"};
+var RECIPE_PAGES={"Margherita Pizza":"margherita-pizza-recipe.html","Scrambled Eggs & Toast":"scrambled-eggs-recipe.html","Avocado Toast":"avocado-toast-recipe.html"};
 function showResult(d){
   var box=$("resultBox"); box.classList.add("filled");
   var dietTag=d.veg===true?'<span class="tag veg"><span class="dot dot-veg"></span>Vegetarian</span>':(d.veg===false?'<span class="tag nonveg"><span class="dot dot-nonveg"></span>Non-vegetarian</span>':'<span class="tag">Your Own</span>');

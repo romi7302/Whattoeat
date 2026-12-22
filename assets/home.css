@@ -285,7 +285,7 @@ footer h3{color:#fff;margin:0 0 10px;font-size:.95rem}
 footer a{color:#DDE8D2;text-decoration:none;display:block;padding:3px 0;font-size:.92rem}
 footer a:hover{color:#fff;text-decoration:underline}
 footer p{margin:0 0 10px;font-size:.92rem}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:26px;padding-top:16px;font-size:.85rem;color:#AEBED6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:26px;padding-top:16px;font-size:.85rem;color:#AEBED6}.footer-drop{min-width:0}.footer-drop summary{list-style:none;cursor:pointer;color:#fff;font-weight:800;font-size:.95rem;display:flex;align-items:center;gap:7px;padding:7px 0;user-select:none}.footer-drop summary::-webkit-details-marker{display:none}.footer-drop summary:hover{text-decoration:underline}.footer-drop summary:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:4px}.footer-drop summary .arrow{display:inline-flex;flex:none}.footer-drop summary .arrow svg{width:16px;height:16px;display:block;transition:transform .2s ease}.footer-drop[open] summary .arrow svg{transform:rotate(180deg)}.footer-links{padding:2px 0 8px}@media(max-width:640px){.footer-grid{grid-template-columns:1fr;gap:4px}.footer-drop{border-top:1px solid rgba(255,255,255,.14)}.footer-drop summary{padding:12px 0}.footer-links{padding:0 0 12px 2px}}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:120;overflow:hidden}
 .confetti i{position:absolute;top:-12px;width:9px;height:14px;border-radius:2px;animation:fall 1.6s ease-in forwards}
 @keyframes fall{to{transform:translateY(105vh) rotate(560deg);opacity:.2}}
@@ -517,3 +517,24 @@ footer p{margin:0 0 10px;font-size:.92rem}
   .nav-drop-menu a:hover{color:#fff;background:rgba(255,255,255,.12)}
   .nav-drop-menu a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.16)}
 }
+.footer-col{min-width:0}.footer-more{margin-top:2px}.footer-more summary{list-style:none;cursor:pointer;color:#F5C518;font-weight:700;font-size:.9rem;display:flex;align-items:center;gap:6px;padding:4px 0;user-select:none}.footer-more summary::-webkit-details-marker{display:none}.footer-more summary:hover{text-decoration:underline}.footer-more summary:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:4px}.footer-more summary .arrow{display:inline-flex;flex:none}.footer-more summary .arrow svg{width:15px;height:15px;display:block;transition:transform .2s ease}.footer-more[open] summary .arrow svg{transform:rotate(180deg)}@media(max-width:640px){.footer-col{border-top:1px solid rgba(255,255,255,.14);padding:10px 0}}
+
+/* Footer redesign 2026-12-22: Claude preview look, white headings */
+footer{background:#0B1B33;color:#C7D2E4;margin-top:30px;padding:26px 0 0}
+footer .wrap{max-width:1180px}
+.footer-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr 1.15fr 1fr .9fr;gap:22px}
+footer h3{color:#fff;margin:0 0 9px;font-size:.88rem;font-weight:800;letter-spacing:.01em}
+footer a{color:#C7D2E4;text-decoration:none;display:block;padding:2.5px 0;font-size:.82rem;line-height:1.45}
+footer a:hover{color:#fff;text-decoration:underline}
+footer p{margin:0;font-size:.82rem;line-height:1.55;color:#AFC0D8;max-width:210px}
+.footer-more{margin-top:1px}
+.footer-more summary{list-style:none;cursor:pointer;color:#fff;font-weight:700;font-size:.82rem;display:flex;align-items:center;gap:5px;padding:2.5px 0;user-select:none}
+.footer-more summary::-webkit-details-marker{display:none}
+.footer-more summary:hover{text-decoration:underline}
+.footer-more summary:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:4px}
+.footer-more summary .arrow{display:inline-flex;flex:none}
+.footer-more summary .arrow svg{width:13px;height:13px;display:block;transition:transform .2s ease}
+.footer-more[open] summary .arrow svg{transform:rotate(180deg)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:22px;padding:13px 0 15px;font-size:.78rem;color:#93A7C4;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr 1fr;gap:20px 18px}}
+@media(max-width:560px){footer{padding-top:22px}.footer-grid{grid-template-columns:1fr 1fr;gap:18px 16px}.footer-bottom{flex-direction:column;gap:4px}}
