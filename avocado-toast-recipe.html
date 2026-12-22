@@ -181,11 +181,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .gal img{display:block;width:100%;object-fit:cover}
 .gal .g1 img{aspect-ratio:4/3}
 .gal .g2 img{aspect-ratio:4/3}
-.vid{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;cursor:pointer;border:0;padding:0;width:100%;max-width:760px;display:block;background:#000;box-shadow:var(--shadow)}
-.vid img.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
-.vid .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:56px;background:var(--tomato);border-radius:14px;display:flex;align-items:center;justify-content:center}
-.vid .play::after{content:"";border-left:21px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:5px}
-.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:34px;background:var(--green-d);color:#DDE8D2;margin:46px -20px 0;padding:36px 20px;border-radius:16px}
 .two h2{color:#fff;font-size:1.45rem;margin-bottom:10px}
 .two p{margin:0;font-size:.98rem}
@@ -282,7 +277,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .q-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .q-table th,.q-table td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.q-table th{background:var(--green);color:#fff}.q-table tr:last-child td{border-bottom:0}
 .q-gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}.q-gallery figure{margin:0}.q-gallery .q-photo{aspect-ratio:3/2;background:#EEF3E6;border-radius:14px;overflow:hidden}.q-gallery img{width:100%;height:100%;object-fit:contain;display:block}
-.q-video{max-width:820px}.q-video .vid{max-width:none}
 .q-faq{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;margin-top:18px}.q-faq details{margin:0}
 .q-related{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
 .q-related a{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 4px 16px rgba(46,74,31,.06)}
@@ -310,7 +304,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
 .q-related{align-items:stretch}
 .q-related a{display:block}
 .q-related span{flex:1}
-.q-video{max-width:640px;margin-left:auto;margin-right:auto}
 @media(max-width:820px){.q-step{grid-template-columns:200px 1fr}}
 @media(max-width:640px){.q-hero{max-width:100%}.q-step{grid-template-columns:150px 1fr;gap:12px;padding:12px}.q-step.no-photo{grid-template-columns:1fr}.q-step .q-photo{max-width:none}.q-gallery{grid-template-columns:1fr 1fr;gap:10px}}
 
@@ -445,9 +438,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
 <tr><td>Every bite tastes the same</td><td>No contrast in texture or seasoning</td><td>Add chili, seeds, herbs or sliced avocado</td></tr>
 </tbody></table></section>
 
-<section class="q-section q-video"><h2>Watch avocado toast being made</h2>
-<button class="vid" id="vid" type="button" aria-label="Play the Cookist avocado toast video"><img class="poster" src="images/avocado-toast-recipe-hero.jpg" alt="" width="720" height="480" loading="lazy"><span class="play"></span></button>
-<p>In this Cookist video, Chef Michele Ghedini makes a base avocado toast and then builds three variations on top, with chapters running to about 6 minutes 25 seconds. Use it for topping ideas and presentation; the recipe on this page is the plain vegetarian 10-minute version, so add egg, salmon or cheese only if you deliberately want a variation.</p></section>
 
 <section class="q-section"><h2>Avocado toast variations</h2><div class="q-grid">
 <div class="q-card"><h3>Tomato and basil</h3><p>Add halved cherry tomatoes, torn basil and an extra drop of olive oil. Salt the tomatoes lightly first so they do not taste watery against the avocado. This version stays vegetarian and vegan.</p></div>
@@ -474,11 +464,6 @@ footer p{margin:0 0 10px;font-size:.92rem}
 <section class="q-section"><h2>You may also like</h2><p>More breakfast and meal ideas from What to Eat Wheel, chosen to sit naturally beside this recipe.</p><div class="q-related"><a href="scrambled-eggs-recipe.html"><div class="q-photo"><img src="images/scrambled-eggs-recipe-hero.jpg" alt="Scrambled eggs recipe on toast" loading="lazy"></div><span><strong>Scrambled Eggs Recipe</strong><small>Creamy eggs · 10 minutes</small></span></a><a href="margherita-pizza-recipe.html"><div class="q-photo"><img src="images/margherita-pizza.jpg" alt="Margherita pizza recipe" loading="lazy"></div><span><strong>Margherita Pizza Recipe</strong><small>Homemade · 40 minutes</small></span></a><a href="guide-vegetarian-meals.html"><div class="q-photo"><img src="images/smoothie-bowl.jpg" alt="Vegetarian meals guide" loading="lazy"></div><span><strong>Vegetarian Meals Guide</strong><small>Meat-free ideas</small></span></a><a href="breakfast-ideas.html"><div class="q-photo"><img src="images/fruit-and-yogurt-parfait.jpg" alt="Breakfast ideas with fruit and yogurt" loading="lazy"></div><span><strong>Breakfast Ideas</strong><small>More morning choices</small></span></a></div></section>
 <section class="q-author" aria-labelledby="about-author"><img src="images/abdul-rehman.jpg" alt="Abdul Rehman, creator of What to Eat Wheel" width="360" height="480" loading="lazy"><div><h2 id="about-author">Abdul Rehman</h2><p class="q-role">Creator of What to Eat Wheel</p><p>I built What to Eat Wheel to answer one everyday question: what should I eat today? I write and check the site’s dish pages myself, with clear times, honest ingredients and no invented ratings or reviews.</p></div><a class="q-btn" href="author.html">About the author →</a></section>
 </main>
-<script>
-document.getElementById("vid").addEventListener("click",function(){
-this.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/tUsDX6NFR6c?autoplay=1" title="Cookist perfect avocado toast video" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
-});
-</script>
 
 <footer class="wtw-f">
   <div class="wtw-wrap">
