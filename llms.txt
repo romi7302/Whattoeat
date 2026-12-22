@@ -6,7 +6,7 @@
 
 - 132 dishes: 24 breakfasts, 35 lunches, 51 dinners and 22 snacks.
 - 49 dishes are vegetarian. On this wheel vegetarian means no meat, fish or eggs; cheese and dairy count as vegetarian.
-- 54 dishes are cheap (budget level $). 105 dishes take 30 minutes or less, and 30 take 15 minutes or less.
+- 54 dishes are cheap (budget level $). 104 dishes take 30 minutes or less, and 30 take 15 minutes or less.
 - Filters: meal, vegetarian or non-vegetarian, cooking time, budget, and country (Korean, American, Italian, Mexican, Chinese, Japanese, British).
 - The wheel loads 10 matching dishes and picks one at random; every dish on the wheel has the same chance.
 - Built and maintained by Abdul Rehman. The site gives food ideas, not medical or dietary advice.
@@ -26,7 +26,7 @@
 - [Meal Guides](https://whattoeatwheel.online/guides.html): Index of the 8 meal guides below.
 - [What to Eat When You Can't Decide](https://whattoeatwheel.online/guide-cant-decide.html): Set your limits and spin once instead of comparing all 132 dishes.
 - [15-Minute Meals](https://whattoeatwheel.online/guide-15-minute-meals.html): The 30 dishes ready in 15 minutes or less.
-- [30 Minutes or Less](https://whattoeatwheel.online/guide-30-minutes-or-less.html): All 105 dishes that fit the half-hour rule.
+- [30 Minutes or Less](https://whattoeatwheel.online/guide-30-minutes-or-less.html): All 104 dishes that fit the half-hour rule.
 - [Vegetarian Meals](https://whattoeatwheel.online/guide-vegetarian-meals.html): All 49 vegetarian dishes (no meat, fish or eggs).
 - [Eating on $10](https://whattoeatwheel.online/guide-eating-on-10-dollars.html): The 54 cheap dishes for a tight budget.
 - [Healthy Eating](https://whattoeatwheel.online/guide-healthy-eating.html): The 8 dishes tagged healthy on the wheel.
@@ -35,7 +35,7 @@
 
 ## Recipes
 
-- [Margherita Pizza Recipe](https://whattoeatwheel.online/margherita-pizza-recipe.html): Easy homemade vegetarian margherita pizza, serves 2, about 40 minutes in total from a cold oven (15 minutes prep while the oven heats, 7 to 10 minutes baking).
+- [Margherita Pizza Recipe](https://whattoeatwheel.online/margherita-pizza-recipe.html): Easy homemade vegetarian margherita pizza, serves 2, about 40 minutes in total from a cold oven (30 minutes prep including heating the oven, 7 to 10 minutes baking).
 - [Scrambled Eggs Recipe](https://whattoeatwheel.online/scrambled-eggs-recipe.html): Creamy scrambled eggs on toast, serves 2, 10 minutes total.
 - [Avocado Toast Recipe](https://whattoeatwheel.online/avocado-toast-recipe.html): Smashed avocado on sourdough with lemon and chili flakes, vegetarian, serves 2, 10 minutes total.
 

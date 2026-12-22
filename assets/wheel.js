@@ -1,7 +1,7 @@
 
 // [name, meal, veg(1/0), minutes, budget 1-3, cuisine, ingredients]
 var RAW=[
-["Margherita Pizza","Dinner",1,30,2,"Italian","Pizza base, tomato sauce, mozzarella, basil"],
+["Margherita Pizza","Dinner",1,40,2,"Italian","Pizza base, tomato sauce, mozzarella, basil"],
 ["Scrambled Eggs & Toast","Breakfast",0,10,1,"American","Eggs, butter, bread, milk, black pepper"],
 ["Avocado Toast","Breakfast",1,10,2,"Comfort Food","Sourdough, avocado, lemon, chili flakes"],
 ["French Toast","Breakfast",1,15,1,"Comfort Food","Bread, milk, cinnamon, sugar, vanilla"],
