@@ -194,6 +194,33 @@ footer p{margin:0 0 10px;font-size:.92rem}
   .nav-drop-menu a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.16)}
 }
 .footer-col{min-width:0}.footer-more{margin-top:2px}.footer-more summary{list-style:none;cursor:pointer;color:#F5C518;font-weight:700;font-size:.9rem;display:flex;align-items:center;gap:6px;padding:4px 0;user-select:none}.footer-more summary::-webkit-details-marker{display:none}.footer-more summary:hover{text-decoration:underline}.footer-more summary:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:4px}.footer-more summary .arrow{display:inline-flex;flex:none}.footer-more summary .arrow svg{width:15px;height:15px;display:block;transition:transform .2s ease}.footer-more[open] summary .arrow svg{transform:rotate(180deg)}@media(max-width:640px){.footer-col{border-top:1px solid rgba(255,255,255,.14);padding:10px 0}}</style>
+<style>
+/* theme-toggle 2026-12-27 */
+.theme-btn{position:relative;width:52px;height:28px;padding:0;border-radius:999px;border:1px solid #D9A80F;background:#F2C230;cursor:pointer;flex:none;transition:background .25s}.theme-knob{position:absolute;top:2px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:left .25s}.theme-icon{position:absolute;top:50%;right:7px;transform:translateY(-50%);font-size:13px;line-height:1;color:#16294A;pointer-events:none}
+.theme-btn:hover{border-color:#16294A}
+html[data-theme="dark"]{--sage:#16294A;--sage2:#1B3358;--card:#16294A;--card2:#1B3358;--ink:#F2F5FA;--muted:#B9C4DA;--line:#2A4468;--line2:#38557E;--leaf-bg:#1B3358;--shadow:0 6px 22px rgba(0,0,0,.35);color-scheme:dark}
+html[data-theme="dark"] body{background:#0D1B30!important;color:#F2F5FA}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#F2F5FA}
+html[data-theme="dark"] a{color:#F2C230}
+html[data-theme="dark"] .site-header,html[data-theme="dark"] .site-nav{background:#0A1626!important;border-color:#2A4468}
+html[data-theme="dark"] .brand,html[data-theme="dark"] .nav-links a,html[data-theme="dark"] .nav-dropbtn,html[data-theme="dark"] .nav-toggle{color:#F2F5FA}
+html[data-theme="dark"] .nav-drop-menu{background:#16294A!important;border-color:#38557E}
+html[data-theme="dark"] .nav-drop-menu a{color:#F2F5FA}
+html[data-theme="dark"] .nav-drop-menu a:hover,html[data-theme="dark"] .nav-links a:hover{background:#1B3358!important;color:#F2C230}
+html[data-theme="dark"] .theme-btn{background:#28466E;border-color:#38557E}html[data-theme="dark"] .theme-knob{left:25px}html[data-theme="dark"] .theme-icon{right:auto;left:7px;color:#F2C230}
+html[data-theme="dark"] .hbtn:not(.primary),html[data-theme="dark"] .btn-ghost,html[data-theme="dark"] .preset:not(.active),html[data-theme="dark"] .chip:not(.active),html[data-theme="dark"] .scroll-arrow,html[data-theme="dark"] .tab:not(.active),html[data-theme="dark"] .icon-btn{background:#16294A!important;color:#F2F5FA;border-color:#38557E}
+html[data-theme="dark"] .tool-band{background:linear-gradient(180deg,#0D1B30,#0A1626)!important;border-color:#2A4468;box-shadow:none}
+html[data-theme="dark"] .filters-bar,html[data-theme="dark"] .country-section,html[data-theme="dark"] .inputs-card,html[data-theme="dark"] .modal,html[data-theme="dark"] .dish-card,html[data-theme="dark"] .meal-card,html[data-theme="dark"] .dish,html[data-theme="dark"] .guide-card,html[data-theme="dark"] .cta-box,html[data-theme="dark"] .direct-answer,html[data-theme="dark"] details:not(.footer-drop):not(.footer-more),html[data-theme="dark"] .guide-photos figure,html[data-theme="dark"] .wheel-shot,html[data-theme="dark"] .mini-card,html[data-theme="dark"] .stats div,html[data-theme="dark"] .ing,html[data-theme="dark"] .gal figure,html[data-theme="dark"] .q-card,html[data-theme="dark"] .q-short,html[data-theme="dark"] .q-ingredients,html[data-theme="dark"] .q-step,html[data-theme="dark"] .q-tip,html[data-theme="dark"] .q-author,html[data-theme="dark"] .q-related a,html[data-theme="dark"] .result.filled,html[data-theme="dark"] .wtw-result,html[data-theme="dark"] .card,html[data-theme="dark"] .toc{background:#16294A!important;color:#F2F5FA;border-color:#2A4468}
+html[data-theme="dark"] table,html[data-theme="dark"] .data-table td,html[data-theme="dark"] .q-table td,html[data-theme="dark"] .inputs-table-head{background:#16294A!important;color:#F2F5FA;border-color:#2A4468}
+html[data-theme="dark"] .data-table tr:nth-child(even) td,html[data-theme="dark"] .q-table tr:nth-child(even) td{background:#1B3358!important}
+html[data-theme="dark"] th{background:#0A1626!important;color:#F2C230;border-color:#2A4468}
+html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:#0A1626!important;color:#F2F5FA;border-color:#38557E}
+html[data-theme="dark"] footer{background:#0A1626!important}
+html[data-theme="dark"] .wheel-wrap:fullscreen{background:#0D1B30}
+html[data-theme="dark"] .mini-btn,html[data-theme="dark"] .results-card,html[data-theme="dark"] .wizard,html[data-theme="dark"] .option,html[data-theme="dark"] .meta,html[data-theme="dark"] .control-card,html[data-theme="dark"] .result-info,html[data-theme="dark"] .controls-band,html[data-theme="dark"] .custom-item button{background:#16294A!important;color:#F2F5FA;border-color:#2A4468}
+@media(max-width:560px){.theme-btn{width:48px;height:26px}.theme-knob{width:20px;height:20px}html[data-theme="dark"] .theme-knob{left:23px}.theme-icon{font-size:12px}}
+</style>
+<script>/* theme-toggle */(function(){try{if(localStorage.getItem('wtew-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('themeBtn');if(!b)return;function sync(){var d=document.documentElement.getAttribute('data-theme')==='dark';var i=b.querySelector('.theme-icon');if(i)i.textContent=d?'\u2600':'\u263E';b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');b.title=d?'Light mode':'Dark mode';}sync();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';if(d){document.documentElement.removeAttribute('data-theme');}else{document.documentElement.setAttribute('data-theme','dark');}try{localStorage.setItem('wtew-theme',d?'light':'dark');}catch(e){}sync();});});})();</script>
 </head>
 <body>
 <header class="site-header">
@@ -202,6 +229,7 @@ footer p{margin:0 0 10px;font-size:.92rem}
     <nav class="header-actions" aria-label="Site">
       <a class="hbtn primary" href="/">Spin the Wheel</a>
       <a class="hbtn" href="suggest-a-dish.html">Suggest</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to dark mode" title="Dark mode"><span class="theme-knob"></span><span class="theme-icon">&#9790;</span></button>
     </nav>
   </div>
   <nav class="site-nav" aria-label="Main navigation">
