@@ -10,6 +10,11 @@
       "source": "/suggest.html",
       "destination": "/suggest-a-dish.html",
       "permanent": true
+    },
+    {
+      "source": "/guide-30-minutes-or-less.html",
+      "destination": "/what-to-cook-tonight.html",
+      "permanent": true
     }
   ]
 }
