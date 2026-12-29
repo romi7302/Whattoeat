@@ -5,7 +5,7 @@
 ## Key facts
 
 - 132 dishes: 24 breakfasts, 35 lunches, 51 dinners and 22 snacks.
-- 49 dishes are vegetarian. On this wheel vegetarian means no meat, fish or eggs; cheese and dairy count as vegetarian.
+- 56 dishes are vegetarian. On this wheel vegetarian means no meat and no fish; egg and dairy may be included.
 - 54 dishes are cheap (budget level $). 104 dishes take 30 minutes or less, and 30 take 15 minutes or less.
 - Filters: meal, vegetarian or non-vegetarian, cooking time, budget, and country (Korean, American, Italian, Mexican, Chinese, Japanese, British).
 - The wheel loads 10 matching dishes and picks one at random; every dish on the wheel has the same chance.
@@ -26,7 +26,7 @@
 - [Meal Guides](https://whattoeatwheel.online/guides.html): Index of the 7 meal guides below.
 - [What to Eat When You Can't Decide](https://whattoeatwheel.online/guide-cant-decide.html): Set your limits and spin once instead of comparing all 132 dishes.
 - [15-Minute Meals](https://whattoeatwheel.online/guide-15-minute-meals.html): The 30 dishes ready in 15 minutes or less.
-- [Vegetarian Meals](https://whattoeatwheel.online/guide-vegetarian-meals.html): All 49 vegetarian dishes (no meat, fish or eggs).
+- [Vegetarian Meals](https://whattoeatwheel.online/guide-vegetarian-meals.html): All 56 vegetarian dishes (no meat and no fish; egg and dairy may be included).
 - [Eating on $10](https://whattoeatwheel.online/guide-eating-on-10-dollars.html): The 54 cheap dishes for a tight budget.
 - [Healthy Eating](https://whattoeatwheel.online/guide-healthy-eating.html): The 8 dishes tagged healthy on the wheel.
 - [What to Order In Tonight](https://whattoeatwheel.online/guide-what-to-order-in.html): 26 takeout dishes; spin once, then order what it lands on.
